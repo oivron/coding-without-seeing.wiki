@@ -1,4 +1,4 @@
-![Skjermdump av Pythonista](/path/to/img.jpg)
+![Skjermdump av Pythonista](https://github.com/oivron/a11y-coding/pythonista.png)
 
 Pythonista er et utviklingsmiljø for å skrive Python-script for iOS på iPad eller iPhone. Den inneholder alle verktøy du har behov for, blant annet automatiske code completion, debugger og konsoll.
 
