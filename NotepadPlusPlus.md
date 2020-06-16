@@ -41,7 +41,7 @@ Notepad++ installeres på vanlig måte. Når man lagrer en fil i Python-format (
 
 Konvertering til hex-format og overføring til micro:bit gjøres slik:
 
-`uflash C:\..\my.py`
+`uflash C:\path\to\folder\my.py`
 
 ### Notepad++ med konsollvindu vha. NppExec (gjelder ikke bare micro:bit)
 
