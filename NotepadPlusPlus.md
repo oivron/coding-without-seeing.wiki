@@ -2,12 +2,12 @@ Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([
 
 # Egenskaper
 
-- console
-- syntax checking/linting/debugging: Er info fra debugger mulig å få tak i?
-- syntax highlighting: God kontrast? Tilgjengelig for skjermleser?
-- automatisk formatering av kode
-- code completion
-- intelligent code completion
+* console
+* syntax checking/linting/debugging: Er info fra debugger mulig å få tak i?
+* syntax highlighting: God kontrast? Tilgjengelig for skjermleser?
+* automatisk formatering av kode
+* code completion
+* intelligent code completion
 
 - console: ja, via plugin (NppExec)
 - debugging: nei
