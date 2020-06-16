@@ -1,6 +1,6 @@
 Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools](https://insights.stackoverflow.com/survey/2019#development-environments-and-tools)) selv om den har et gammeldags brukergrensesnitt.
 
-# Egenskaper
+## Egenskaper
 
 * console
 * syntax checking/linting/debugging: Er info fra debugger mulig å få tak i?
@@ -17,7 +17,7 @@ Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([
 - code completion: ja
 - intelligent code completion: nei
 
-# Notepad++
+## Notepad++
 
 Nettsted: [notepad-plus-plus.org](https://notepad-plus-plus.org/)
 
@@ -33,7 +33,7 @@ Distribusjon: Fritt nedlastbar
 
 ### Notepad++ med micro:bit
 
-Hvis man skal bruke Notepad++ med micro:bit, trenger man i prinsippet ikke noe annet enn Python og uflash (microflash) i tillegg. uflash brukes til å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. Python installeres på vanlig måte (lastes ned fra python.org) og deretter installeres uflash. Uflash blir liggende i Scripts-mappa under Python-installasjonen. uflash installeres slik:
+Hvis man skal bruke Notepad++ med micro:bit, trenger man i prinsippet ikke noe annet enn Python og uflash (microflash). uflash brukes for å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. Python installeres på vanlig måte (lastes ned fra python.org) og deretter installeres uflash. Uflash blir liggende i Scripts-mappa under Python-installasjonen. uflash installeres slik:
 
 `pip install uflash`
 
@@ -41,14 +41,14 @@ Notepad++ installeres på vanlig måte. Når man lagrer en fil i Python-format (
 
 Konvertering til hex-format og overføring til micro:bit gjøres slik:
 
-\&gt; uflash C:\..\my.py
+`\&gt; uflash C:\..\my.py`
 
 ### Notepad++ med konsollvindu vha. NppExec (gjelder ikke bare micro:bit)
 
-Denne beskrivelsen viser hvordan man kan bruke en plugin kalt NppExec for å lage en makro som kjører Python-fila i editor-vinduet i et separat konsoll-vindu. Det forutsettes at Python og Notepad++ allerede er installert.
+Denne beskrivelsen viser hvordan man kan bruke en plugin til Notepad++ kalt NppExec for å lage en makro som kjører Python-fila i editor-vinduet i et separat konsoll-vindu. Det forutsettes at Python og Notepad++ allerede er installert.
 
 1. Åpne et kommandovindu for å finne ut hvor Python ble installert. Gi kommandoen
-\&gt; where python
+`\&gt; where python`
 2. Åpne Notepad++ og gå til menyen Tillegg \&gt; Plugins Admin. Kryss av for NppExec og klikk på Install. NppExec blir installert og Notepad++ startes på nytt.
 3. Gå tilbake til Tillegg og legg merke til at menyen har fått et nytt menyelement NppExec.
 4. Velg Execute fra undermenyen til NppExec og kopier inn filbanen til der hvor Python er installert + en parameter, slik:
@@ -75,9 +75,9 @@ Bruksområde: støtter en rekke programmeringsspråk, noen som default og enda f
 
 Spesielle forhold
 
-# Tilgjengelighet
+## Tilgjengelighet
 
-## Tilpasningsmuligheter
+### Tilpasningsmuligheter
 
 - 20 ulike fargeoppsett (themes) for editorvinduet
 - Hvert theme kan tilpasses ytterligere (forgrunn, bakgrunn, skrifttype, skriftstørrelse, stil)
@@ -88,14 +88,14 @@ Spesielle forhold
 - Zoom (Ctrl+Num Pluss/Minus og Ctrl+num /). Gjelder bare editorvinduet.
 - Det kan muligens være hensiktsmessig å justere bredde og blinkehastighet på skrivemerket (Oppsett \&gt; Innstillinger under Layout).
 
-## ZoomText
+### ZoomText
 
 - Fokus følger ikke skrivemerket eller i code completion
 - Talen leser ikke når skrivemerket flyttes, under editering eller i code completion
 - Talen leser console-vinduet (NppExec)
 - Grensesnittet ser ut til å egne seg godt for fargeinvertering i skjermforstørreren
 
-## Supernova
+### Supernova
 
 - Fokus følger skrivermerket, i menyer og dialoger, men ikke code completion
 - Talen leser når skrivemerket flyttes, under editering, men ikke i code completion
@@ -104,24 +104,24 @@ Spesielle forhold
 - Talen og leselist følger i console-vinduet (NppExec)
 - Grensesnittet ser ut til å egne seg godt for fargeinvertering i skjermforstørreren
 
-## JAWS
+### JAWS
 
 - Leselist og tale følger i editor, menyer, dialoger og code completion
 - Leselist viser innrykk i koden
 - Talen og leselist følger i console-vinduet (NppExec)
 
-## NVDA
+### NVDA
 
 - Leselist og tale følger i editor, menyer og dialoger, men ikke i code completion
 - Leselist viser innrykk i koden
 - Talen og leselist følger i console-vinduet (NppExec)
 
-## Narrator (kun tale)
+### Narrator (kun tale)
 
 - Tale følger i menyer og dialoger, men ikke i code completion. Navigering i grensesnittet gir ingen tale, men man får skriveekko.
 - Talen følger i console-vinduet (NppExec)
 
-# Versjonsinfo
+## Versjonsinfo
 
 - Windows 10 1809
 - Python 3.7.3
