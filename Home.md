@@ -1,7 +1,7 @@
-# Velkommen til a11y-coding wiki!
+# Velkommen!
 
-Forsøk på å kartlegge hvordan ulike kildekode-editorer fungerer for synshemmede.
+Dette er et forsøk på å kartlegge hvordan ulike kodeverktøy fungerer for synshemmede.
 
-* Testing med skjermlesere
-* Testing med skjermforstørring
 * Vurdering av innbygget funksjonalitet.
+* Test med skjermleser.
+* Test med skjermforstørring.
