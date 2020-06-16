@@ -37,7 +37,7 @@ Distribusjon: Fritt nedlastbar
 
 Hvis man skal bruke Notepad++ med micro:bit, trenger man i prinsippet ikke noe annet enn Python og uflash (microflash) i tillegg. uflash brukes til å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. Python installeres på vanlig måte (lastes ned fra python.org) og deretter installeres uflash. Uflash blir liggende i Scripts-mappa under Python-installasjonen. uflash installeres slik:
 
-\&gt; pip install uflash
+`pip install uflash`
 
 Notepad++ installeres på vanlig måte. Når man lagrer en fil i Python-format (.py), eller åpner en Python-fil, vil Notepad++ automatisk gjenkjenne den som Python. Man får syntax hightlighing og code completion.
 
