@@ -1,8 +1,6 @@
-# Notepad++
+Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools](https://insights.stackoverflow.com/survey/2019#development-environments-and-tools)) selv om den har et gammeldags brukergrensesnitt.
 
-Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools](https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools)) selv om den har et gammeldags brukergrensesnitt.
-
-Egenskaper:
+# Egenskaper
 
 - console
 - syntax checking/linting/debugging: Er info fra debugger mulig å få tak i?
