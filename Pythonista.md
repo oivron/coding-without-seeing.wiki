@@ -3,7 +3,7 @@
 Pythonista er et utviklingsmiljø for å skrive Python-script for iOS på iPad eller iPhone. Den inneholder alle verktøy du har behov for, blant annet automatiske code completion, debugger og konsoll.
 
 Nettsted:
-omz-software.com/pythonista
+[omz-software.com/pythonista](omz-software.com/pythonista)
 
 ## Tilgjengelighet Pythonista
 Det finnes en del tilpasningsmuligheter i appen. Du kan for eksempel velge blant flere themes. Flere av dem har ganske god kontrast mellom tekst og bakgrunn. Du kan også velge mellom ulike skrifttyper og skriftstørrelser, men det ser ut til at dette bare gjelder for editoren. All annen tekst forblir upåvirket av slike endringer. Når du bruker appen med eksternt tastatur, er en del hurtigtaster tilgjengelig.
