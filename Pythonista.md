@@ -139,6 +139,8 @@ Biblioteket lukkes på samme måte som det åpnes, dvs. med knappen Show files.
 Editoren har noen av de samme elementene som konsollen: liste med forslag (code completion), en knapperad med en del vanlige tegn helt i bunnen og et tekstfelt som nå er mye større enn i konsollen. Det som er litt forvirrende, er at lista med forslag (code completion) kan vises på to ulike måter og på to ulike steder. Enten som en vertikal liste ved stedet du redigerer (på samme måte som i konsollen). Eller som en horisontal liste rett over skjermtastaturet (hvis det er framme). Når du bruker leselist, er skjermtastaturet normalt ikke framme og da er det den vertikale listen du forholder deg til. Det ser  ikke ut til å være mulig å få tak i denne listen med VoiceOver. Løsningen kan være å slå på skjermtastaturet for å få fram den horisontale listen. Denne har VoiceOver (både tale og leselist) tilgang til. Lista ligger over skjermtastaturet, men under selve editorvinduet, derfor må man typisk bla ved hjelp av neste element for å finne den.
 
 ## **Annet**
+<details>
+<summary>Klikk for å utvide.</summary>
 
 ### **Pythonista**
 
@@ -154,3 +156,4 @@ Editoren har noen av de samme elementene som konsollen: liste med forslag (code 
 *   iOS 12.0
 *   Logitech Bluetooth-tastatur
 *   Focus 40 Blue leselist
+</details>
