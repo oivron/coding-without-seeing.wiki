@@ -9,15 +9,16 @@ Når du lagrer en fil i Python-format (.py), eller åpner en Python-fil, vil Not
 
 Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage en makro som kjører en åpen Python-fil i et separat konsoll/terminal-vindu. Vi antar at Python og Notepad++ allerede er installert.
 
-1. Åpne et kommandovindu (Startmeny > velg Ledetekst og trykk Enter). Skriv følgende kommando for å finne ut hvor Python er installert på maskinen din:
-    where python
+1. Åpne et kommandovindu (Startmeny > velg Ledetekst og trykk Enter). Skriv følgende kommando for å finne ut hvor Python er installert på maskinen din. python.exe trenger vi når vi skal kjøre et Python-program:
+
+        where python
+
 2. Åpne Notepad++ og velg Tillegg > Plugins Admin. Kryss av for NppExec og klikk på Install. NppExec blir installert og Notepad++ startes på nytt.
 3. Gå tilbake til Tillegg og legg merke til at menyen har fått et nytt menyelement: NppExec.
 4. Kopier nå filbanen du fant fra Ledetekst i punkt 1. Det kan hende Ledetekst viser flere filbaner, men velg den som typisk ser omtrent slik ut:
 
         C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe.
 
-python.exe trenger vi når vi skal kjøre et Python-program.
 5. Velg Execute fra undermenyen til NppExec og lim filbanen fra forrige punkt + en parameter inn i feltet Command(s). Dette skal da se omtrent slik ut:
 
         C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe "$(FULL_CURRENT_PATH)"
