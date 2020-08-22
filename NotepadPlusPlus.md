@@ -19,7 +19,9 @@ Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage
 
 python.exe trenger vi når vi skal kjøre et Python-program.
 5. Velg Execute fra undermenyen til NppExec og lim filbanen fra forrige punkt + en parameter inn i feltet Command(s). Dette skal da se omtrent slik ut:
+
         C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe "$(FULL_CURRENT_PATH)"
+
 6. Velg Save og oppgi et navn i feltet Script name.
 7. Det vil nå dukke opp et konsoll-vindu under editor-vinduet i Notepad++.
 8. For å få enkel tilgang til kommandoen python.exe, kan det lønne seg å legge den inn i menyen Makro.
