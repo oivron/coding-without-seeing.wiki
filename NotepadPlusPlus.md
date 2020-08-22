@@ -1,4 +1,4 @@
-![Skjermdump av Notepad++](https://github.com/oivron/coding-without-seeing/blob/master/img/notepad++.png)
+![Skjermdump av Notepad++](https://github.com/oivron/coding-without-seeing/blob/master/img/Notepad%2B%2B.png)
 
 Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools](https://insights.stackoverflow.com/survey/2019#development-environments-and-tools)) selv om den har et gammeldags brukergrensesnitt.
 
