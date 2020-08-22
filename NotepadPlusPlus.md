@@ -39,11 +39,17 @@ Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage
 Hvis du skal bruke Notepad++ til å programmere micro:bit, trenger du i prinsippet ikke noe annet enn uflash (microflash) i tillegg til det som allerede er nevnt over. uflash brukes til å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. 
 
 uflash installeres slik:
-    pip install uflash
+
+        pip install uflash
+
 Konvertering til hex-format og overføring til micro:bit gjøres slik:
-   uflash C:\path\to\file\my.py
+
+    uflash C:\path\to\file\my.py
+
 Du kan lage en tilsvarende makro for uflash.exe som du gjorde for python.exe. For å finne filbanen til uflash.exe, kan du åpne Ledetekst på nytt og skrive:
+
     where uflash
+
 Resten av framgangsmåten er som beskrevet for python.exe.
 
 ## Tilgjengelighet
