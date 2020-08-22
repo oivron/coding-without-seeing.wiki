@@ -14,12 +14,10 @@ Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage
 2. Åpne Notepad++ og velg Tillegg > Plugins Admin. Kryss av for NppExec og klikk på Install. NppExec blir installert og Notepad++ startes på nytt.
 3. Gå tilbake til Tillegg og legg merke til at menyen har fått et nytt menyelement: NppExec.
 4. Kopier nå filbanen du fant fra Ledetekst i punkt 1. Det kan hende Ledetekst viser flere filbaner, men velg den som typisk ser omtrent slik ut:
-    C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe.
+        C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe.
 python.exe trenger vi når vi skal kjøre et Python-program.
 5. Velg Execute fra undermenyen til NppExec og lim filbanen fra forrige punkt + en parameter inn i feltet Command(s). Dette skal da se omtrent slik ut:
-
         C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe "$(FULL_CURRENT_PATH)"
-
 6. Velg Save og oppgi et navn i feltet Script name.
 7. Det vil nå dukke opp et konsoll-vindu under editor-vinduet i Notepad++.
 8. For å få enkel tilgang til kommandoen python.exe, kan det lønne seg å legge den inn i menyen Makro.
@@ -32,42 +30,29 @@ python.exe trenger vi når vi skal kjøre et Python-program.
 15. Pil ned til du kommer til scriptet ditt og trykk Enter. Du kan nå tilordne en hurtigtast. Pass på så du velger en hurtigtast som ikke allerede er i bruk.
 16. Det kan også være lurt å legge til hurtigtaster for å navigere i grensesnittet, f.eks. Toggle Console for å navigere mellom python-fila du redigerer og konsoll-vinduet.
 
-
-
 ### Notepad++ med micro:bit
 Hvis du skal bruke Notepad++ til å programmere micro:bit, trenger du i prinsippet ikke noe annet enn uflash (microflash) i tillegg til det som allerede er nevnt over. uflash brukes til å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. 
 
 uflash installeres slik:
     pip install uflash
 Konvertering til hex-format og overføring til micro:bit gjøres slik:
-   uflash C:\..\my.py
+   uflash C:\path\to\file\my.py
 Du kan lage en tilsvarende makro for uflash.exe som du gjorde for python.exe. For å finne filbanen til uflash.exe, kan du åpne Ledetekst på nytt og skrive:
     where uflash
 Resten av framgangsmåten er som beskrevet for python.exe.
-
-
-Er det mulig for interpreteren å tolke micro:bit-spesifikk kode i Notepad++? Jeg får feil på &quot;from microbit import \*&quot;.
-
-Kan skjermleseren oppfatte syntax highlighting? Er det i så fall noe poeng i det?
-
-Python syntaxen krever innrykk i koden. Kan skjermleseren vise innrykkene?
-
-Bruksområde: støtter en rekke programmeringsspråk, noen som default og enda fler vha. plugins.
-
-Spesielle forhold
 
 ## Tilgjengelighet
 
 ### Tilpasningsmuligheter
 
-- 20 ulike fargeoppsett (themes) for editorvinduet
+- Ca. 20 ulike fargeoppsett (themes) for editorvinduet
 - Hvert theme kan tilpasses ytterligere (forgrunn, bakgrunn, skrifttype, skriftstørrelse, stil)
 - Ingen tilpasningsmuligheter for menyer og dialoger
 - Størrelse på ikonene på verktøylinjene kan endres
-- For blinde og ved høy forstørring bør verktøylinjen deaktiveres (Generelt under Oppsett \&gt; Innstillinger)
+- For blinde og ved høy forstørring bør verktøylinjen deaktiveres (Generelt under Oppsett > Innstillinger)
 - Det samme gjelder arkfanene. Bytte mellom åpne filer kan heller gjøres med Ctrl+Tab.
 - Zoom (Ctrl+Num Pluss/Minus og Ctrl+num /). Gjelder bare editorvinduet.
-- Det kan muligens være hensiktsmessig å justere bredde og blinkehastighet på skrivemerket (Oppsett \&gt; Innstillinger under Layout).
+- Det kan muligens være hensiktsmessig å justere bredde og blinkehastighet på skrivemerket (Oppsett > Innstillinger under Layout).
 
 ### ZoomText
 
@@ -81,9 +66,11 @@ Spesielle forhold
 - Fokus følger skrivermerket, i menyer og dialoger, men ikke code completion
 - Talen leser når skrivemerket flyttes, under editering, men ikke i code completion
 - Leselista følger fint i editor, menyer og dialoger
-- Leselist viser ikke innrykk i koden
+- Leselist viser i utgangspunktet ikke innrykk i koden. Løses ved: Braille > Layout > Options: kryss av for Expand gaps.
 - Talen og leselist følger i console-vinduet (NppExec)
 - Grensesnittet ser ut til å egne seg godt for fargeinvertering i skjermforstørreren
+- Viser ikke lange linjer. Må Braille > Layout > Options: fjern avkryssing for Show complete words only.
+- Følger ikke i Code completion. Kanskje like greit å deaktivere? Oppsett > Innstillinger > Auto Completion: Deaktiver Enable auto-completion each input.
 
 ### JAWS
 
