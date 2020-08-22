@@ -10,48 +10,50 @@ Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([
 - code completion: ja
 - intelligent code completion: nei
 
-## Notepad++
-
-- Nettsted: [notepad-plus-plus.org](https://notepad-plus-plus.org/)
-- Utviklet i: C++
-- Plattformer: MS Windows
-- Distribusjon: Fritt nedlastbar
-
 ## Installasjon
+Notepad++ lastes ned og installeres på vanlig måte fra https://notepad-plus-plus.org/downloads/. Programmet er en kildekode-editor som kan brukes til å skrive kode i Pyton og mange andre språk. Men du får ikke uten videre noen konsoll/terminal som du kan kjøre programmene dine i.
+
+Når du lagrer en fil i Python-format (.py), eller åpner en Python-fil, vil Notepad++ automatisk gjenkjenne den som Python.
+
+### Notepad++ med konsollvindu vha. NppExec
+
+Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage en makro som kjører en åpen Python-fil i et separat konsoll/terminal-vindu. Vi antar at Python og Notepad++ allerede er installert.
+
+1. Åpne et kommandovindu (Startmeny > velg Ledetekst og trykk Enter). Skriv følgende kommando for å finne ut hvor Python er installert på maskinen din:
+    where python
+2. Åpne Notepad++ og velg Tillegg > Plugins Admin. Kryss av for NppExec og klikk på Install. NppExec blir installert og Notepad++ startes på nytt.
+3. Gå tilbake til Tillegg og legg merke til at menyen har fått et nytt menyelement: NppExec.
+4. Kopier nå filbanen du fant fra Ledetekst i punkt 1. Det kan hende Ledetekst viser flere filbaner, men velg den som typisk ser omtrent slik ut:
+    C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe.
+python.exe trenger vi når vi skal kjøre et Python-program.
+5. Velg Execute fra undermenyen til NppExec og lim filbanen fra forrige punkt + en parameter inn i feltet Command(s). Dette skal da se omtrent slik ut:
+
+    C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe "$(FULL_CURRENT_PATH)"
+6. Velg Save og oppgi et navn i feltet Script name.
+7. Det vil nå dukke opp et konsoll-vindu under editor-vinduet i Notepad++.
+8. For å få enkel tilgang til kommandoen python.exe, kan det lønne seg å legge den inn i menyen Makro.
+9. Velg Tillegg > NppExec < Advanced options.
+10. Kryss av for Place to the Macros submenu.
+11. Velg script-navnet du laget tidligere under Associated script. Velg så Add og deretter OK.
+12. Start Notepad++ på nytt.
+13. Åpne en Python-fil i editoren. Velge scriptet du laget fra menyen Makro. Python-programmet i fila du åpnet vil da bli kjørt i konsollvinduet.
+14. Det går også an å legge en hurtigtast til scriptet slik at det blir enda enklere å kjøre. Gå til Oppsett > Hurtigtaster og velg fanen Plugin commands.
+15. Pil ned til du kommer til scriptet ditt og trykk Enter. Du kan nå tilordne en hurtigtast. Pass på så du velger en hurtigtast som ikke allerede er i bruk.
+16. Det kan også være lurt å legge til hurtigtaster for å navigere i grensesnittet, f.eks. Toggle Console for å navigere mellom python-fila du redigerer og konsoll-vinduet.
+
+
 
 ### Notepad++ med micro:bit
+Hvis du skal bruke Notepad++ til å programmere micro:bit, trenger du i prinsippet ikke noe annet enn uflash (microflash) i tillegg til det som allerede er nevnt over. uflash brukes til å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. 
 
-Hvis man skal bruke Notepad++ med micro:bit, trenger man i prinsippet ikke noe annet enn Python og uflash (microflash). uflash brukes for å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. Python installeres på vanlig måte (lastes ned fra python.org) og deretter installeres uflash. Uflash blir liggende i Scripts-mappa under Python-installasjonen. uflash installeres slik:
-
-`pip install uflash`
-
-Notepad++ installeres på vanlig måte. Når man lagrer en fil i Python-format (.py), eller åpner en Python-fil, vil Notepad++ automatisk gjenkjenne den som Python. Man får syntax hightlighing og code completion.
-
+uflash installeres slik:
+    pip install uflash
 Konvertering til hex-format og overføring til micro:bit gjøres slik:
+   uflash C:\..\my.py
+Du kan lage en tilsvarende makro for uflash.exe som du gjorde for python.exe. For å finne filbanen til uflash.exe, kan du åpne Ledetekst på nytt og skrive:
+    where uflash
+Resten av framgangsmåten er som beskrevet for python.exe.
 
-`uflash C:\path\to\folder\my.py`
-
-### Notepad++ med konsollvindu vha. NppExec (gjelder ikke bare micro:bit)
-
-Denne beskrivelsen viser hvordan man kan bruke en plugin til Notepad++ kalt NppExec for å lage en makro som kjører Python-fila i editor-vinduet i et separat konsoll-vindu. Det forutsettes at Python og Notepad++ allerede er installert.
-
-1. Åpne et kommandovindu for å finne ut hvor Python ble installert. Gi kommandoen
-`\&gt; where python`
-2. Åpne Notepad++ og gå til menyen Tillegg \&gt; Plugins Admin. Kryss av for NppExec og klikk på Install. NppExec blir installert og Notepad++ startes på nytt.
-3. Gå tilbake til Tillegg og legg merke til at menyen har fått et nytt menyelement NppExec.
-4. Velg Execute fra undermenyen til NppExec og kopier inn filbanen til der hvor Python er installert + en parameter, slik:
-C:\PYTHON\_FILPLASSERING\python.exe &quot;$(FULL\_CURRENT\_PATH)&quot;
-5. Velg Lagre og oppgi et Script-navn
-6. Det vil nå dukke opp et konsoll-vindu under editor-vinduet i Notepad++.
-7. For å legge kommandoen som kjører Python-fila til som Velg Tillegg \&gt; NppExec \&lt; Advanced options.
-8. Kryss av for Place to the Macros submenu.
-9. Velg script-navnet du laget tidligere under Associated Script og velg Add og deretter OK.
-10. Restart Notepad++.
-11. Åpne en Python-fil i editoren. Du kan nå velge scriptet du laget fra menyen Makro.
-12. Det går også an å legge en hurtigtast til scriptet slik at det blir enklere å kjøre. Gå til Oppsett \&gt; Hurtigtaster og velg fanen Plugin commands.
-13. Pil ned til du kommer til scriptet og trykk Enter. Du kan nå tilordne en hurtigtast.
-14. Det kan også være lurt å legge til hurtigtaster for å navigere i grensesnittet, f.eks. Toggle Console for å navigere mellom python-fila du redigerer og konsoll-vinduet.
-15. Bekskriv tilsvarende for uflash.
 
 Er det mulig for interpreteren å tolke micro:bit-spesifikk kode i Notepad++? Jeg får feil på &quot;from microbit import \*&quot;.
 
@@ -108,6 +110,13 @@ Spesielle forhold
 
 - Tale følger i menyer og dialoger, men ikke i code completion. Navigering i grensesnittet gir ingen tale, men man får skriveekko.
 - Talen følger i console-vinduet (NppExec)
+
+## Notepad++
+
+- Nettsted: [notepad-plus-plus.org](https://notepad-plus-plus.org/)
+- Utviklet i: C++
+- Plattformer: MS Windows
+- Distribusjon: Fritt nedlastbar
 
 ## Versjonsinfo
 
