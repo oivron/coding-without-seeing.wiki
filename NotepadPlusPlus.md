@@ -1,3 +1,5 @@
+![Skjermdump av Notepad++](https://github.com/oivron/a11y-coding/blob/master/img/notepad++.png)
+
 Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools](https://insights.stackoverflow.com/survey/2019#development-environments-and-tools)) selv om den har et gammeldags brukergrensesnitt.
 
 ## Installasjon
