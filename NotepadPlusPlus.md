@@ -1,15 +1,5 @@
 Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools](https://insights.stackoverflow.com/survey/2019#development-environments-and-tools)) selv om den har et gammeldags brukergrensesnitt.
 
-## Egenskaper
-
-- console: ja, via plugin (NppExec)
-- debugging: nei
-- syntax highlighting: ja
-- syntax checking: nei
-- automatisk formatering av kode: nei
-- code completion: ja
-- intelligent code completion: nei
-
 ## Installasjon
 Notepad++ lastes ned og installeres på vanlig måte fra https://notepad-plus-plus.org/downloads/. Programmet er en kildekode-editor som kan brukes til å skrive kode i Pyton og mange andre språk. Men du får ikke uten videre noen konsoll/terminal som du kan kjøre programmene dine i.
 
@@ -28,7 +18,7 @@ Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage
 python.exe trenger vi når vi skal kjøre et Python-program.
 5. Velg Execute fra undermenyen til NppExec og lim filbanen fra forrige punkt + en parameter inn i feltet Command(s). Dette skal da se omtrent slik ut:
 
-    C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe "$(FULL_CURRENT_PATH)"
+<pre><code>C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe "$(FULL_CURRENT_PATH)"<code><pre>
 6. Velg Save og oppgi et navn i feltet Script name.
 7. Det vil nå dukke opp et konsoll-vindu under editor-vinduet i Notepad++.
 8. For å få enkel tilgang til kommandoen python.exe, kan det lønne seg å legge den inn i menyen Makro.
@@ -118,6 +108,15 @@ Spesielle forhold
 - Plattformer: MS Windows
 - Distribusjon: Fritt nedlastbar
 
+## Egenskaper
+
+- console: ja, via plugin (NppExec)
+- debugging: nei
+- syntax highlighting: ja
+- syntax checking: nei
+- automatisk formatering av kode: nei
+- code completion: ja
+- intelligent code completion: nei
 ## Versjonsinfo
 
 - Windows 10 1809
