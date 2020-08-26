@@ -1,6 +1,6 @@
 ![Skjermdump av Notepad++](https://github.com/oivron/coding-without-seeing/blob/master/img/Notepad%2B%2B.png)
 
-Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær ([https://insights.stackoverflow.com/survey/2018/#development-environments-and-tools](https://insights.stackoverflow.com/survey/2019#development-environments-and-tools)) selv om den har et gammeldags brukergrensesnitt.
+Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær selv om den har et gammeldags brukergrensesnitt.
 
 ## Installasjon
 Notepad++ lastes ned og installeres på vanlig måte fra https://notepad-plus-plus.org/downloads/. Programmet er en kildekode-editor som kan brukes til å skrive kode i Pyton og mange andre språk. Men du får ikke uten videre noen konsoll/terminal som du kan kjøre programmene dine i.
@@ -19,7 +19,7 @@ Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage
 3. Gå tilbake til Tillegg og legg merke til at menyen har fått et nytt menyelement: NppExec.
 4. Kopier nå filbanen du fant fra Ledetekst i punkt 1. Det kan hende Ledetekst viser flere filbaner, men velg den som typisk ser omtrent slik ut:
 
-        C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe.
+        C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe
 
 5. Velg Execute fra undermenyen til NppExec og lim filbanen fra forrige punkt + en parameter inn i feltet Command(s). Dette skal da se omtrent slik ut:
 
