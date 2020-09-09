@@ -6,11 +6,14 @@
 <details>
 <summary>Klikk for å utvide.</summary>
 ### Plattformer
+
 Appen kan kjøres på Windows 10, macOS, ChromeOS og Android.
 ### Testmiljø
+
 * Windows 10 Enterprise 1909
 * Scratch Desktop 3.11.1
 * Supernova 19.02
 * ZoomText 2020
 * Firefox 77.0.1
+
 </details>
