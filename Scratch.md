@@ -5,6 +5,7 @@
 ## Detaljer
 <details>
 <summary>Klikk for å utvide.</summary>
+
 ### Plattformer
 
 Appen kan kjøres på Windows 10, macOS, ChromeOS og Android.
