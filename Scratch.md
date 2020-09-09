@@ -1,3 +1,5 @@
+![Skjermdump av Scratch](https://github.com/oivron/coding-without-seeing/blob/master/img/scratch.png)
+
 Scratch er et blokkbasert programmeringsspråk.
 
 Nettsted: [scratch.mit.edu](https://scratch.mit.edu/)
