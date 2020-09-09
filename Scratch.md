@@ -3,6 +3,8 @@
 * Windows forstørring og høykontrast: Løsningen kan fungere med moderat forstørring og høykontrast, men også her kan det gi uheldige fargekombinasjoner. Høykontrast har ingen virkning på Scratch-appen. Den fungerer derimot med Scratch i nettleseren, men litt forskjellig fra nettleser til nettleser. Men uansett vil ikke høykontrastfunksjonen vise alt innholdet i høykontrast. Dermed er ikke denne funksjonen særlig hensiktsmessig.
 * ZoomText: Kan fungere med moderat forstørring og kontrastfarger.
 # Detaljer
+<details>
+<summary>Klikk for å utvide.</summary>
 ## Plattformer
 Appen kan kjøres på Windows 10, macOS, ChromeOS og Android.
 ## Testmiljø
@@ -11,3 +13,4 @@ Appen kan kjøres på Windows 10, macOS, ChromeOS og Android.
 * Supernova 19.02
 * ZoomText 2020
 * Firefox 77.0.1
+</details>
