@@ -14,7 +14,12 @@ Nettsted: [scratch.mit.edu](https://scratch.mit.edu/)
 
 ### Plattformer
 
-Appen kan kjøres på Windows 10, macOS, ChromeOS og Android.
+Appen kan kjøres på:
+* Windows 10
+* macOS
+* ChromeOS
+* Android
+
 ### Testmiljø
 
 * Windows 10 Enterprise 1909
