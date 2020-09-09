@@ -1,3 +1,7 @@
+Scratch er et blokkbasert programmeringsspråk.
+
+Nettsted: [scratch.mit.edu](https://scratch.mit.edu/)
+
 ## Windows
 * Supernova: Du vil ikke finne noen lenker, overskrifter eller landmarks i Scratch. Det virker nærmest umulig å navigere med tastatur. Du vil ikke klare å finne noen av klossene. Mus og moderat forstørring vil kunne fungere. Fargeforsterkning kan også fungere, men kan samtidig gi uheldige fargekombinasjoner siden grensesnittet bruker mange ulike farger.
 * Windows forstørring og høykontrast: Løsningen kan fungere med moderat forstørring og høykontrast, men også her kan det gi uheldige fargekombinasjoner. Høykontrast har ingen virkning på Scratch-appen. Den fungerer derimot med Scratch i nettleseren, men litt forskjellig fra nettleser til nettleser. Men uansett vil ikke høykontrastfunksjonen vise alt innholdet i høykontrast. Dermed er ikke denne funksjonen særlig hensiktsmessig.
