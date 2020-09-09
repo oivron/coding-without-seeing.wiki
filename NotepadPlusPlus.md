@@ -102,14 +102,18 @@ Resten av framgangsmåten er som beskrevet for python.exe.
 - Tale følger i menyer og dialoger, men ikke i code completion. Navigering i grensesnittet gir ingen tale, men man får skriveekko.
 - Talen følger i console-vinduet (NppExec)
 
-## Notepad++
+## Detaljer
+<details>
+<summary>Klikk for å utvide.</summary>
+
+### Notepad++
 
 - Nettsted: [notepad-plus-plus.org](https://notepad-plus-plus.org/)
 - Utviklet i: C++
 - Plattformer: MS Windows
 - Distribusjon: Fritt nedlastbar
 
-## Egenskaper
+### Egenskaper
 
 - console: ja, via plugin (NppExec)
 - debugging: nei
@@ -118,7 +122,7 @@ Resten av framgangsmåten er som beskrevet for python.exe.
 - automatisk formatering av kode: nei
 - code completion: ja
 - intelligent code completion: nei
-## Versjonsinfo
+### Versjonsinfo
 
 - Windows 10 1809
 - Python 3.7.3
@@ -127,5 +131,6 @@ Resten av framgangsmåten er som beskrevet for python.exe.
 - Supernova 18.02
 - JAWS 2019.1906
 - NVDA 2019.1.1
+</details>
 
 Neste: [Pythonista](https://github.com/oivron/a11y-coding/wiki/Pythonista)
