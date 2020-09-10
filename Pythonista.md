@@ -5,12 +5,10 @@ Pythonista er et utviklingsmiljø for å skrive Python-script for iOS på iPad e
 Nettsted:
 [omz-software.com/pythonista](omz-software.com/pythonista)
 
-## Tilgjengelighet Pythonista
+## Tilgjengelighet for synshemmede
 Det finnes en del tilpasningsmuligheter i appen. Du kan for eksempel velge blant flere themes. Flere av dem har ganske god kontrast mellom tekst og bakgrunn. Du kan også velge mellom ulike skrifttyper og skriftstørrelser, men det ser ut til at dette bare gjelder for editoren. All annen tekst forblir upåvirket av slike endringer. Når du bruker appen med eksternt tastatur, er en del hurtigtaster tilgjengelig.
 
 For blinde anbefaler vi å bruke leselist med punkttastatur. Det er mulig å bruke appen kun med eksternt tastatur, men det er tyngre å jobbe på denne måten. Pythonista med leselist og VoiceOver fungerer ganske bra. Har eleven leselist med punkttastatur, finnes alle VoiceOvers standard hurtigtaster tilgjengelig.
-
-## Detaljer om Pythonista
 
 ### **Tilpasninger i Pythonista**
 
