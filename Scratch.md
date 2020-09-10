@@ -2,8 +2,6 @@
 
 Scratch er et blokkbasert programmeringsspråk.
 
-Nettsted: [scratch.mit.edu](https://scratch.mit.edu/)
-
 ## Tilgjengelighet for synshemmede
 
 ### Windows
@@ -15,13 +13,10 @@ Nettsted: [scratch.mit.edu](https://scratch.mit.edu/)
 <details>
 <summary>Klikk for å utvide.</summary>
 
-### Plattformer
+### Scratch
 
-Appen kan kjøres på:
-* Windows 10
-* macOS
-* ChromeOS
-* Android
+* Nettsted: [scratch.mit.edu](https://scratch.mit.edu/)
+* Appen kan kjøres på: Windows 10, macOS, ChromeOS, Android
 
 ### Testmiljø
 
