@@ -132,5 +132,3 @@ Resten av framgangsmåten er som beskrevet for python.exe.
 - JAWS 2019.1906
 - NVDA 2019.1.1
 </details>
-
-Neste: [Pythonista](https://github.com/oivron/a11y-coding/wiki/Pythonista)
