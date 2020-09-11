@@ -54,7 +54,7 @@ Du kan lage en tilsvarende makro for uflash.exe som du gjorde for python.exe. Fo
 
 Resten av framgangsmåten er som beskrevet for python.exe.
 
-## Tilgjengelighet
+## Tilgjengelighet for synshemmede
 
 ### Tilpasningsmuligheter
 
