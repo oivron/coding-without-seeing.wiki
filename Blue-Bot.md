@@ -1,3 +1,5 @@
+![Skjermdump av Blue-Bot](https://github.com/oivron/coding-without-seeing/blob/master/img/Notepad%2B%2B.png)
+
 ## Tilgjengelighet for synshemmede
 
 ### Windows
