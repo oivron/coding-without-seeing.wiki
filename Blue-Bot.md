@@ -4,6 +4,8 @@ Bee-Bot er en frittstående robot som kan programmeres direkte, via tilbehør, e
 
 ## Tilgjengelighet for synshemmede
 
+Nedenfor har vi vurdert tilgjengelighet til appen.
+
 ### Windows
 Det finnes noen enkle tilpasningsmuligheter. Du kan endre bakgrunnsfargen og farge på knappene. Det kan være litt å hente på dette, men mulighetene er ikke imponerende.
 
