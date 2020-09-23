@@ -1,6 +1,6 @@
 ![Skjermdump av Blue-Bot](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
 
-Bee-Bot er en frittstående robot som kan programmeres direkte, via tilbehør, eller ved hjelp av en app.
+Blue-Bot er en frittstående robot som kan programmeres direkte, via tilbehør, eller ved hjelp av en app.
 
 ## Tilgjengelighet for synshemmede
 
