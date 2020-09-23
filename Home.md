@@ -1,8 +1,7 @@
 # Velkommen!
 
-Dette er et forsøk på å kartlegge hvordan ulike kodeverktøy fungerer for synshemmede.
+Vi vurderer hvor universelt utformet de ulike verktøyene er ved å se på:
 
-* Vurdering av innbygget funksjonalitet.
-* Test med skjermleser.
-* Test med skjermforstørring.
-
+* innbygget funksjonalitet.
+* hvor godt de fungerer med skjermlesere.
+* hvor godt de fungerer med skjermforstørring.
