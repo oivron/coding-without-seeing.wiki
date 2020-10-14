@@ -42,7 +42,7 @@ Hvis du skal bruke Notepad++ til å programmere micro:bit, trenger du i prinsipp
 
 uflash installeres slik:
 
-        pip install uflash
+    pip install uflash
 
 Konvertering til hex-format og overføring til micro:bit gjøres slik:
 
