@@ -495,16 +495,16 @@ oversikt over hva kodene betyr finnes du på
 <https://docs.pylint.org/en/1.6.0/features.html>:
 
 ```
-// unused-wildcard-import (W0614): Unused import %s from wildcard import.
-// Used when an imported module or variable is not used from a ‘from X //import \*’ style import.
-// missing-docstring (C0111): Missing %s docstring Used when a module, function, class
-// or method has no docstring. Some special methods like __init_\_ doesn’t necessary require a docstring.
-// wildcard-import (W0401): Wildcard import %s Used when from module import //\* is detected.
-// wrong-import-order (C0411): %s comes before %s Used when PEP8 import order is not respected
-// (standard imports first, then third-party libraries, then local imports).
-// wrong-import-position (C0413): Import “%s” should be placed at the top of the module Used
+// unused-wildcard-import (W0614): Unused import %s from wildcard import. Used when an imported module
+// or variable is not used from a ‘from X import *’ style import.
+// missing-docstring (C0111): Missing %s docstring Used when a module, function, class or method has
+// no docstring. Some special methods like __init__ doesn’t necessary require a docstring.
+// wildcard-import (W0401): Wildcard import %s Used when from module import * is detected.
+// wrong-import-order (C0411): %s comes before %s Used when PEP8 import order is not respected (standard
+// imports first, then third-party libraries, then local imports).
+// wrong-import-position (C0413): Import “%s” should be placed at the top of the module. Used
 // when code and imports are mixed.
-// import-error (E0401): Unable to import %s Used when pylint has been unable to import a module.
+// import-error (E0401): Unable to import %s. Used when pylint has been unable to import a module.
 "python.linting.pylintArgs": [  
    "--disable=W0614",
    "--disable=C0111",
