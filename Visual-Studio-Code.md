@@ -458,32 +458,35 @@ innstillinger (med standardverdi) som kan være relevante:
 ```
 
 ```
-// Duration in seconds between each automatic git fetch, when \`git.autofetch\` is enabled.
+// Duration in seconds between each automatic git fetch, when `git.autofetch` is enabled.
 "git.autofetchPeriod": 180
 ```
 
+```
 // Ignores the warning when Git is missing.
-
 "git.ignoreMissingGitWarning": false
+```
 
+```
 // When enabled, will show the watermark tips when no editor is open.
-
 "workbench.tips.enabled": true
+```
 
-// The default language mode that is assigned to new files. If configured //to
-\`\${activeEditorLanguage}\`, will use the language mode of the currently
-//active text editor if any.
-
+```
+// The default language mode that is assigned to new files. If configured //to \`\${activeEditorLanguage}\`,
+// will use the language mode of the currently active text editor if any.
 "files.defaultLanguage": ""
+```
 
+```
 // Controls whether the terminal bell is enabled.
-
 "terminal.integrated.enableBell": false
+```
 
-// Arguments passed in. Each argument is a separate item in the array. See
-//below.
-
+```
+// Arguments passed in. Each argument is a separate item in the array. See below.
 "python.linting.pylintArgs": []
+```
 
 ### Pylint arguments
 
@@ -491,39 +494,24 @@ Her er et eksempel på innstillinger for pylint som kan være hensiktsmessige. E
 oversikt over hva kodene betyr finnes du på
 <https://docs.pylint.org/en/1.6.0/features.html>:
 
-// unused-wildcard-import (W0614): Unused import %s from wildcard import //Used
-when an imported module or variable is not used from a ‘from X //import \*’
-style import.
-
-// missing-docstring (C0111): Missing %s docstring Used when a module,
-//function, class or method has no docstring.Some special methods like
-//__init_\_ doesn’t necessary require a docstring.
-
-// wildcard-import (W0401): Wildcard import %s Used when from module import //\*
-is detected.
-
-// wrong-import-order (C0411): %s comes before %s Used when PEP8 import //order
-is not respected (standard imports first, then third-party //libraries, then
-local imports)
-
-// wrong-import-position (C0413): Import “%s” should be placed at the top //of
-the module Used when code and imports are mixed
-
-// import-error (E0401): Unable to import %s Used when pylint has been //unable
-to import a module.
-
+```
+// unused-wildcard-import (W0614): Unused import %s from wildcard import.
+// Used when an imported module or variable is not used from a ‘from X //import \*’ style import.
+// missing-docstring (C0111): Missing %s docstring Used when a module, function, class
+// or method has no docstring. Some special methods like __init_\_ doesn’t necessary require a docstring.
+// wildcard-import (W0401): Wildcard import %s Used when from module import //\* is detected.
+// wrong-import-order (C0411): %s comes before %s Used when PEP8 import order is not respected
+// (standard imports first, then third-party libraries, then local imports).
+// wrong-import-position (C0413): Import “%s” should be placed at the top of the module Used
+// when code and imports are mixed.
+// import-error (E0401): Unable to import %s Used when pylint has been unable to import a module.
 "python.linting.pylintArgs": [  
-"--disable=W0614",
-
-"--disable=C0111",
-
-"--disable=W0401",
-
-"--disable=C0411",
-
-"--disable=C0413",
-
-"--disable=E0401"  
+   "--disable=W0614",
+   "--disable=C0111",
+   "--disable=W0401",
+   "--disable=C0411",
+   "--disable=C0413",
+   "--disable=E0401"  
 ]
 
 # Visual Studio Code
