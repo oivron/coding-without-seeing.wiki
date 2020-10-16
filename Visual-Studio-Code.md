@@ -232,7 +232,7 @@ anbefalinger under avsnittet Relevante innstillinger.
 Dette er en enklere måte å vise feil og advarsler på enn å bruke F8/Shift+F8 (se
 Errors and Warnings nedenfor).
 
-### Debug Console Ctrl+Shift+Y og Terminal Ctrl+Ø
+### Terminal Ctrl+Ø
 
 Ved debugging vises resultatet av debuggingen seg i panelet Terminal
 (**Ctrl+Ø**). Vær klar over at Terminal kan inneholde flere terminaler eller
