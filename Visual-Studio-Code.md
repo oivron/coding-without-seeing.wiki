@@ -71,9 +71,9 @@ Visual Studio Code har støtte for nesten alle de viktige
     TypeScript, HTML, CSS), mens andre (for eksempel Python) krever en såkalt
     extension.
 
-10.  Åpne Extensions (Ctrl+Shift+X). Dette gir deg et nytt felt til venstre i programvinduet.
+10.  Åpne Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
 
-11.  Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen Python fra Microsoft ved å velge den grønne Install-knappen.
+11.  Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen **Python** fra **Microsoft** ved å velge den grønne Install-knappen.
 
 12.  Start Visual Studio Code på nytt.
 
