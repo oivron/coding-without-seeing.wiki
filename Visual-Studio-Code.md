@@ -540,7 +540,7 @@ oversikt over hva kodene betyr finnes du på
 
 -   console: ja
 
--   debugging:
+-   debugging: ja
 
 -   syntax highlighting: ja
 
