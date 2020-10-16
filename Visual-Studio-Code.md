@@ -4,6 +4,13 @@ Visual Studio Code har de siste årene vært verdens mest populære
 kildekodeeditor. Programmet har mange muligheter og har mye funksjonalitet som
 synshemmede kan dra nytte av.
 
+Dette dokumentet:
+
+-   forklarer hvordan Visual Studio Code kan installeres for programmering med Python
+-   beskriver mye av funksjonaliteten i programmet
+-   forklarer hvordan programmet fungerer for synshemmede (med hovedvekt på skjermleserne NVDA og JAWS)
+-   viser anbefalte innstillinger
+
 # Installasjon og klargjøring (Windows)
 
 Denne beskrivelsen forklarer hvordan du kan installere Visual Studio Code for
