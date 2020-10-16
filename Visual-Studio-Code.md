@@ -353,9 +353,11 @@ ikke alle funksjoner i programmet har tilordnet hurtigtaster som standard.
     riktig sted, men oppdateres ikke alltid på leselista. Med NVDA ser ikke
     dette ut til å være noe problem.
 
-## Relevante innstillinger (settings.json)
+## Relevante innstillinger
 <details>
 <summary>Klikk for å utvide.</summary>
+
+### settings.json
 
 Visual Studio Code har mange innstillinger som kan tilpasses. En del av dem kan
 ha mye å si for hvordan programmet oppleves for elever som bruker skjermleser og
