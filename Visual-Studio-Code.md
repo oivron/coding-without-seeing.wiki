@@ -66,14 +66,14 @@ beskrivelsen er mer generell.
 
 ### Extensions
 
-10.  Visual Studio Code har støtte for nesten alle de viktige
+Visual Studio Code har støtte for nesten alle de viktige
     programmeringsspråkene. Noen av disse støttes uten videre (JavaScript,
     TypeScript, HTML, CSS), mens andre (for eksempel Python) krever en såkalt
-    extension. Slike utvidelser kan legges til ved å gå inn på Extensions
-    (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
+    extension.
 
-11.  Søk etter ønsket extension fra søkefeltet øverst i dette feltet. Installer
-    utvidelsen ved å velge den grønne Install-knappen.
+10.  Åpne Extensions (Ctrl+Shift+X). Dette gir deg et nytt felt til venstre i programvinduet.
+
+11.  Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen Python fra Microsoft ved å velge den grønne Install-knappen.
 
 12.  Start Visual Studio Code på nytt.
 
