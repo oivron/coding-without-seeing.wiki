@@ -62,7 +62,7 @@ beskrivelsen er mer generell.
 1.  Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer
     du oppretter blir lagret i denne mappen.
 
-![Del av skjermbilde av Visual Studio Code med Extensions-feltet åpent.](media/4d5f7b03bd34ceb6dcae1530310de6ab.png)
+![Del av skjermbilde av Visual Studio Code med Extensions-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Extension.png)
 
 ### Extensions
 
