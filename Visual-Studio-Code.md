@@ -44,38 +44,38 @@ beskrivelsen er mer generell.
 
 ### Legg til mappe
 
-1.  Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt
+5.  Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt
     felt til venstre i programvinduet.
 
-2.  I Explorer-feltet vil det stå: «You have not yet opened a folder».
+6.  I Explorer-feltet vil det stå: «You have not yet opened a folder».
 
-3.  Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
+7.  Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
 
 ![Dialogen Open folder.](https://github.com/oivron/coding-without-seeing/blob/master/img/Open%20dialog.png)
 
-1.  Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende
+8.  Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende
     navn, for eksempel koding, programmering e.l. Gå inn i den nye mappen og
     velg deretter knappen **Velg mappe**.
 
 ![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Explorer.png)
 
-1.  Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer
+9.  Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer
     du oppretter blir lagret i denne mappen.
 
 ![Del av skjermbilde av Visual Studio Code med Extensions-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Extension.png)
 
 ### Extensions
 
-1.  Visual Studio Code har støtte for nesten alle de viktige
+10.  Visual Studio Code har støtte for nesten alle de viktige
     programmeringsspråkene. Noen av disse støttes uten videre (JavaScript,
     TypeScript, HTML, CSS), mens andre (for eksempel Python) krever en såkalt
     extension. Slike utvidelser kan legges til ved å gå inn på Extensions
     (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
 
-2.  Søk etter ønsket extension fra søkefeltet øverst i dette feltet. Installer
+11.  Søk etter ønsket extension fra søkefeltet øverst i dette feltet. Installer
     utvidelsen ved å velge den grønne Install-knappen.
 
-3.  Start Visual Studio Code på nytt.
+12.  Start Visual Studio Code på nytt.
 
 # Tilgjengelighet for synshemmede
 
