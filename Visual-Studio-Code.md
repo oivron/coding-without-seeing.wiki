@@ -13,7 +13,7 @@ beskrivelsen er mer generell.
 
 ## Python
 
-![Første dialogboks i installasjonsveiviseren for Python.](media/2c41dcda9cbd835792751b465e5401df.png)
+![Første dialogboks i installasjonsveiviseren for Python.](https://github.com/oivron/coding-without-seeing/blob/master/img/python.png)
 
 1.  Last ned Python 3 fra
     [python.org/downloads](https://www.python.org/downloads/).
@@ -26,7 +26,7 @@ beskrivelsen er mer generell.
 
 ## Visual Studio Code
 
-![Skjermbilde av Visual Studio Code med Welcome-dokumentet åpent.](media/bfb054ac9f92a16474203d4e5555527a.png)
+![Skjermbilde av Visual Studio Code med Welcome-dokumentet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/Visual%20Studio%20Code.png)
 
 ### Installasjon
 
@@ -40,7 +40,7 @@ beskrivelsen er mer generell.
 
 4.  Åpne programmet.
 
-![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](media/121095126e5d097001ccefa0d3e5988f.png)
+![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Open.png)
 
 ### Legg til mappe
 
