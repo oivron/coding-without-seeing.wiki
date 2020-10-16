@@ -426,8 +426,8 @@ innstillinger (med standardverdi) som kan være relevante:
 ```
 
 ```
-// Controls whether opened editors show as preview. Preview editors are reused until they are explicitly set to be kept open (e.g. via double click or
-editing) and show up with an italic font style.
+// Controls whether opened editors show as preview. Preview editors are reused until they are explicitly
+// set to be kept open (e.g. via double click or editing) and show up with an italic font style.
 "workbench.editor.enablePreview": true
 ```
 
@@ -437,37 +437,30 @@ editing) and show up with an italic font style.
 ```
 
 ```
-// When enabled, recommendations will not be fetched or shown unless
-//specifically requested by the user. Some recommendations are fetched from a Microsoft online service.
+// When enabled, recommendations will not be fetched or shown unless specifically requested by the user.
+// Some recommendations are fetched from a Microsoft online service.
 "extensions.showRecommendationsOnlyOnDemand": false
 ```
 
-// Controls which editor is shown at startup, if none are restored from the
-//previous session.
-
+```
+// Controls which editor is shown at startup, if none are restored from the previous session.
 // - none: Start without an editor.
-
 // - welcomePage: Open the Welcome page (default).
-
-// - readme: Open the README when opening a folder that contains one, //fallback
-to 'welcomePage' otherwise.
-
-// - newUntitledFile: Open a new untitled file (only applies when opening //an
-empty workspace).
-
-// - welcomePageInEmptyWorkbench: Open the Welcome page when opening an //empty
-workbench.
-
+// - readme: Open the README when opening a folder that contains one, fallback to 'welcomePage' otherwise.
+// - newUntitledFile: Open a new untitled file (only applies when opening an empty workspace).
+// - welcomePageInEmptyWorkbench: Open the Welcome page when opening an empty workbench.
 "workbench.startupEditor": "welcomePage"
+```
 
+```
 // Whether git is enabled.
-
 "git.enabled": true
+```
 
-// Duration in seconds between each automatic git fetch, when
-//\`git.autofetch\` is enabled.
-
+```
+// Duration in seconds between each automatic git fetch, when \`git.autofetch\` is enabled.
 "git.autofetchPeriod": 180
+```
 
 // Ignores the warning when Git is missing.
 
