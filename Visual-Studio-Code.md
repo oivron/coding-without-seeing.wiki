@@ -1,4 +1,4 @@
-![Skjermdump av Visual Studio Code](https://github.com/oivron/coding-without-seeing/blob/master/img/Visual%20Studio%20Code.png)
+![Skjermdump av Visual Studio Code](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
 
 Visual Studio Code har de siste årene vært verdens mest populære
 kildekodeeditor. Programmet har mange muligheter og har mye funksjonalitet som
