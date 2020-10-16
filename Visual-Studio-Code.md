@@ -1,4 +1,4 @@
-![Skjermdump av Visual Studio Code](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
+![Visual Studio Code med Python](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
 
 Visual Studio Code har de siste årene vært verdens mest populære
 kildekodeeditor. Programmet har mange muligheter og har mye funksjonalitet som
@@ -51,13 +51,13 @@ beskrivelsen er mer generell.
 
 3.  Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
 
-![Åpne-dialogen som kommer fram når man oppretter en ny mappe i Visual Studio Code.](media/dad625dd86693631e4f1f9fa751f0119.png)
+![Dialogen Open folder.](https://github.com/oivron/coding-without-seeing/blob/master/img/Open%20dialog.png)
 
 1.  Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende
     navn, for eksempel koding, programmering e.l. Gå inn i den nye mappen og
     velg deretter knappen **Velg mappe**.
 
-![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](media/6ef7e053f5d18c5c99a0bee4901c4a1f.png)
+![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Explorer.png)
 
 1.  Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer
     du oppretter blir lagret i denne mappen.
