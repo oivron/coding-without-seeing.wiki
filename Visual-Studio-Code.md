@@ -354,6 +354,8 @@ ikke alle funksjoner i programmet har tilordnet hurtigtaster som standard.
     dette ut til å være noe problem.
 
 ## Relevante innstillinger (settings.json)
+<details>
+<summary>Klikk for å utvide.</summary>
 
 Visual Studio Code har mange innstillinger som kan tilpasses. En del av dem kan
 ha mye å si for hvordan programmet oppleves for elever som bruker skjermleser og
@@ -514,6 +516,7 @@ oversikt over hva kodene betyr finnes du på
    "--disable=E0401"  
 ]
 ```
+</details>
 
 # Visual Studio Code
 
