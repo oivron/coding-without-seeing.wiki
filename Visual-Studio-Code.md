@@ -473,7 +473,7 @@ innstillinger (med standardverdi) som kan være relevante:
 ```
 
 ```
-// The default language mode that is assigned to new files. If configured //to \`\${activeEditorLanguage}\`,
+// The default language mode that is assigned to new files. If configured //to `${activeEditorLanguage}`,
 // will use the language mode of the currently active text editor if any.
 "files.defaultLanguage": ""
 ```
