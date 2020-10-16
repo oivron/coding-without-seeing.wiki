@@ -363,48 +363,42 @@ Brukerinnstillingene nås fra **File \> Preferences \> Settings** eller ved å
 "settings", og velg **Open Settings (JSON)**). Nedenfor finner du noen
 innstillinger (med standardverdi) som kan være relevante:
 
-// Controls whether the editor should run in a mode where it is optimized // for
-screen readers.
-
-// - auto: The editor will use platform APIs to detect when a Screen Reader //is
-attached.
-
-// - on: The editor will be permanently optimized for usage with a Screen //
-Reader.
-
+```
+// Controls whether the editor should run in a mode where it is optimized for screen readers.
+// - auto: The editor will use platform APIs to detect when a Screen Reader is attached.
+// - on: The editor will be permanently optimized for usage with a Screen Reader.
 // - off: The editor will never be optimized for usage with a Screen Reader.
-
 "editor.accessibilitySupport": "auto"
+```
 
+```
 // Controls the font family.
-
 "editor.fontFamily": "Consolas, 'Courier New', monospace"
+```
 
+```
 // Specifies the color theme used in the workbench.
-
 "workbench.colorTheme": "Default Dark+"
+```
 
-// Controls whether suggestions (code completion) should automatically show //
-up while typing.
-
+```
+// Controls whether suggestions (code completion) should automatically show up while typing.
 "editor.quickSuggestions": {
-
-"other": true,
-
-"comments": false,
-
-"strings": false
-
+   "other": true,
+   "comments": false,
+   "strings": false
 }
+```
 
+```
 // Controls whether the hover is shown.
-
 "editor.hover.enabled": true
+```
 
-// Enables a pop-up that shows parameter documentation and type information //
-as you type.
-
+```
+// Enables a pop-up that shows parameter documentation and type information as you type.
 "editor.parameterHints.enabled": true
+```
 
 // Highlight matching brackets.
 
