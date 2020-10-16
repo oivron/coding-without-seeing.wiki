@@ -1,4 +1,4 @@
-![Et bilde som inneholder skjermbilde, overvåke, skjerm, sitter Automatisk generert beskrivelse](media/bc86842e95d1d0d072f404058bb72f42.png)
+![Skjermdump av Visual Studio Code](https://github.com/oivron/coding-without-seeing/blob/master/img/Visual%20Studio%20Code.png)
 
 Visual Studio Code har de siste årene vært verdens mest populære
 kildekodeeditor. Programmet har mange muligheter og har mye funksjonalitet som
