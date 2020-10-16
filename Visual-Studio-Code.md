@@ -518,7 +518,11 @@ oversikt over hva kodene betyr finnes du på
 ```
 </details>
 
-# Visual Studio Code
+# Detaljer
+<details>
+<summary>Klikk for å utvide.</summary>
+
+## Visual Studio Code
 
 -   <https://code.visualstudio.com/>
 
@@ -526,7 +530,7 @@ oversikt over hva kodene betyr finnes du på
 
 -   Plattformer: Windows, Linux, macOS
 
-# Egenskaper
+## Egenskaper
 
 -   console: ja
 
@@ -542,7 +546,7 @@ oversikt over hva kodene betyr finnes du på
 
 -   intelligent code completion: ja
 
-# Versjonsinfo testmiljø
+## Versjonsinfo testmiljø
 
 -   Python 3.7.3
 
@@ -555,3 +559,4 @@ oversikt over hva kodene betyr finnes du på
 -   JAWS 2019
 
 -   NVDA 2019.2
+</details>
