@@ -400,42 +400,47 @@ innstillinger (med standardverdi) som kan være relevante:
 "editor.parameterHints.enabled": true
 ```
 
+```
 // Highlight matching brackets.
-
 "editor.matchBrackets": "always"
+```
 
+```
 // Controls whether the minimap (code outline, overview) is shown.
-
 "editor.minimap.enabled": true
+```
 
+```
 // Whether to lint (errors and warnings) Python files using pylint.
-
 "python.linting.pylintEnabled": true
+```
 
+```
 // Controls when the debug view should open.
-
 "debug.openDebug": "openOnFirstSessionStart"
+```
 
+```
 // Controls the visibility of the activity bar in the workbench.
-
 "workbench.activityBar.visible": true
+```
 
-// Controls whether opened editors show as preview. Preview editors are //reused
-until they are explicitly set to be kept open (e.g. via double //click or
+```
+// Controls whether opened editors show as preview. Preview editors are reused until they are explicitly set to be kept open (e.g. via double click or
 editing) and show up with an italic font style.
-
 "workbench.editor.enablePreview": true
+```
 
-// When enabled, the notifications for extension recommendations will not // be
-shown.
-
+```
+// When enabled, the notifications for extension recommendations will not be shown.
 "extensions.ignoreRecommendations": false
+```
 
+```
 // When enabled, recommendations will not be fetched or shown unless
-//specifically requested by the user. Some recommendations are fetched from //a
-Microsoft online service.
-
+//specifically requested by the user. Some recommendations are fetched from a Microsoft online service.
 "extensions.showRecommendationsOnlyOnDemand": false
+```
 
 // Controls which editor is shown at startup, if none are restored from the
 //previous session.
