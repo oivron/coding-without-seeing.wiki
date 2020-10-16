@@ -6,17 +6,14 @@ synshemmede kan dra nytte av.
 
 Dette dokumentet:
 
--   forklarer hvordan Visual Studio Code kan installeres for programmering med Python
+-   forklarer hvordan Visual Studio Code kan installeres for programmering med Python i Windows
 -   beskriver mye av funksjonaliteten i programmet
 -   forklarer hvordan programmet fungerer for synshemmede (med hovedvekt på skjermleserne NVDA og JAWS)
 -   viser anbefalte innstillinger
 
-# Installasjon og klargjøring (Windows)
+# Installasjon (Windows)
 
-Denne beskrivelsen forklarer hvordan du kan installere Visual Studio Code for
-koding i Python. Hvis du skal bruke Visual Studio Code til å programmere
-micro:bit, finnes en egen veileder som beskriver installasjon og bruk. Denne
-beskrivelsen er mer generell.
+Dette er en generell forklaring av hvordan du kan installere Visual Studio Code for koding i Python. Hvis du skal bruke Visual Studio Code til å programmere micro:bit, finnes en egen veileder som beskriver installasjon og bruk.
 
 ## Python
 
