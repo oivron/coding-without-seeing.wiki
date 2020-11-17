@@ -252,12 +252,20 @@ Pil opp og ned for å bla i kommandohistorikken). Det siste kan løses ved å br
 Ctrl+Ø for å gå til terminal. Da vil du komme tilbake til terminalvinduet og ha
 mulighet til å skrive kommandoer.
 
-Terminalvinduet fungerer bedre med NVDA. Med **Ctrl+Pil opp** og **Ctrl+Pil
-ned** og ned kan du bla i innholdet. Nå vil du dessuten få tilgang til innhold
-lenger opp i vinduet (som ikke er synlig på skjermen). Men det kan være
-nødvendig å bruke **Ins+mellomrom** for å bytte tilbake til Focus mode før du
-kan trykke Enter slik at du får anledning til å skrive kommandoer i
-terminalvinduet eller bruke Pil opp og ned for å bla i historikken.
+Terminalvinduet fungerer bedre med NVDA. Men det er viktig å være klar over at du må forholde deg både til terminalen både i Focus mode og Browse mode. Hvis du skal skrive noe i terminalen (en kommando eller input til et program), må du bruke Forms mode. Forms mode blir valgt automatisk når du går til terminalen. Men hvis du skal lese det som står i terminalen, må du bruke Browse mode. Bruk terminalen slik:
+- Gå til terminal (**Ctrl+Ø**) (du er i Focus mode)
+- Du kan begynne å skrive umiddelbart (tale og leselist viser det du skriver, men er upålitelige og markørposisjon på leselist er feil)
+- Leselist viser ikke innholdet hvis du bruker autofullfør på kommandoer (**Tab**)
+- Når et program ber om input, vil talen lese dette. Vil du lese dette flere ganger, kan du bruke **Ctrl+Pil ned** eller **Ctrl+Pil opp** (du går da i Browse mode)
+- For å skrive mer, gå først tilbake til Focus mode med **Enter**
+
+#### Alternativ terminal med PowerShell
+Det er mulig å bruke en alternativ terminal der du slipper å forholde deg tilø både Froms mode og Browse mode. Du må da åpne PowerShell og kjøre programmene dine der:
+- Åpne PowerShell fra Visual Studio Code med **Ctrl+Shift+C**
+- Du kommer inn i PowerShell i samme mappe som du jobbet i Visual Studio Code
+- Du vil nå kun forholde deg til Forms mode og vil få bedre tale- og leseliststøtte
+- Gå tilbake til Visual Studio Code med Alt+Tab (du trenger ikke lukke PowerShell)
+- For å gå tilbake til PowerShell igjen, bruk Alt+Tab
 
 ## Funksjonalitet
 
