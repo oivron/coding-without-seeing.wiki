@@ -263,7 +263,8 @@ Terminalvinduet fungerer bedre med NVDA. Men det er viktig å være klar over at
 Det er mulig å bruke en alternativ terminal der du slipper å forholde deg tilø både Froms mode og Browse mode. Du må da åpne PowerShell og kjøre programmene dine der:
 - Åpne PowerShell fra Visual Studio Code med **Ctrl+Shift+C**
 - Du kommer inn i PowerShell i samme mappe som du jobbet i Visual Studio Code
-- Du vil nå kun forholde deg til Forms mode og vil få bedre tale- og leseliststøtte
+- Du vil nå få bedre tale- og leseliststøtte
+- Innholdet i vinduet kan leses med Num 7 og Num 9
 - Gå tilbake til Visual Studio Code med Alt+Tab (du trenger ikke lukke PowerShell)
 - For å gå tilbake til PowerShell igjen, bruk Alt+Tab
 
