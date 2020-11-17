@@ -21,11 +21,8 @@ Dette er en generell forklaring av hvordan du kan installere Visual Studio Code 
 
 1.  Last ned Python 3 fra
     [python.org/downloads](https://www.python.org/downloads/).
-
 2.  Kryss av for **Add Python to PATH**.
-
 3.  Kjør installasjonen ved å velge **Install Now**.
-
 4.  Velg **Close** når installasjonen er ferdig.
 
 ## Visual Studio Code
@@ -36,12 +33,9 @@ Dette er en generell forklaring av hvordan du kan installere Visual Studio Code 
 
 1.  Last ned Visual Studio Code fra
     [code.visualstudio.com](https://code.visualstudio.com/).
-
 2.  Kjør installasjonen.
-
 3.  Velg **I accept the agreement** og behold standardvalgene gjennom hele
     veiviseren.
-
 4.  Åpne programmet.
 
 ![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Open.png)
@@ -50,9 +44,7 @@ Dette er en generell forklaring av hvordan du kan installere Visual Studio Code 
 
 5.  Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt
     felt til venstre i programvinduet.
-
 6.  I Explorer-feltet vil det stå: «You have not yet opened a folder».
-
 7.  Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
 
 ![Dialogen Open folder.](https://github.com/oivron/coding-without-seeing/blob/master/img/Open%20dialog.png)
@@ -76,9 +68,7 @@ Visual Studio Code har støtte for nesten alle de viktige
     extension.
 
 10.  Åpne Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
-
 11.  Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen **Python** fra **Microsoft** ved å velge den grønne Install-knappen.
-
 12.  Start Visual Studio Code på nytt.
 
 # Tilgjengelighet for synshemmede
@@ -92,15 +82,10 @@ Visual Studio Code har gode tilpasningsmuligheter, mange hurtigtaster og
 fungerer godt med hjelpemiddelteknologi:
 
 -   Tilpasning av farger og kontrast
-
 -   Tilpasning av programvinduets utseende
-
 -   Forstørring
-
 -   Støtte for skjermlesere
-
 -   Mange hurtigtaster
-
 -   Veksling av Tab-funksjonalitet
 
 Til sammen kan dette gjøre at en del elever med moderat og alvorlig
@@ -329,7 +314,6 @@ Denne funksjonaliteten viser eller skjuler blokker av programkoden etter behov.
     gjennom først. Men JAWS lar deg ikke få vite om koden er skjult eller ikke.
     Bruker du leselist (tastene Ned eller Neste), vises all kode uansett, både
     den som er skjult og den som er synlig.
-
 -   NVDA: Fungerer, men kan være vanskelig å bruke. Tre prikker på slutten av en
     kodelinje indikerer at denne kodeblokken er skjult. Men disse prikkene vises
     ikke på leselist og leses heller ikke med talen.
@@ -343,10 +327,8 @@ aktuelle linja i fila. Hver gang du trykker **F8**, kommer du til neste feil.
 -   NVDA og JAWS: F8 tar deg automatisk til neste feil eller advarsel i koden.
     Talen leser dette automatisk, men feilmeldingen kommer ikke fram på
     leselist.
-
 -   I stedet for å bruke denne funksjonen, er det bedre å vise feil og advarsler
     i panelet Problems (Ctrl+Shift+M) (beskrevet tidligere).
-
 -   Verken JAWS eller NVDA viser som standard noen av tekstattributtene som
     brukes i editoren (utheving og understrekning i ulike farger).
 
@@ -360,7 +342,6 @@ ikke alle funksjoner i programmet har tilordnet hurtigtaster som standard.
 
 -   JAWS og NVDA: Man kan navigere i koden både med piltastene og leselista.
     Innrykk i koden vises. Men navigering med leselist kan være upålitelig.
-
 -   Når du bruker markørhenterne med JAWS, må du ofte trykke to ganger før
     markøren kommer til riktig celle. Det vil si, markøren kommer alltid til
     riktig sted, men oppdateres ikke alltid på leselista. Med NVDA ser ikke
@@ -540,38 +521,25 @@ oversikt over hva kodene betyr finnes du på
 ## Visual Studio Code
 
 -   <https://code.visualstudio.com/>
-
 -   Utviklet i: Webapplikasjon utviklet i TypeScript, JavaScript og CSS.
-
 -   Plattformer: Windows, Linux, macOS
 
 ## Egenskaper
 
 -   console: ja
-
 -   debugging: ja
-
 -   syntax highlighting: ja
-
 -   syntax checking: ja
-
 -   automatisk formatering av kode: ja
-
 -   code completion: ja
-
 -   intelligent code completion: ja
 
 ## Versjonsinfo testmiljø
 
 -   Python 3.7.3
-
 -   Visual Studio Code 1.38.1
-
 -   Visual Studio Code Extension Python 2019.9.34911 (ms-python.python)
-
 -   Windows 10 Enterprise 1903
-
 -   JAWS 2019
-
 -   NVDA 2019.2
 </details>
