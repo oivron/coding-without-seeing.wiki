@@ -1,29 +1,12 @@
 ![Skjermdump av Blue-Bot](https://github.com/oivron/coding-without-seeing/blob/master/img/BlueBot.PNG)
 
-Blue-Bot er en frittstående robot som kan programmeres direkte, via tilbehør, eller ved hjelp av en app.
+Blue-Bot-appen kan brukes sammen med Blue-Bot, men ikke med Bee-Bot. Appen har enkel tilpasning for farger på bakgrunn og knapper. Mulighetene er svært begrensede og gjelder bare for Windows.
 
-## Tilgjengelighet for synshemmede
+Appen bør fungere greit ved relativt lav forstørring. Du kan aktivere Windows Forstørrelsesprogram i Windows eller Zoom på iPad. Eventuelt et frittstående forstørrelsesprogram hvis eleven har. Du kan også prøve Windows Fargefiltre hvis det er behov for å endre kontraster i appen. På iOS vil du tilsvarende kunne bruke Zoom for forstørring, eventuelt kombinert med Zoomfiltre for fargeinvertering og kontrastforsterkning. Men tilpasning av fargene i appen kan være utfordrende siden appen bruker mange ulike fargekombinasjoner. Windows høykontrast fungerer ikke. Det er viktig at tilpasninger prøves ut med den enkelte elev.
 
-Nedenfor har vi vurdert tilgjengelighet til appen.
+Når du har laget en kodesekvens i appen, kan du få Blue-Bot til å utføre koden. Da kan du følge roboten på skjermen og se at roboten beveger seg der. Samtidig kan den fysiske Blue-Bot-roboten utføre den samme koden. Å følge roboten på skjermen er vanskelig for elever med synsnedsettelse.
 
-### Windows
-Det finnes noen enkle tilpasningsmuligheter. Du kan endre bakgrunnsfargen og farge på knappene. Det kan være litt å hente på dette, men mulighetene er ikke imponerende.
-
-Du kan zoome inn og ut på samme måte som i en nettleser (Ctrl+pluss/minus). Dette påvirker ikke valgt matte eller underlag, som faktisk blir mindre ved høyt zoom-nivå. Ved stor forstørring risikerer du at knappene i grensesnittet kommer i veien for hverandre.
-
-Denne appen kan nok brukes med skjermforstørring, men du skal ikke så høyt opp i forstørringsgrad før du mister oversikten. Allerede ved 2 ganger forstørring er dette utfordrende, særlig hvis du skal følge med på at roboten kjører rundt i et rutemønster. Hvis meningen er å kjøre en fysisk robot, vil det være enklere. Men det går an å skru forstørrelsen av og på etter behov.
-
-Tilpasning av farger ved hjelp av skjermforstørringsprogrammet kan hjelpe, men det er mange fargekombinasjoner som ikke vil fungere særlig godt. I grensesnittet benyttes forskjellige fargekombinasjoner på ulike knappegrupper. Du bør prøve deg fram for å finne det som vil fungere for den enkelte. Windows 10 høykontrast fungerer ikke.
-
-Dialogene kan være noe utfordrende å bruke siden de ikke oppfører seg slik man er vant til fra andre Windows-programmer. Du kan ikke gå ut av en dialog med Enter eller Escape. I stedet må du velge krysset øverst i høyre hjørne.
-
-Appen er ubrukelig med skjermleser. Verken JAWS, NVDA og Supernova klarer å lese noe av grensesnittet.
-
-### iOS
-Du kan ikke tilpasse farger på bakgrunn og knapper i iOS-versjonen.
-
-Appen bør kunne brukes med Zoom. Det enkleste er kanskje å bruke den med Zoom i fullskjerm. Du kan også bruke de forskjellige zoomfiltrene, men risikerer da å få fargekombinasjoner som kan være vanskelige for noen. Ellers gjelder noen av de samme utfordringene som med Windows-appen.
-Appen er ubrukelig med VoiceOver.
+Appen er ikke tilgjengelig for elever som bruker punktskrift.
 
 ## Detaljer
 <details>
