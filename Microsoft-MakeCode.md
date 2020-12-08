@@ -1,5 +1,3 @@
-Microsoft MakeCode 
-
 ![Microsoft MakeCodes programvindu](https://github.com/oivron/coding-without-seeing/blob/master/img/MakeCode.png)
 
 MakeCode er en kodeeditor som er utviklet for å programmere micro:bit. Den kan brukes til både blokk- og tekstbasert programmering. Den tekstbaserte editoren støtter både JavaScript og Python.
