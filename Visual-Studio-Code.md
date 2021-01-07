@@ -434,14 +434,6 @@ innstillinger (med standardverdi) som kan være relevante:
 "extensions.ignoreRecommendations": false
 ```
 
-~~
-```
-// When enabled, recommendations will not be fetched or shown unless specifically requested by the user.
-// Some recommendations are fetched from a Microsoft online service.
-"extensions.showRecommendationsOnlyOnDemand": false
-```
-~~
-
 ```
 // Controls which editor is shown at startup, if none are restored from the previous session.
 // - none: Start without an editor.
