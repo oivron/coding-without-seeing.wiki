@@ -437,7 +437,7 @@ innstillinger (med standardverdi) som kan være relevante:
 ```
 // When enabled, recommendations will not be fetched or shown unless specifically requested by the user.
 // Some recommendations are fetched from a Microsoft online service.
-"extensions.showRecommendationsOnlyOnDemand": false
+~~"extensions.showRecommendationsOnlyOnDemand": false~~
 ```
 
 ```
