@@ -1,10 +1,6 @@
 # Velkommen!
 
-Vi vurderer hvor universelt utformet de ulike verktøyene er ved å se på:
-
-* innbygget funksjonalitet.
-* hvor godt de fungerer med skjermlesere.
-* hvor godt de fungerer med skjermforstørring og høykontrast.
+Vi vurderer hvor universelt utformet de ulike verktøyene er. Vi ser på innbygget funksjonalitet, hvor godt de fungerer med skjermlesere og hvor godt de fungerer med skjermforstørring og høykontrast.
 
 - [Blue-Bot](https://github.com/oivron/coding-without-seeing/wiki/Blue-Bot)
 - [Microsoft MakeCode](https://github.com/oivron/coding-without-seeing/wiki/Microsoft-MakeCode)
