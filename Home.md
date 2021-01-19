@@ -6,10 +6,10 @@ Vi vurderer hvor universelt utformet de ulike verktøyene er ved å se på:
 * hvor godt de fungerer med skjermlesere.
 * hvor godt de fungerer med skjermforstørring og høykontrast.
 
-[Blue-Bot](https://github.com/oivron/coding-without-seeing/wiki/Blue-Bot)
-[Microsoft MakeCode](https://github.com/oivron/coding-without-seeing/wiki/Microsoft-MakeCode)
-[Notepad++](https://github.com/oivron/coding-without-seeing/wiki/NotepadPlusPlus)
-[micro:bit Python Editor](https://github.com/oivron/coding-without-seeing/wiki/Python-Editor)
-[Pythonista](https://github.com/oivron/coding-without-seeing/wiki/Pythonista)
-[Scratch](https://github.com/oivron/coding-without-seeing/wiki/Scratch)
-[Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code)
+- [Blue-Bot](https://github.com/oivron/coding-without-seeing/wiki/Blue-Bot)
+- [Microsoft MakeCode](https://github.com/oivron/coding-without-seeing/wiki/Microsoft-MakeCode)
+- [Notepad++](https://github.com/oivron/coding-without-seeing/wiki/NotepadPlusPlus)
+- [micro:bit Python Editor](https://github.com/oivron/coding-without-seeing/wiki/Python-Editor)
+- [Pythonista](https://github.com/oivron/coding-without-seeing/wiki/Pythonista)
+- [Scratch](https://github.com/oivron/coding-without-seeing/wiki/Scratch)
+- [Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code)
