@@ -1,4 +1,4 @@
-
+![Skjermdump av repl.it]()
 
 repl.it er en editor med ganske mange muligheter. Den kjøres i en nettleser og krever ingen nedlasting eller installasjon. Den kan brukes til Python og en rekke andre programmeringsspråk.
 
