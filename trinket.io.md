@@ -1,4 +1,4 @@
-![Skjermdump av trinket.io](https://github.com/oivron/a11y-coding/blob/master/img/pythonista.png)
+![Skjermdump av trinket.io]()
 
 trinket.io er en forholdsvis enkel editor uten så mye funksjonalitet. Den kjøres i en nettleser og krever ingen nedlasting eller installasjon. Den kan brukes til Python og enkelte andre programmeringsspråk.
 
