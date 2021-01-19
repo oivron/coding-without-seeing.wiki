@@ -12,4 +12,5 @@ Vi vurderer hvor universelt utformet de ulike verktøyene er ved å se på:
 - [micro:bit Python Editor](https://github.com/oivron/coding-without-seeing/wiki/Python-Editor)
 - [Pythonista](https://github.com/oivron/coding-without-seeing/wiki/Pythonista)
 - [Scratch](https://github.com/oivron/coding-without-seeing/wiki/Scratch)
+- [trinket.io](https://github.com/oivron/coding-without-seeing/wiki/trinket.io)
 - [Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code)
