@@ -1,4 +1,4 @@
-[Skjermdump av Mu editor]()
+[Skjermdump av Mu editor](https://github.com/oivron/coding-without-seeing/blob/master/img/Mu.png)
 
 Mu editor er en app som lar deg programmere Python i forskjellige sammenhenger. Viktigst her er kanskje Python for micro:bit og «vanlig» Python. Mu kan dessuten brukes til å lage enkle nettsider.
 
