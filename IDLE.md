@@ -22,8 +22,12 @@ IDLE er ingen god løsning for elever med synsnedsettelse. Utvalget av kodeedito
 - Ingen ekko ved navigering med piltastene verken med leselist eller tale. Dette gjelder både JAWS, NVDA og Windows Skjermleser.
 
 ## Annet
+<details>
+<summary>Klikk for å utvide.</summary>
+
 ### Testmiljø
 - Windows 10 2004
 - JAWS 2021.2012
 - NVDA 2020.2
 - Python 3.9.1
+</details>
