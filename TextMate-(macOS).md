@@ -1,4 +1,4 @@
-[Skjermdump av TextMate]()
+![Skjermdump av TextMate](https://github.com/oivron/coding-without-seeing/blob/master/img/TextMate.png)
 
 TextMate er en kildekode-editor for macOS som støtter en rekke programmeringsspråk.
 
