@@ -55,6 +55,24 @@ Arduino IDE 2.0 har et stort utvalg av hurtigtaster. Du får en oversikt over di
 
 Funksjonen for å optimalisere appen for skjermleser ser dessverre ikke ut til å fungere ennå. Appen fungerer et stykke på vei med NVDA, JAWS og VoiceOver, men navigering med leselist er ikke pålitelig nok. Med VoiceOver er dessuten skriving tungvint. Linja du skriver vises ikke på leselist før du flytter fokus vekk fra linja og tilbake igjen.
 
+### Utvalgte hurtigtaster
+
+| Kommando                            | Hurtigtast                                    |
+|-------------------------------------|-----------------------------------------------|
+| Ny fil                              | **Ctrl+N**                                    |
+| Lagre fil                           | **Ctrl+S**                                    |
+| Åpne fil                            | **Ctrl+O**                                    |
+| Problems (feil og advarsler)        | **Ctrl+Shift+M**                              |
+| Gå til terminal                     | **Ctrl+Ø**                                    |
+| Gå til Output                       | **Ctrl+Shift+U**                              |
+| Command Palette                     | **Ctrl+Shift+P**                              |
+| Nylige filer                        | **Ctrl+P**                                    |
+| Fargeoppsett                        | **Ctrl+K, Ctrl+T**                            |
+| File Icon Theme (visning av ikoner) | **Ctrl+Shift+P**, søk etter “file icon theme” |
+| Zoom                                | **Ctrl+Pluss/Ctrl+Minus**                     |
+| Forenklet oppsett                   | **Alt+M**                                     |
+| Hurtigtaster oversikt               | **Alt+Ctrl+Komma**                            |
+
 ### Testing med skjermleser
 
 På testtidspunktet var Arduino IDE 2.0 bare en beta-versjon. Funksjonen for å optimalisere for skjermlesere var ikke på plass (Alt+F1, Ctrl+E).
