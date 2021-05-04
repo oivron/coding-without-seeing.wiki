@@ -1,4 +1,4 @@
-![Skjermdump av Arduino IDE](https://github.com/oivron/coding-without-seeing/blob/master/img/replit.png)
+![Skjermdump av Arduino IDE](https://github.com/oivron/coding-without-seeing/blob/master/img/ArduinoIDE.png)
 
 ##Arduino IDE 1.8
 
