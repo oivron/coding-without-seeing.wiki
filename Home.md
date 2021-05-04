@@ -1,5 +1,6 @@
 ## Utvalget av verktøy som er vurdert
 
+- [Arduino IDE](https://github.com/oivron/coding-without-seeing/wiki/Arduino-IDE)
 - [Blue-Bot](https://github.com/oivron/coding-without-seeing/wiki/Blue-Bot)
 - [IDLE](https://github.com/oivron/coding-without-seeing/wiki/IDLE)
 - [Jupyter Notebook og JupyterLab](https://github.com/oivron/coding-without-seeing/wiki/Jupyter-Notebook-og-JupyterLab)
