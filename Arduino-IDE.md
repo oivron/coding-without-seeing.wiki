@@ -20,11 +20,11 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 
 #### NVDA 
 - Bruk av piltaster: leselist følger og tale leser
-- Bruk av leselisttaster: leselist følger, ingen tale
-- Markørhentere ok
+- Bruk av leselisttaster: leselist følger
+- Markørhentere: ok
 - Skriving: leselist og tale følger
 - Menyer og dialoger: ok
-- Output-vindu ok
+- Output-vindu: ok
 - Leser meldinger om oppdatering av biblioteker (libraries)
 
 #### JAWS
@@ -38,11 +38,11 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 
 #### VoiceOver (macOS)
 - Bruk av piltaster: leselist følger og tale leser
-- Bruk av leselisttaster: leselist følger, iingen tale
-- Markørhentere ok
+- Bruk av leselisttaster: leselist følger
+- Markørhentere: ok
 - Skriving: leselist og tale følger
 - Menyer og dialoger: ok (standard macOS)
-- Output-vindu ok
+- Output-vindu: ok
 - Leser meldinger om oppdatering av biblioteker (libraries)
 
 ## Arduino IDE 2.0
@@ -57,25 +57,23 @@ Funksjonen for å optimalisere appen for skjermleser ser dessverre ikke ut til �
 
 ### Testing med skjermleser
 
-Use accessiility features aktivert, men ikke Java Access Bridge.
+På testtidspunktet var Arduino IDE 2.0 bare en beta-versjon. Funksjonen for å optimalisere for skjermlesere var ikke på plass (Alt+F1, Ctrl+E).
 
 #### NVDA
-- Bruk av piltaster: leselist følger og tale leser. 
-- Bruk av leselisttaster: leselist følger, iingen tale. Men er ikke pålitelig. Hopper over innhold i den åpne fila
-- Markørhentere ok
+- Bruk av piltaster: leselist følger og tale leser
+- Bruk av leselisttaster: leselist følger, men er ikke pålitelig. Hopper over innhold i den åpne fila.
+- Markørhentere: ok
 - Skriving: leselist og tale følger
-- Menyer og dialoger: Ingen snarveitaster i menyene
-- Noen av kontrollene i dialogen kan være vanskelige side ledeteksten ikke leses i riktig rekkefølge.
-- Output-vindu ok. Gå først ut av forms mode med Ins+mellomrom, trykk deretter F for neste skjemafelt.
+- Menyer og dialoger: ok. Noen av kontrollene i dialogene kan være vanskelige siden ledeteksten ikke leses i riktig rekkefølge.
+- Output-vindu: ok.
 
 #### JAWS
 - Bruk av piltaster: leselist følger og tale leser
-- Bruk av leselisttaster: leselist følger, iingen tale. Er ikke helt pålitelit. Stopper opp midt i ei fil og vil ikke navigere lenger, hopper over linjer og går rett til statuslinja. Bedre hvis optimalisering for leselist hadde fungert?
-- Markørhentere ok
+- Bruk av leselisttaster: leselist følger, men er ikke pålitelig. Stopper opp midt i ei fil og vil ikke navigere lenger, hopper over linjer og går rett til statuslinja.
+- Markørhentere: ok
 - Skriving: leselist og tale følger
-- Menyer og dialoger: Ingen snarveitaster i menyene. Kan ikke bytte mellom menyene når de er åpne.
-- Dialogen Preferences fungerer i hovedsak, men har utfordringer. Det er lett å miste den av fokus og havne i hoooooedvinduet i koden. Kan løses ved å bruke Ins+F5 for å fnne tilbake igjen. Noen av kontrollene i dialogen kan være vanskelige side ledeteksten ikke leses i riktig rekkefølge.
-- Output-vindu ok. Naviger dit med Num + for å gå ut av Forms mode, deretter  for å gå til neste skjemafelt.
+- Menyer og dialoger: ok. Dialogen Preferences fungerer i hovedsak, men har utfordringer. Det er lett å miste den av fokus og havne i hovedvinduet i koden. Kan løses ved å bruke Ins+F5 for å fnne tilbake igjen. Noen av kontrollene i dialogen kan være vanskelige side ledeteksten ikke leses i riktig rekkefølge.
+- Output-vindu: ok. Naviger dit med Num + for å gå ut av Forms mode, deretter  for å gå til neste skjemafelt.
 
 #### VoiceOver (macOS)
 - Bruk av piltaster: leselist følger og tale leser
@@ -87,9 +85,9 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 
 ## Arduino Web Editor med NVDA
 - Bruk av piltaster: leselist følger og tale leser
-- Bruk av leselisttaster: leselist følger, iingen tale
-- Markørhentere ok
-- Skriving: leselist og tale følger, men tale henger av og til
+- Bruk av leselisttaster: leselist følger
+- Markørhentere: ok
+- Skriving: leselist og tale følger
 - Menyer og dialoger: ok
 - Output-vindu ok
 
