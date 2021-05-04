@@ -1,6 +1,6 @@
-![Skjermdump av Arduino IDE](https://github.com/oivron/coding-without-seeing/blob/master/img/ArduinoIDE.png)
+![Skjermdump av Arduino IDE](https://github.com/oivron/coding-without-seeing/blob/master/img/Arduino%20IDE.png)
 
-##Arduino IDE 1.8
+## Arduino IDE 1.8
 
 Arduino IDE 1.8 har få tilpasningsmuligheter for elever med synsnedsettelse.
 
@@ -14,11 +14,11 @@ Arduino IDE versjon 1.8 er utviklet i Java. Men du trenger ikke installere Java 
 
 Versjon 1.8 fungerer ganske bra med NVDA og VoiceOver, men ikke med JAWS. [Java Access Bridge](https://www.oracle.com/java/technologies/javase/javase-tech-access-bridge.html) kan muligens ha noe å si for hvordan JAWS fungerer.
 
-###Testing med skjermleser
+### Testing med skjermleser
 
 Use accessiility features aktivert, men ikke Java Access Bridge.
 
-####NVDA 
+#### NVDA 
 - Bruk av piltaster: leselist følger og tale leser
 - Bruk av leselisttaster: leselist følger, ingen tale
 - Markørhentere ok
@@ -27,7 +27,7 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 - Output-vindu ok
 - Leser meldinger om oppdatering av biblioteker (libraries)
 
-####JAWS
+#### JAWS
 - Bruk av piltaster: hverken tale eller leselist
 - Bruk av leselisttaster: ingenting
 - Markørhentere: –
@@ -36,7 +36,7 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 - Output-vindu nei
 - Leser ikke meldinger om oppdatering av biblioteker (libraries). Må velge for å komme tilbake til programkoden.
 
-####VoiceOver (macOS)
+#### VoiceOver (macOS)
 - Bruk av piltaster: leselist følger og tale leser
 - Bruk av leselisttaster: leselist følger, iingen tale
 - Markørhentere ok
@@ -45,7 +45,7 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 - Output-vindu ok
 - Leser meldinger om oppdatering av biblioteker (libraries)
 
-##Arduino IDE 2.0
+## Arduino IDE 2.0
 
 Arduino IDE 2.0 er en moderne app som bygger på webteknologi. Versjon 2.0 har mange fortrinn for elever med synsnedsettelse sammenlignet med den gamle, selv om webteknologi også har sine utfordringer.
 
@@ -55,11 +55,11 @@ Arduino IDE 2.0 har et stort utvalg av hurtigtaster. Du får en oversikt over di
 
 Funksjonen for å optimalisere appen for skjermleser ser dessverre ikke ut til å fungere ennå. Appen fungerer et stykke på vei med NVDA, JAWS og VoiceOver, men navigering med leselist er ikke pålitelig nok. Med VoiceOver er dessuten skriving tungvint. Linja du skriver vises ikke på leselist før du flytter fokus vekk fra linja og tilbake igjen.
 
-###Testing med skjermleser
+### Testing med skjermleser
 
 Use accessiility features aktivert, men ikke Java Access Bridge.
 
-####NVDA
+#### NVDA
 - Bruk av piltaster: leselist følger og tale leser. 
 - Bruk av leselisttaster: leselist følger, iingen tale. Men er ikke pålitelig. Hopper over innhold i den åpne fila
 - Markørhentere ok
@@ -68,7 +68,7 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 - Noen av kontrollene i dialogen kan være vanskelige side ledeteksten ikke leses i riktig rekkefølge.
 - Output-vindu ok. Gå først ut av forms mode med Ins+mellomrom, trykk deretter F for neste skjemafelt.
 
-####JAWS
+#### JAWS
 - Bruk av piltaster: leselist følger og tale leser
 - Bruk av leselisttaster: leselist følger, iingen tale. Er ikke helt pålitelit. Stopper opp midt i ei fil og vil ikke navigere lenger, hopper over linjer og går rett til statuslinja. Bedre hvis optimalisering for leselist hadde fungert?
 - Markørhentere ok
@@ -77,7 +77,7 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 - Dialogen Preferences fungerer i hovedsak, men har utfordringer. Det er lett å miste den av fokus og havne i hoooooedvinduet i koden. Kan løses ved å bruke Ins+F5 for å fnne tilbake igjen. Noen av kontrollene i dialogen kan være vanskelige side ledeteksten ikke leses i riktig rekkefølge.
 - Output-vindu ok. Naviger dit med Num + for å gå ut av Forms mode, deretter  for å gå til neste skjemafelt.
 
-####VoiceOver (macOS)
+#### VoiceOver (macOS)
 - Bruk av piltaster: leselist følger og tale leser
 - Bruk av leselisttaster: leselist følger, iingen tale. Navigeringen stopper opp midt i ei fil når du navigerer opp eller ned. Da kommer du ikke lenger.
 - Markørhentere virker tilsynelatende, men flytter seg ikke på skjermen
@@ -93,7 +93,7 @@ Use accessiility features aktivert, men ikke Java Access Bridge.
 - Menyer og dialoger: ok
 - Output-vindu ok
 
-##Versjon
+## Versjon
 - Windows 10 20H2
 - macOS 11.2.3
 - Arduino IDE 1.8.13 og 2.0.0 beta
