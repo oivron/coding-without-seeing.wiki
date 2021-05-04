@@ -68,7 +68,6 @@ Funksjonen for å optimalisere appen for skjermleser ser dessverre ikke ut til �
 | Command Palette                     | **Ctrl+Shift+P**                              |
 | Nylige filer                        | **Ctrl+P**                                    |
 | Fargeoppsett                        | **Ctrl+K, Ctrl+T**                            |
-| File Icon Theme (visning av ikoner) | **Ctrl+Shift+P**, søk etter “file icon theme” |
 | Zoom                                | **Ctrl+Pluss/Ctrl+Minus**                     |
 | Forenklet oppsett                   | **Alt+M**                                     |
 | Hurtigtaster oversikt               | **Alt+Ctrl+Komma**                            |
