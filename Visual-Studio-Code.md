@@ -4,30 +4,20 @@ Visual Studio Code har de siste årene vært verdens mest populære
 kildekodeeditor. Programmet har mange muligheter og har mye funksjonalitet som
 synshemmede kan dra nytte av. Noen fordeler med Visual Studio Code:
 
-- Verdens mest populære betyr at det er mange som lager tilpasninger (extensions) for utstyr som brukes i skolen (Arduino, micro:bit, Lego Mindstorms, osv.
+- Verdens mest populære betyr at det er mange som lager tilpasninger (extensions) for utstyr som brukes i skolen (Arduino, micro:bit, Lego Mindstorms og flere).
 - Universelt utformet.
 - Kan brukes til å programmere nærmest alt. Mange andre løsninger er bare beregnet på bestemte språk (eks. Python) eller verktøy (eks. micro:bit).
 
 Dette dokumentet:
 
--   forklarer hvordan Visual Studio Code kan installeres for programmering med Python i Windows
+-   forklarer hvordan Visual Studio Code installeres for programmering i Windows
 -   beskriver mye av funksjonaliteten i programmet
 -   forklarer hvordan programmet fungerer for synshemmede (med hovedvekt på skjermleserne NVDA og JAWS)
 -   viser anbefalte innstillinger
 
 # Installasjon (Windows)
 
-Dette er en generell forklaring av hvordan du kan installere Visual Studio Code for koding i Python. Hvis du skal bruke Visual Studio Code til å programmere micro:bit, finnes en egen veileder som beskriver installasjon og bruk.
-
-## Python
-
-![Første dialogboks i installasjonsveiviseren for Python.](https://github.com/oivron/coding-without-seeing/blob/master/img/python.png)
-
-1.  Last ned Python 3 fra
-    [python.org/downloads](https://www.python.org/downloads/).
-2.  Kryss av for **Add Python to PATH**.
-3.  Kjør installasjonen ved å velge **Install Now**.
-4.  Velg **Close** når installasjonen er ferdig.
+Dette er en generell forklaring av hvordan du kan installere Visual Studio Code.
 
 ## Visual Studio Code
 
@@ -67,12 +57,12 @@ Dette er en generell forklaring av hvordan du kan installere Visual Studio Code 
 ### Extensions
 
 Visual Studio Code har støtte for nesten alle de viktige
-    programmeringsspråkene. Noen av disse støttes uten videre (JavaScript,
-    TypeScript, HTML, CSS), mens andre (for eksempel Python) krever en såkalt
+    programmeringsspråkene og for mye av utstyret som brukes til programmering i skolen. Programmering av JavaScript,
+    TypeScript, HTML og CSS støttes uten videre, mens for eksempel Python og C/C++ krever en såkalt
     extension.
 
 10.  Åpne Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
-11.  Søk etter «python» fra søkefeltet øverst i dette feltet. Installer utvidelsen **Python** fra **Microsoft** ved å velge den grønne Install-knappen.
+11.  Søk etter det du er på jakt etter, for eksempel python, Arduino eller micro:bit i søkefeltet øverst i dette feltet. Installer ønsket extension ved å velge den grønne Install-knappen.
 12.  Start Visual Studio Code på nytt.
 
 # Tilgjengelighet for synshemmede
@@ -228,9 +218,7 @@ Ved debugging vises resultatet av debuggingen seg i panelet Terminal
 konsoller. Du kan bytte terminal med kommandoen **Ctrl+Shift+P**, skrive «active
 terminal» og velg kommandoen **Switch Active Terminal** som kommer fram i lista.
 Du får da fram en ny liste over tilgjengelige konsoller/terminaler. Men Visual
-Studio Code vil vanligvis velge riktig terminal selv. Hvis du kjører et
-Python-program du har laget, velges Python Debug Console eller tilsvarende
-automatisk.
+Studio Code vil vanligvis velge riktig terminal selv.
 
 Du kan lese innholdet i et terminalvindu med **Ctrl+Pil opp** og **Ctrl+Pil
 ned**. Både tale og leselist følger med, men det virker litt ustabilt med JAWS.
@@ -534,9 +522,7 @@ oversikt over hva kodene betyr finnes du på
 
 ## Versjonsinfo testmiljø
 
--   Python 3.7.3
 -   Visual Studio Code 1.38.1
--   Visual Studio Code Extension Python 2019.9.34911 (ms-python.python)
 -   Windows 10 Enterprise 1903
 -   JAWS 2019
 -   NVDA 2019.2
