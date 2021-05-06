@@ -2,7 +2,7 @@
 
 Visual Studio Code har de siste årene vært verdens mest populære
 kildekodeeditor. Programmet har mange muligheter og har mye funksjonalitet som
-synshemmede kan dra nytte av. Noen fordeler med Visual Studio Code:
+elever med nedsatt syn kan dra nytte av. Noen fordeler med Visual Studio Code:
 
 - Verdens mest populære betyr at det er mange som lager tilpasninger (extensions) for utstyr som brukes i skolen (Arduino, micro:bit, Lego Mindstorms og flere).
 - Universelt utformet.
