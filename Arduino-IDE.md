@@ -108,7 +108,11 @@ På testtidspunktet var Arduino IDE 2.0 bare en beta-versjon. Funksjonen for å 
 - Menyer og dialoger: ok
 - Output-vindu ok
 
-## Versjon
+## Detaljer
+<details>
+<summary>Klikk for å utvide.</summary>
+
+### Versjon
 - Windows 10 20H2
 - macOS 11.2.3
 - Arduino IDE 1.8.13 og 2.0.0 beta
@@ -116,3 +120,4 @@ På testtidspunktet var Arduino IDE 2.0 bare en beta-versjon. Funksjonen for å 
 - Visual Studio Code extension for Arduino 0.4.2
 - JAWS 2021.2103
 - NVDA 2020.2
+</details>
