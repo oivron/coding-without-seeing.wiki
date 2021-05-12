@@ -5,11 +5,17 @@ repl.it er en editor med ganske mange muligheter. Den kjøres i en nettleser og 
 repl.it bruker den samme Monaco-editoren som Visual Studio Code og har dermed mye av den samme funksjonaliteten. Men funksjonaliteten ellers rundt i webløsningen er annerledes.
 
 ## Hurtigtaster
-- Kommandooversikt (F1)
-- Accessibility options (Alt+F1)
-- Screen Reader Optimized (Alt+F1, Ctrl+E)
-- Kjør program (Ctrl+Enter eller Cmd+Enter)
-- Settings (Ctrl+,)
+
+| Kommando                         | Hurtigtast                     |
+|----------------------------------|--------------------------------|
+| Kommandooversikt (søkbar)        | **F1**                         |
+| Accessibility Options            | **Alt+F1**                     |
+| Screen Reader Optimized          | **Alt+F1, Ctrl+E**             |
+| Veksle Tab-funksjonalitet        | **Ctrl+B**                     |
+| Neste/forrige feil og advarsel   | **F8 / Shift+F8**              |
+| Kjøre program                    | **Ctrl+Enter eller Cmd+Enter** |
+| Innstillinger                    | **Ctrl+,**                     |
+| Vise forslag (code intelligence) | **Ctrl+mellomrom**             |
 
 ## Tilrettelegging for elever med synsnedsettelse
 
@@ -17,7 +23,7 @@ repl.it bruker den samme Monaco-editoren som Visual Studio Code og har dermed my
 
 - Endring av utseende (Settings > Themes)
 - Endring av skriftstørrelse (Settings > Font Size)
-- Deaktivering av Code completion (Settings > Code intelligence)
+- Aktivering/deaktivering av forslag (Settings > Code intelligence)
 - Organisering av vinduer (Settings > Layout)
 
 ### Forstørring og kontrast
@@ -30,14 +36,14 @@ Windows Høykontrast kan også egne seg, men vær klar over at terminal-vinduet 
 
 ### Skjermleser
 
-Sørg for at løsningen fungerer best mulig med skjermleser. Gå inn på Accessibility options (Alt+F1) og slå på optimalisering for skjermleser (Ctrl+E).
+Sørg for at løsningen fungerer best mulig med skjermleser. Gå inn på Accessibility options (Alt+F1) og slå på optimalisering for skjermleser (Ctrl+E). Det kan hende du må gjøre dette hver gang du går inn på repl.it.
 
 For NVDA, JAWS og VoiceOver er det verd å nevne:
 
-- Code completion fungerer, men kan være utfordrende å bruke med JAWS og NVDA siden skjermleseren lett hopper over i virtuelt modus. Slå i så fall av virtuelt modus med Ins+Mellomrom (NVDA) eller Ins+Z (JAWS). Code completion kan også deaktiveres (Settings > Code intelligence).
-- Det er mulig å lese innholdet i editoren med leselist.
-- Det er også mulig å bruke piltastene i alle retninger i editoren. Tale og leselist vil vise innholdet.
-- Markørhenterne er upålitelige.
+- Code intelligence fungerer, men kan være utfordrende å bruke med JAWS og NVDA siden skjermleseren lett hopper ut av skjemamodus. Slå i så fall av virtuelt modus med Ins+Mellomrom (NVDA) eller Ins+Z (JAWS). Hvis Code intelligence ikke skal brukes, kan det deaktiveres (Settings > Code intelligence).
+- Det er mulig å lese innholdet i editoren med leselist. Men det kan skje merkelige ting, for eksempel at leselista hopper flere linjer. Det er nok sikrere å bruke piltastene til å navigere i programkoden.
+- Det fungerer fint å bruke piltastene i editoren. Tale og leselist vil vise innholdet.
+- Markørhenterne er ok.
 - Det er ikke mulig å lese innholdet i terminalvinduet.
 
 ## Detaljer
