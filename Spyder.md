@@ -1,5 +1,3 @@
-# Spyder
-
 Spyder er en kildekodeeditor som brukes til å skrive Python-programmer. Den er tilgjengelig som en frittstående app eller som del av [Python-distribusjonen Anaconda](https://www.anaconda.com/). Før du installerer Spyder må du installere Python. Vi anbefaler Python fra [python.org](https://www.python.org/).
 
 Nettsted: [www.spyder-ide.org](https://www.spyder-ide.org/).
