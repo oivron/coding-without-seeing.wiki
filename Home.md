@@ -11,6 +11,7 @@
 - [Pythonista](https://github.com/oivron/coding-without-seeing/wiki/Pythonista)
 - [repl.it](https://github.com/oivron/coding-without-seeing/wiki/repl.it)
 - [Scratch](https://github.com/oivron/coding-without-seeing/wiki/Scratch)
+- [Spyder](https://github.com/oivron/coding-without-seeing/wiki/Spyder)
 - [TextMate (macOS)](https://github.com/oivron/coding-without-seeing/wiki/TextMate-(macOS))
 - [trinket.io](https://github.com/oivron/coding-without-seeing/wiki/trinket.io)
 - [Visual Studio Code](https://github.com/oivron/coding-without-seeing/wiki/Visual-Studio-Code)
