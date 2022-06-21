@@ -1,4 +1,4 @@
-![Skjermdump av PyDev med LiClipse]()
+![Skjermdump av PyDev med LiClipse](https://github.com/oivron/coding-without-seeing/blob/master/img/pydev.png)
 
 # PyDev med LiClipse
 
