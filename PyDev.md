@@ -4,7 +4,7 @@
 
 Elever som jobber visuelt, vil finne enkelte nyttige funksjoner i PyDev, men de er begrensede. De kan forstørre editor og konsoll ganske mye, men resten av grensesnittet forstørres ikke. Programmet har et godt utvalg av lyse og mørke fargeoppsett (Color Theme), men dette gjelder kun selve editoren.
 
-Elever som bruker skjermleser og leselist vil oppleve at programmet i hovedsak fungerer godt. Markørhenterne fungerer bare med JAWS, ikke med NVDA. Code completion fungerer heller ikke og bør deaktiveres.
+Elever som bruker skjermleser og leselist vil oppleve at programmet i hovedsak fungerer godt. Markørhenterne fungerer bare med JAWS, ikke med NVDA. Code completion fungerer ikke med noen av dem og bør derfor deaktiveres.
 
 PyDev har mange hurtigtaster, selv om flere av dem er litt tungvinne å bruke. Men hurtigtaster kan tilordnes.
 
