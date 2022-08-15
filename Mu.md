@@ -14,6 +14,9 @@ Python/MicroPython.
 micro:bit, Lego Spike, Raspberry Py Pico samt en del andre mikrokontrollere.
 
 ### Visuelt
+
+Bruk av Mu for elever som bruker skjermleser.
+
 #### Fargeoppsett (F1)
 3 ulike fargeoppsett, ett lyst og to mørke.
 
@@ -21,11 +24,14 @@ micro:bit, Lego Spike, Raspberry Py Pico samt en del andre mikrokontrollere.
 Brukbar kontrast i grensesnittet. Kontrast kan ikke justeres separat. Ingen valgmuligheter for skrifttype.
 
 #### Zoom (Ctrl++ / Ctrl+-)
-Zoom-funksjon som forstørrer programkoden, men ingenting annet påvirkes av zoom-funksjonen.
+Zoom-funksjon som forstørrer programkoden, men det er ingenting annet som påvirkes av denne funksjonen.
 
 ### Punkt
+
+Bruk av Mu for elever som bruker skjermleser.
+
 #### Navigering i app generelt
-Det er ikke enkelt å navigere rundt i programvinduet. Men det finnes heldigvis hurtigtaster for det meste.
+Det er ikke enkelt å navigere rundt i programvinduet med tastatur. Men det finnes heldigvis hurtigtaster for det meste.
 
 #### Editor
 Når du skriver programkode, vil du få skriveekko i både punkt og tale.
@@ -34,12 +40,10 @@ Bruker du piltastene i programkoden vil du også få ekko i punkt og tale. Men f
 
 Leselisttastene fungerer fint. Markørhentetastene fungerer også fint, men bare med JAWS. Flytting av markør med markørhentetastene når du bruker NVDA vil flytte markør på leselist, men ikke på skjermen. Leselist vil dermed vise markør på feil sted.
 
-Code completion fungerer i den forstand at både tale og leselist viser forslag i lista som kommmer fram. Du kan dermed velge fra lista med piltaster og Enter. Men Code completion fører ofte til at NVDA hopper over til Browse mode. Hvis du veksler med Alt+Tab to ganger, løser dette seg gjerne. Du kommer da tilbake til Focus mode slik at du kan fortsette å skrive. Men dette er en ulempe.
-Code completion er problematisk med JAWS også. Hvis du velger et forslag fra lista, vil det du har valgt bli stående på skjermen og på leselist. Men hvis du sletter hele eller deler av dette igjen, vil det fremdeles vises på leselista.
-Det beste for elever som bruker skjermleser, ville vært å deaktivere Code completion. Dessverre lar ikke det seg gjøre.
+Code completion fungerer i den forstand at både tale og leselist viser forslag i lista som kommmer fram. Du kan dermed velge fra lista med piltaster og Enter. Men Code completion fører ofte til at NVDA hopper over til Browse mode. Hvis du veksler med Alt+Tab to ganger, løser dette seg gjerne. Du kommer da tilbake til Focus mode slik at du kan fortsette å skrive. Men dette er naturligvis en ulempe. Code completion er problematisk med JAWS også. Hvis du velger et forslag fra lista, vil det du har valgt bli stående på skjermen og på leselist. Men hvis du sletter hele eller deler av dette igjen, vil det fremdeles vises på leselista. Det beste for elever som bruker skjermleser, ville vært å deaktivere Code completion. Dessverre lar ikke det seg gjøre.
 
 #### Errors
-Syntaksfeil som oppstår blir vist direkte i programkoden når du velger Check (F2). Disse feilene vises på en linje som settes inn direkte under linja med feilen. I tillegg vil en pil vise nøyaktig hvilken posisjon på linja det gjelder. Men skjermlesere viser ikke disse feilmeldingene, verken med tale eller punkt. Elever som bruker punktskrift må dermed klare seg uten og blir dermed avhengig av å oppdage alle feil på egen hånd.
+Syntaksfeil som oppstår blir vist direkte i programkoden når du velger Check (F2). Disse feilene vises på en linje som settes inn direkte under linja med feilen. I tillegg vil en pil vise nøyaktig hvilken posisjon på linja det gjelder. Men skjermlesere viser ikke disse feilmeldingene, verken med tale eller punkt. Elever som bruker skjermleser må dermed klare seg uten og blir dermed avhengig av å oppdage alle feil på egen hånd.
 
 #### Console
 Console eller konsollen kommer fram når du kjører programmet ditt (F5). I konosollen vil du få skriveekko i både punkt og tale. Men markørhenterne fungerer ikke riktig med NVDA. Det er samme problem som i editoren. Dette fungere derimot med JAWS.
@@ -49,7 +53,7 @@ Du kan ikke bruke piltaster til å navigerer rundt i konsollen. Bruk av piltaste
 I konsollen vil leselisttastene ikke fungere med JAWS, men derimot med NVDA.
 
 ### Hurtigtaster
-Mu har en del hurtigtaster: https://codewith.mu/en/tutorials/1.1/shortcuts.
+Mu har en god del hurtigtaster som du finner på [codewith.mu/en/tutorials/1.1/shortcuts](https://codewith.mu/en/tutorials/1.1/shortcuts).
 
 ## Testet med
 * NVDA 2022.1
