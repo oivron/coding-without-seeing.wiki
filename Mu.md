@@ -55,7 +55,13 @@ I konsollen vil leselisttastene ikke fungere med JAWS, men derimot med NVDA.
 ### Hurtigtaster
 Mu har en god del hurtigtaster som du finner på [codewith.mu/en/tutorials/1.1/shortcuts](https://codewith.mu/en/tutorials/1.1/shortcuts).
 
-## Testet med
+## Annet
+<details>
+<summary>Klikk for å utvide.</summary>
+
+### Testmiljø
+* Mu 1.1.1
 * NVDA 2022.1
 * JAWS 2022
 * Windows 10
+</details>
