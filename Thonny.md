@@ -1,7 +1,5 @@
 ![Skjermdump av Thonny](thonny.png)
 
-## Thonny
-
 Thonny er beregnet på nybegynnere i programmering. Programmet er tilgjengelig på norsk.
 
 Thonny har noe funksjonalitet som er nyttig for elever som jobber visuelt. Forstørring og fargeoppsett er nyttig, selv om ikke alt i programvinduet forstørres. Det er også mulig å velge skrifttype og skriftstørrelse.
