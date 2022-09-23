@@ -1,4 +1,4 @@
-![Skjermdump av Thonny](https://github.com/oivron/coding-without-seeing/blob/master/img/thonny.png)
+![Skjermdump av Thonny](https://github.com/oivron/coding-without-seeing/blob/master/img/thonnyIDE.png)
 
 Thonny er beregnet på nybegynnere i programmering. Programmet er tilgjengelig på norsk.
 
