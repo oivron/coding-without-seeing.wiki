@@ -1,43 +1,64 @@
 ![Skjermdump av Notepad++](https://github.com/oivron/coding-without-seeing/blob/master/img/notepad%2B%2B.png)
 
-Notepad++ er en teksteditor og en kodeeditor. Den er fremdeles meget populær selv om den har et gammeldags brukergrensesnitt.
+Notepad++ er en en kodeeditor med et tradisjonelt brukergrensesnitt som støtter en rekke programmeringsspråk. Programmet finnes i norsk versjon.
 
 ## Installasjon
-Notepad++ lastes ned og installeres på vanlig måte fra https://notepad-plus-plus.org/downloads/. Programmet er en kildekode-editor som kan brukes til å skrive kode i Pyton og mange andre språk. Men du får ikke uten videre noen konsoll/terminal som du kan kjøre programmene dine i.
+Notepad++ lastes ned og installeres på vanlig måte fra https://notepad-plus-plus.org/downloads/.
 
-Når du lagrer en fil i Python-format (.py), eller åpner en Python-fil, vil Notepad++ automatisk gjenkjenne den som Python.
+Vær klar over at Notepad++ ikke har noen konsoll etter normal installasjon. Konsoll må installeres separat. Du må dessuten opprette en hurtigtast for å kjøre Python-programmene dine i konsollen på en enkel måte. Notepad++ er dermed ikke det enkleste programmet å komme i gang med.
 
-### Notepad++ med konsollvindu vha. NppExec
+### Beskrivelse av installasjon i detalj (konsollvindu, hurtigtast, micro:bit)
 
-Denne beskrivelsen viser hvordan du kan bruke en plugin kalt NppExec for å lage en makro som kjører en åpen Python-fil i et separat konsoll/terminal-vindu. Vi antar at Python og Notepad++ allerede er installert.
+<details>
+<summary>Klikk for å utvide.</summary>
 
-1. Åpne et kommandovindu (Startmeny > velg Ledetekst og trykk Enter). Skriv følgende kommando for å finne ut hvor Python er installert på maskinen din. python.exe trenger vi når vi skal kjøre et Python-program:
+#### Script for kjøring av Python-programmer i konsollvindu
+
+Denne beskrivelsen viser hvordan du kan bruke NppExec til å lage en makro som kjører et Python-program i et separat konsoll-vindu. Vi antar at Python og Notepad++ allerede er installert.
+
+1. Åpne et kommandovindu (Startmeny > Ledetekst og trykk Enter). Skriv følgende kommando for å finne ut hvor Python er installert på maskinen din:
 
         where python
 
-2. Åpne Notepad++ og velg Tillegg > Plugins Admin. Kryss av for NppExec og klikk på Install. NppExec blir installert og Notepad++ startes på nytt.
-3. Gå tilbake til Tillegg og legg merke til at menyen har fått et nytt menyelement: NppExec.
-4. Kopier nå filbanen du fant fra Ledetekst i punkt 1. Det kan hende Ledetekst viser flere filbaner, men velg den som typisk ser omtrent slik ut:
+2. Åpne Notepad++ og velg **Tillegg** > **Administrer programtillegg**.
+3. Kryss av for **NppExec** og klikk på **Installer**. NppExec blir installert og Notepad++ startes på nytt.
+4. Gå tilbake til **Tillegg** og legg merke til at menyen har fått et nytt menyelement: **NppExec**.
+5. Kopier nå filbanen du fant fra Ledetekst i punkt 1. Det kan hende Ledetekst viser flere filbaner, men velg den som typisk ser omtrent slik ut:
 
-        C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe
+        C:\Users\<userID>\AppData\Local\Programs\Python\Python310\python.exe
 
-5. Velg Execute fra undermenyen til NppExec og lim filbanen fra forrige punkt + en parameter inn i feltet Command(s). Dette skal da se omtrent slik ut:
+6. Velg **Tillegg** > **NppExec** > **Execute NppExec Script** og lim inn filbanen fra forrige punkt + en parameter i feltet **Command(s)**. Dette skal da se omtrent slik ut:
 
-        C:\Users\<userID>\AppData\Local\Programs\Python\Python38-32\python.exe "$(FULL_CURRENT_PATH)"
+        C:\Users\<userID>\AppData\Local\Programs\Python\Python310\python.exe "$(FULL_CURRENT_PATH)"
 
-6. Velg Save og oppgi et navn i feltet Script name.
-7. Det vil nå dukke opp et konsoll-vindu under editor-vinduet i Notepad++.
-8. For å få enkel tilgang til kommandoen python.exe, kan det lønne seg å legge den inn i menyen Makro.
-9. Velg Tillegg > NppExec < Advanced options.
-10. Kryss av for Place to the Macros submenu.
-11. Velg script-navnet du laget tidligere under Associated script. Velg så Add og deretter OK.
-12. Start Notepad++ på nytt.
-13. Åpne en Python-fil i editoren. Velge scriptet du laget fra menyen Makro. Python-programmet i fila du åpnet vil da bli kjørt i konsollvinduet.
-14. Det går også an å legge en hurtigtast til scriptet slik at det blir enda enklere å kjøre. Gå til Oppsett > Hurtigtaster og velg fanen Plugin commands.
-15. Pil ned til du kommer til scriptet ditt og trykk Enter. Du kan nå tilordne en hurtigtast. Pass på så du velger en hurtigtast som ikke allerede er i bruk.
-16. Det kan også være lurt å legge til hurtigtaster for å navigere i grensesnittet, f.eks. Toggle Console for å navigere mellom python-fila du redigerer og konsoll-vinduet.
+7. Velg **Save** og oppgi et navn i feltet **Script name**.
+8. Velg deretter **Save** på nytt for å lagre navnet og velg så **OK**.
+9. Det vil nå dukke opp et konsoll-vindu under editor-vinduet i Notepad++. Det er her output fra programmene dine blir vist.
 
-### Notepad++ med micro:bit
+#### Enkel tilgang til script med makro
+
+For å få enkel tilgang til scriptet over, kan det lønne seg å legge det inn i menyen Makro.
+
+1. Velg **Tillegg** > **NppExec** < **Advanced options**.
+2. Kryss av for **Place to the Macros submenu**.
+3. Velg script-navnet du laget tidligere fra **Associated script**. Velg deretter knappen **Add/Modify** og deretter **OK**.
+4. Start Notepad++ på nytt.
+5. Åpne en Python-fil i editoren.
+6. Velge makroen du laget fra menyen **Makro**. Python-programmet i fila du åpnet vil da bli kjørt i konsollvinduet.
+
+#### Hurtigtast
+
+Du bør også legge til en hurtigtast slik at kjøring av Python-programmer kan gjøres med et enkelt tastetrykk.
+
+1. Gå til **Oppsett** > **Hurtigtaster** og velg fanen **Programtillegg**.
+2. Finn og velg scriptet ditt fra lista. Dette åpner dialogen **Hurtigtast**.
+3. Tilordne en hurtigtast og bekreft med **OK**. Pass på så du velger en hurtigtast som ikke allerede er i bruk.
+4. Velg til slutt **Lukk** for å gå ut av dialogen **Hurtigtastoppsett**.
+
+#### Notepad++ med micro:bit
+
+Notepad++ kan brukes til å programmere BBC micro:bit. Men husk at Notepad++ ikke kjenner micro:bit-kommandoene og vil derfor ikke gi deg noe hjelp underveis i kodingen. Den vil blant annet ikke kunne fortelle deg om feil du skriver i koden.
+
 Hvis du skal bruke Notepad++ til å programmere micro:bit, trenger du i prinsippet ikke noe annet enn uflash (microflash) i tillegg til det som allerede er nevnt over. uflash brukes til å konvertere Python-filer til hex-format (som kreves av micro:bit) og deretter overføre dem til micro:bit-enheten. 
 
 uflash installeres slik:
@@ -48,87 +69,108 @@ Konvertering til hex-format og overføring til micro:bit gjøres slik:
 
     uflash C:\path\to\file\my.py
 
-Du kan lage en tilsvarende makro for uflash.exe som du gjorde for python.exe. For å finne filbanen til uflash.exe, kan du åpne Ledetekst på nytt og skrive:
+Du kan lage et tilsvarende script for uflash.exe som du gjorde for python.exe. For å finne filbanen til uflash.exe, kan du åpne Ledetekst på nytt og skrive:
 
     where uflash
 
-Resten av framgangsmåten er som beskrevet for python.exe.
+Resten av framgangsmåten er som beskrevet for python.exe over.
 
-## Tilgjengelighet for synshemmede
+#### Annet
 
-### Tilpasningsmuligheter
+- Det kan lønne seg å velge hvilket programmeringsspråk som skal være standard. Gjør dette under Standard programmeringsspråk (Oppsett > Innstillinger > Nytt dokument).
+- På samme måte vil det lønne seg å velge en fast mappe der programmene dine skal lagres. Velg under Standard filkatalog (Oppsett > Innstillinger > Standardmappe).
 
-- Ca. 20 ulike fargeoppsett (themes) for editorvinduet
-- Hvert theme kan tilpasses ytterligere (forgrunn, bakgrunn, skrifttype, skriftstørrelse, stil)
-- Ingen tilpasningsmuligheter for menyer og dialoger
-- Størrelse på ikonene på verktøylinjene kan endres
-- For blinde og ved høy forstørring bør verktøylinjen deaktiveres (Generelt under Oppsett > Innstillinger)
-- Det samme gjelder arkfanene. Bytte mellom åpne filer kan heller gjøres med Ctrl+Tab.
-- Zoom (Ctrl+Num Pluss/Minus og Ctrl+num /). Gjelder bare editorvinduet.
-- Det kan muligens være hensiktsmessig å justere bredde og blinkehastighet på skrivemerket (Oppsett > Innstillinger under Layout).
+</details>
 
-### ZoomText
+## Støtte for programmeringsspråk
 
-- Fokus følger ikke skrivemerket eller i code completion
-- Talen leser ikke når skrivemerket flyttes, under editering eller i code completion
-- Talen leser console-vinduet (NppExec)
-- Grensesnittet ser ut til å egne seg godt for fargeinvertering i skjermforstørreren
+Notepad++ støtter en rekke programmeringsspråk, blant andre Python og JavaScript.
 
-### Supernova
+## Støtte for verktøy (microbit, Lego, ..)
+Notepad++ har ingen direkte støtte for slike verktøy.
 
-- Fokus følger skrivermerket, i menyer og dialoger, men ikke code completion
-- Talen leser når skrivemerket flyttes, under editering, men ikke i code completion
-- Leselista følger fint i editor, menyer og dialoger
-- Leselist viser i utgangspunktet ikke innrykk i koden. Løses ved: Braille > Layout > Options: kryss av for Expand gaps.
-- Talen og leselist følger i console-vinduet (NppExec)
-- Grensesnittet ser ut til å egne seg godt for fargeinvertering i skjermforstørreren
-- Viser ikke lange linjer. Må Braille > Layout > Options: fjern avkryssing for Show complete words only.
-- Følger ikke i Code completion. Kanskje like greit å deaktivere? Oppsett > Innstillinger > Auto Completion: Deaktiver Enable auto-completion each input.
+## Bruk av programmet for elever som jobber visuelt
 
-### JAWS
-
-- Leselist og tale følger i editor, menyer, dialoger og code completion
-- Leselist viser innrykk i koden
-- Talen og leselist følger i console-vinduet (NppExec)
-
-### NVDA
-
-- Leselist og tale følger i editor, menyer og dialoger, men ikke i code completion
-- Leselist viser innrykk i koden
-- Talen og leselist følger i console-vinduet (NppExec)
-
-### Narrator (kun tale)
-
-- Tale følger i menyer og dialoger, men ikke i code completion. Navigering i grensesnittet gir ingen tale, men man får skriveekko.
-- Talen følger i console-vinduet (NppExec)
-
-## Detaljer
 <details>
 <summary>Klikk for å utvide.</summary>
 
-### Notepad++
+### Fargeoppsett
+- Du kan velge blant mer enn 20 ulike fargetema (Oppsett > Stiler). Fargetemaene vil ikke påvirke Console. Hvis du skal bruk Console, bør du heller invertere fargene i skjermforstørringsprogrammet ditt eller bruke Fargefiltre i Windows (Ctrl+U).
 
-- Nettsted: [notepad-plus-plus.org](https://notepad-plus-plus.org/)
-- Utviklet i: C++
-- Plattformer: MS Windows
-- Distribusjon: Fritt nedlastbar
+### Kontrast
+- Mørk modus (Oppsett > Innstillinger > Mørk modus). Mørk modus vil heller ikke påvirke Console. Hvis du skal bruk Console og ønsker mørk modus, vil du kunne oppnå det med skjermforstørringsprogrammet ditt eller bruke Fargefiltre i Windows (Ctrl+U).
 
-### Egenskaper
+### Skrifttype
+- Du kan velge skrifttype og skriftstørrelse etter ditt eget behov (Oppsett > Stiler). Husk å krysse av for Bruk global skrifttype og Bruk global skriftstørrelse.
 
-- console: ja, via plugin (NppExec)
-- debugging: nei
-- syntax highlighting: ja
-- syntax checking: nei
-- automatisk formatering av kode: nei
-- code completion: ja
-- intelligent code completion: nei
-### Versjonsinfo
+### Zoom
+Du kan bruke zoom-funksjon i både dokumentvindu (editor) og Console. Vær oppmerksom på at Ctrl++/Ctrl+- kan kollidere med skjermleserens hurtigtaster.
+- Forstørring av dokumentvindu/editor gjøres med Ctrl++/Ctrl+- eller Ctrl+Musehjul.
+- Forstørring av Console vil bare fungere med Ctrl+Musehjul.
 
-- Windows 10 1809
-- Python 3.7.3
-- Notepad++ 7.7.1
-- ZoomText 2019.1906
-- Supernova 18.02
-- JAWS 2019.1906
-- NVDA 2019.1.1
+### Tips til innstillinger
+- Fullskjermvisning (F11)
+- Linjenummer på/av (Oppsett > Innstillinger > Marg/ramme/kant)
+- Sammenfolding (kan skjule sammenfolding som vises til venstre for programkoden) (Oppsett > Innstillinger > Marg/ramme/kant)
+- Vis bokmerker (kan skjule bokmerker som vises til venstre for programkoden) (Oppsett > Innstillinger > Marg/ramme/kant)
+- Display Change History (mulig å skjule vertikal strek til venstre for programkoden) (Oppsett > Innstillinger > Marg/ramme/kant)
+- Endre/skjule ulike elementer i programvinduet (meny, verktøylinje, arkfane, osv.) (Oppsett > Innstillinger > Generelt)
+- Current Line Indicator (mulig å skjule eller endre markering av aktiv kodelinje) (Oppsett > Innstillinger > Redigering)
+- Markørinnstillinger (Oppsett > Innstillinger > Redigering). Dette kan påvirke skjermforstørringsprogrammet du bruker . For Supernova bør du ikke vise markør som blokk.
+
+</details>
+
+## Bruk av programmet for elever som bruker punktskrift
+
+<details>
+<summary>Klikk for å utvide.</summary>
+
+### Tips til innstillinger
+
+#### Generelle innstillinger
+
+- Slå av linjenummer for å slippe linjenummer på leselist (Oppsett > Innstillinger > Marg/ramme/kant). Bruk i stedet Ctrl+G for å gå til en bestemt linje.
+- Slå av code completion (Oppsett > Innstillinger > Autofullføring: Slå av Aktiver automatisk fullføring). Code completion fungerer dårlig med skjermlesere.
+
+#### Innstillinger med Supernova
+
+- Sørg for at 8-punkt er aktivert i skjerleseren
+- Endre hurtigtast for Toggle Console (Ctrl+Ø). Denne hurtigtasten brukes til å veksle mellom dokumentvindu og console. Den kolliderer med Supernova og bør endres (Oppsett > Hurtigtaster >Programtillegg: søk etter Toggle NppExec Console, velg Endre og oppgi en ny hurtigtast. Velg OK og deretter Lukk).
+- Punkt > Layout > Innstillinger: Slå av Vis kun hele ord (Supernova)
+- Sørg for at innrykk i koden vises på leselist. Dette er viktig når du programmerer i Python. (Punkt > Layout > Innstillinger: kryss av for Vis tomrom.)
+
+#### Innstillinger med JAWS
+
+- Deaktiver avkryssingsboksen Slå på tekstomslutting. (Verktøy > Settings Senter: Velg Punkt og deretter Generelt.)
+
+#### Editor
+Du vil få skriveekko i både punkt og med tale. Leselistfokus følger skrivermerket når du skriver, men også i menyer og dialoger. Når du bruker piltaster vil du også få ekko i punkt og med tale. Tastene på leselist fungerer.
+
+Bruk av markørhentere fungerer også riktig.
+
+Code completion fungerer ikke godt med skjermlesere. Supernova kan ikke lese lista over forslag som kommer fram og den blir derfor helt ubrukelig. Code completion bør derfor deaktiveres (se over).
+
+#### Feil og advarsler
+Notepad++ har ingen innbygget funksjonalitet for å vise syntaksfeil og advarsler. Det er mulig å legge inn et tillegg (plugin) som bruker Pylint for å sjekke koden. Men det gir langt enklere funksjonalitet enn du for eksempel får i Visual Studio Code. Med et slikt tillegg kan du vise feil og advarsler i Console. Men dette blir nesten det samme som når du kjører et program som inneholder feil. Det vil gi deg feil i console på tilsvarende måte.
+
+#### Console
+I console vil du få skriveekko i punkt og med tale. Tilsvarende vil du få ekko i punkt og med tale når du bruker piltastene. Men husk at Pil opp kun vil bla i kommandohistorikken når du står nederst i vinduet (der du kan skrive). Pil opp vil ikke flytte til forrige linje, men altså bla i historikken. Bruk Ctrl+Pil opp for å bla deg til linja over i console. Deretter kan du bruke Pil opp eller Ctrl+Pil for å bla videre oppover.
+
+Leselisttastene fungerer også, men husk at leselisttaster som flytter markøren bare vil bla i kommandohistorikken. Bruk leselisttaster som ikke flytter markøren for å lese Console med leselist.
+
+</details>
+
+## Hurtigtaster
+
+Du finner en fullstendig oversikt over alle hurtigtaster under Oppsett > Hurtigtaster. Legg merke til at det finnes ulike faner for ulike hurtigtaster.
+
+## Testet med
+<details>
+<summary>Klikk for å utvide.</summary>
+
+- Windows 10 21H2
+- Notepad++ 8.4.6
+- Supernova 21.03
+- JAWS 2022
+- NVDA 2022
 </details>
