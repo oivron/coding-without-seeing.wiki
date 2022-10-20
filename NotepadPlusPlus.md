@@ -139,14 +139,14 @@ Du kan bruke zoom-funksjon i både dokumentvindu (editor) og Console. Vær oppme
 
 #### Innstillinger med Supernova
 
-- Sørg for at 8-punkt er aktivert i skjerleseren
 - Endre hurtigtast for Toggle Console (Ctrl+Ø). Denne hurtigtasten brukes til å veksle mellom dokumentvindu og console. Den kolliderer med Supernova og bør endres (Oppsett > Hurtigtaster >Programtillegg: søk etter Toggle NppExec Console, velg Endre og oppgi en ny hurtigtast. Velg OK og deretter Lukk).
-- Punkt > Layout > Innstillinger: Slå av Vis kun hele ord (Supernova)
-- Sørg for at innrykk i koden vises på leselist. Dette er viktig når du programmerer i Python. (Punkt > Layout > Innstillinger: kryss av for Vis tomrom.)
+- Forhindre at Supernova deler opp linjer med programkode (Supernova kontrollpanel > Punkt > Layout > Innstillinger: Slå av Vis kun hele ord)
+- Sørg for at innrykk i koden vises på leselist (Supernova kontrollpanel > Punkt > Layout > Innstillinger: kryss av for Vis tomrom). Dette er viktig når du programmerer i Python.
+- Sørg for at 8-punkt er aktivert i skjerleseren (Supernova kontrollpanel > Punkt > Tegnpresentasjon: Deaktiver 6-punkt)
 
 #### Innstillinger med JAWS
 
-- Deaktiver avkryssingsboksen Slå på tekstomslutting. (Verktøy > Settings Senter: Velg Punkt og deretter Generelt.)
+- Deaktiver avkryssingsboksen Slå på tekstomslutting. (JAWS programvindu > Verktøy > Settings Senter: Velg Punkt og deretter Generelt.)
 
 #### Editor
 Du vil få skriveekko i både punkt og med tale. Leselistfokus følger skrivermerket når du skriver, men også i menyer og dialoger. Når du bruker piltaster vil du også få ekko i punkt og med tale. Tastene på leselist fungerer.
