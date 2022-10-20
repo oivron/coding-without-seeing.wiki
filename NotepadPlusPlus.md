@@ -9,7 +9,7 @@ Vær klar over at Notepad++ ikke har noen konsoll etter normal installasjon. Kon
 
 Notepad++ har en del innstillingsmuligheter som elever som jobber visuelt kan dra nytte av (fargeoppsett, mørk modus, zoom). Det er dessuten mulig å gjøre mye for å tilpasse eller forenkle programvinduet.
 
-For elever som bruker punktskrift er Notepad++ egnet med både JAWS, Supernova og NVDA. Men også for denne elevgruppa kan det være hensiktsmessig å gjøre enkelte tilpasninger i programvinduet. I tillegg kan det være nødvendig å endre enkelte innstillinger i skjermleseren, spesielt for Supernova.
+For elever som bruker punktskrift er Notepad++ egnet med både JAWS, Supernova og NVDA. Men også for denne elevgruppa kan det være hensiktsmessig å gjøre tilpasninger i programvinduet. I tillegg kan det være nødvendig å endre enkelte innstillinger i skjermleseren, spesielt for Supernova.
 
 ### Beskrivelse av installasjon i detalj (konsollvindu, hurtigtast, micro:bit)
 
