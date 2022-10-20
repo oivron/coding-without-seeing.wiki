@@ -104,7 +104,7 @@ Notepad++ har ingen direkte støtte for slike verktøy.
 - Du kan velge skrifttype og skriftstørrelse etter ditt eget behov (Oppsett > Stiler). Husk å krysse av for Bruk global skrifttype og Bruk global skriftstørrelse.
 
 ### Zoom
-Du kan bruke zoom-funksjon i både dokumentvindu (editor) og Console. Vær oppmerksom på at Ctrl++/Ctrl+- kan kollidere med skjermleserens hurtigtaster.
+Du kan bruke zoom-funksjon i både dokumentvindu (editor) og Console. Vær oppmerksom på at Ctrl++/Ctrl+- kan kollidere med skjermforstørringsprogrammets hurtigtaster.
 - Forstørring av dokumentvindu/editor gjøres med Ctrl++/Ctrl+- eller Ctrl+Musehjul.
 - Forstørring av Console vil bare fungere med Ctrl+Musehjul.
 
