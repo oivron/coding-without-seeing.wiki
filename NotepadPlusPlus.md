@@ -2,14 +2,15 @@
 
 Notepad++ er en en kodeeditor med et tradisjonelt brukergrensesnitt som støtter en rekke programmeringsspråk. Programmet finnes i norsk versjon.
 
-## Installasjon
-Notepad++ lastes ned og installeres på vanlig måte fra https://notepad-plus-plus.org/downloads/.
-
-Vær klar over at Notepad++ ikke har noen konsoll etter normal installasjon. Konsoll må installeres separat. Du må dessuten opprette en hurtigtast for å kjøre Python-programmene dine i konsollen på en enkel måte. Notepad++ er dermed ikke det enkleste programmet å komme i gang med.
 
 Notepad++ har en del innstillingsmuligheter som elever som jobber visuelt kan dra nytte av (fargeoppsett, mørk modus, zoom). Det er dessuten mulig å gjøre mye for å tilpasse eller forenkle programvinduet.
 
 For elever som bruker punktskrift er Notepad++ egnet med både JAWS, Supernova og NVDA. Men også for denne elevgruppa kan det være hensiktsmessig å gjøre tilpasninger i programvinduet. I tillegg kan det være nødvendig å endre enkelte innstillinger i skjermleseren, spesielt for Supernova.
+
+## Installasjon
+Notepad++ lastes ned og installeres på vanlig måte fra https://notepad-plus-plus.org/downloads/.
+
+Vær klar over at Notepad++ ikke har noen konsoll etter normal installasjon. Konsoll må installeres separat. Du må dessuten opprette en hurtigtast for å kjøre Python-programmene dine i konsollen på en enkel måte. Notepad++ er dermed ikke det enkleste programmet å komme i gang med.
 
 ### Beskrivelse av installasjon i detalj (konsollvindu, hurtigtast, micro:bit)
 
