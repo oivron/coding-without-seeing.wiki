@@ -53,7 +53,7 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
     navn, for eksempel koding, programmering e.l. Gå inn i den nye mappen og
     velg deretter knappen **Velg mappe**.
 
-![Do you trust the authors of the files in this folder?](media/6ef7e053f5d18c5c99a0bee4901c4a1f.png)
+![Do you trust the authors of the files in this folder?](https://github.com/oivron/coding-without-seeing/blob/master/img/Trust.png)
 
 5.  Velg **Yes, I trust the authors** for å bekrefte at du stoler på alle filene som vil bli lagret i denne mappen.
 
