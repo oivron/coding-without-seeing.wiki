@@ -89,43 +89,37 @@ For at Visual Studio Code skal fungerer best mulig for elever som bruker punktsk
     utvidelsen **Recommended Settings** fra Statped ved å velge den blå Install-knappen.
 
 3.  Start Visual Studio Code på nytt.
+
 # Tilgjengelighet for synshemmede
 
-Microsoft har en ganske mye informasjon om tilgjengelighet til Visual Studio
-Code: <https://code.visualstudio.com/docs/editor/accessibility>. Der står det
-blant annet at programmer er testet med NVDA (Windows), VoiceOver (macOS) og
-Orca (Linux). Dette dokumentet dekker ikke macOS og Linux.
+Du kan lese Microsofts egen informasjon om accessibility her: <https://code.visualstudio.com/docs/editor/accessibility>.
 
 Visual Studio Code har gode tilpasningsmuligheter, mange hurtigtaster og
 fungerer godt med hjelpemiddelteknologi:
 
 -   Tilpasning av farger og kontrast
+
 -   Tilpasning av programvinduets utseende
+
 -   Forstørring
+
 -   Støtte for skjermlesere
+
 -   Mange hurtigtaster
+
 -   Veksling av Tab-funksjonalitet
 
 Til sammen kan dette gjøre at en del elever med moderat og alvorlig
 synssvekkelse som leser visuelt kan klare seg uten ressurskrevende
 skjermforstørringsprogram. Det finnes imidlertid ikke tilpasningsmuligheter for
 pekere (mus, markør), men dette kan man i stedet oppnå direkte i Windows
-(Win+U). Det finnes naturlig nok heller ingen talesyntese i programmet.
+(Win+U).
 
-Ved første gangs oppstart av programmet med skjermleser, får du spørsmålet:
-"*Are you using a screen reader to operate VS Code?*" Hvis du svarer ja, får du
-beskjed om at Visual Studio Code vil ta hensyn til at du bruker skjermleser.
 Programmet har god støtte for skjermlesere, men ikke alle fungerer like godt.
-NVDA fungerer svært godt, JAWS fungerer godt, mens Supernova fungerer mindre
+NVDA og JAWS fungerer bra, mens Supernova fungerer mindre
 godt.
 
-## Grensesnittet
-
-Grensesnittet består grovt sett av tre hoveddeler: én del for selve editoren, én
-for Panel (med blant annet Terminal og Debug console), og én for Side bar (med
-blant annet filutforsker og extensions). Helt konkret hva som skal vises i de
-tre delene, bestemmes med hurtigtaster, men du kan også skjule både Panel og
-Side bar for å få et enklere oppsett. Her er noen viktige hurtigtaster:
+## Utvalgte hurtigtaster
 
 ### Generelle
 
@@ -152,6 +146,17 @@ Side bar for å få et enklere oppsett. Her er noen viktige hurtigtaster:
 
 Full oversikt over Visual Studio Codes hurtigtaster:
 <https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf>
+
+
+## Grensesnitt og funksjonalitet
+<details>
+<summary>Klikk for å utvide.</summary>
+
+Grensesnittet består grovt sett av tre hoveddeler: én del for selve editoren, én
+for Panel (med blant annet Terminal og Debug console), og én for Side bar (med
+blant annet filutforsker og extensions). Helt konkret hva som skal vises i de
+tre delene, bestemmes med hurtigtaster, men du kan også skjule både Panel og
+Side bar for å få et enklere oppsett.
 
 ### Color Themes Ctrl+K, Ctrl+T
 
@@ -235,14 +240,16 @@ anbefalinger under avsnittet Relevante innstillinger.
 Dette er en enklere måte å vise feil og advarsler på enn å bruke F8/Shift+F8 (se
 Errors and Warnings nedenfor).
 
-### Terminal Ctrl+Ø
+### Debug Console Ctrl+Shift+Y og Terminal Ctrl+Ø
 
 Ved debugging vises resultatet av debuggingen seg i panelet Terminal
 (**Ctrl+Ø**). Vær klar over at Terminal kan inneholde flere terminaler eller
 konsoller. Du kan bytte terminal med kommandoen **Ctrl+Shift+P**, skrive «active
 terminal» og velg kommandoen **Switch Active Terminal** som kommer fram i lista.
 Du får da fram en ny liste over tilgjengelige konsoller/terminaler. Men Visual
-Studio Code vil vanligvis velge riktig terminal selv.
+Studio Code vil vanligvis velge riktig terminal selv. Hvis du kjører et
+Python-program du har laget, velges Python Debug Console eller tilsvarende
+automatisk.
 
 Du kan lese innholdet i et terminalvindu med **Ctrl+Pil opp** og **Ctrl+Pil
 ned**. Både tale og leselist følger med, men det virker litt ustabilt med JAWS.
@@ -252,6 +259,7 @@ vinduet og muligheten til å skrive kommandoer i terminalvinduet (eventuelt bruk
 Pil opp og ned for å bla i kommandohistorikken). Det siste kan løses ved å bruke
 Ctrl+Ø for å gå til terminal. Da vil du komme tilbake til terminalvinduet og ha
 mulighet til å skrive kommandoer.
+
 
 Terminalvinduet fungerer bedre med NVDA. Men det er viktig å være klar over at du må forholde deg både til terminalen både i Focus mode og Browse mode. Hvis du skal skrive noe i terminalen (en kommando eller input til et program), må du bruke Forms mode. Forms mode blir valgt automatisk når du går til terminalen. Men hvis du skal lese det som står i terminalen, må du bruke Browse mode. Bruk terminalen slik:
 - Gå til terminal (**Ctrl+Ø**) (du er i Focus mode)
@@ -269,7 +277,7 @@ Det er mulig å bruke en alternativ terminal der du slipper å forholde deg til�
 - Gå tilbake til Visual Studio Code med Alt+Tab (du trenger ikke lukke PowerShell)
 - For å gå tilbake til PowerShell igjen, bruk Alt+Tab
 
-## Funksjonalitet
+
 
 ### Veksle Tab-funksjonalitet Ctrl+M
 
@@ -330,6 +338,7 @@ Denne funksjonaliteten viser eller skjuler blokker av programkoden etter behov.
     gjennom først. Men JAWS lar deg ikke få vite om koden er skjult eller ikke.
     Bruker du leselist (tastene Ned eller Neste), vises all kode uansett, både
     den som er skjult og den som er synlig.
+
 -   NVDA: Fungerer, men kan være vanskelig å bruke. Tre prikker på slutten av en
     kodelinje indikerer at denne kodeblokken er skjult. Men disse prikkene vises
     ikke på leselist og leses heller ikke med talen.
@@ -343,8 +352,10 @@ aktuelle linja i fila. Hver gang du trykker **F8**, kommer du til neste feil.
 -   NVDA og JAWS: F8 tar deg automatisk til neste feil eller advarsel i koden.
     Talen leser dette automatisk, men feilmeldingen kommer ikke fram på
     leselist.
+
 -   I stedet for å bruke denne funksjonen, er det bedre å vise feil og advarsler
     i panelet Problems (Ctrl+Shift+M) (beskrevet tidligere).
+
 -   Verken JAWS eller NVDA viser som standard noen av tekstattributtene som
     brukes i editoren (utheving og understrekning i ulike farger).
 
@@ -358,11 +369,12 @@ ikke alle funksjoner i programmet har tilordnet hurtigtaster som standard.
 
 -   JAWS og NVDA: Man kan navigere i koden både med piltastene og leselista.
     Innrykk i koden vises. Men navigering med leselist kan være upålitelig.
+
 -   Når du bruker markørhenterne med JAWS, må du ofte trykke to ganger før
     markøren kommer til riktig celle. Det vil si, markøren kommer alltid til
     riktig sted, men oppdateres ikke alltid på leselista. Med NVDA ser ikke
     dette ut til å være noe problem.
-
+</details>
 ## Relevante innstillinger
 <details>
 <summary>Klikk for å utvide.</summary>
