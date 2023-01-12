@@ -44,25 +44,18 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 ### Legg til mappe
 
-1.  Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt
-    felt til venstre i programvinduet.
+Du må velge eller legge til en ny mappe før du kan gå i gang med programmeringen. Mappen vil inneholde alle filene du bruker til programmeringen.
 
-2.  I Explorer-feltet vil det stå: «You have not yet opened a folder».
+1.  Velg Open Folder fra **File > Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
 
-3.  Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
-
-4.  Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende
-    navn, for eksempel koding, programmering e.l. Gå inn i den nye mappen og
-    velg deretter knappen **Velg mappe**.
+2.  Du får fram en dialogboks. Velg en mappe, eller opprett en ny og gi den et beskrivende
+    navn. Gå inn i mappen og velg deretter knappen **Velg mappe**.
 
 ![Do you trust the authors of the files in this folder?](https://github.com/oivron/coding-without-seeing/blob/master/img/Trust.png)
 
-5.  Velg **Yes, I trust the authors** for å bekrefte at du stoler på alle filene som vil bli lagret i denne mappen.
+3.  Velg knappen **Yes, I trust the authors** for å bekrefte at du stoler på alle filene som vil bli lagret i denne mappen.
 
-![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](media/6ef7e053f5d18c5c99a0bee4901c4a1f.png)
-
-1.  Mappen du valgte vil nå bli brukt av Visual Studio Code. Alle filer
-    du oppretter blir lagret i denne mappen. Programmet vil bruke den samme mappen hver gang du åpner Visual Studio Code.
+Mappen du valgte vil nå bli brukt av Visual Studio Code. Den samme mappen vil bli brukt hver gang du åpner Visual Studio Code, helt til du velger en annen.
 
 ### Extensions
 
