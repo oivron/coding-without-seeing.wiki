@@ -44,7 +44,7 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 ### Legg til mappe
 
-Du må velge eller legge til en ny mappe før du kan gå i gang med programmeringen. Mappen vil inneholde alle filene du bruker til programmeringen.
+Du må velge eller legge til en ny mappe før du kan gå i gang med å programmere. Mappen vil inneholde alle filene du bruker til programmeringen.
 
 1.  Velg Open Folder fra **File > Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
 
