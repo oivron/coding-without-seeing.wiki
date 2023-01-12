@@ -75,25 +75,29 @@ Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaSc
 
 1.  Åpne Extensions-feltet (**Ctrl+Shift+X**).
 
-2.  Søk etter **python** fra søkefeltet øverst i Extensions-feltet. Installer
+2.  Søk etter *python* fra søkefeltet øverst i Extensions-feltet. Installer
     utvidelsen **Python** (utgiver Microsoft) ved å velge den blå Install-knappen. Dette vil samtidig gi deg støtte for Jupyter Notebook.
 
 3.  Start Visual Studio Code på nytt.
+
+4.  Du er nå klar til å programmere i Python!
 
 ![Visual Studio Code: Søk etter Recommended Settings-extensions](https://github.com/oivron/coding-without-seeing/blob/master/img/RecSettingsExt.png)
 
 #### Extension: Recommended Settings
 
-For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Recommended Settings**.
+For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Recommended Settings**. Den vil endre en del av innstillingene i Visual Studio Code.
 
 1.  Åpne Extensions-feltet (**Ctrl+Shift+X**).
 
-2.  Søk etter **recommended settings** fra søkefeltet øverst i Extensions-feltet. Installer
+2.  Søk etter *recommended settings* fra søkefeltet øverst i Extensions-feltet. Installer
     utvidelsen **Recommended Settings** (utgiver Statped) ved å velge den blå Install-knappen.
 
-3.  Start Visual Studio Code på nytt.
+3.  Åpne Command Palette (**F1**) og søk etter recommended. Velg **Recommended User Settings (Screen Reader)** fra lista.
 
-4.
+4.  Start Visual Studio Code på nytt.
+
+5.  De anbefalte innstillingene er nå aktivert!
 
 # Tilgjengelighet for synshemmede
 
@@ -103,15 +107,10 @@ Visual Studio Code har gode tilpasningsmuligheter, mange hurtigtaster og
 fungerer godt med hjelpemiddelteknologi:
 
 -   Tilpasning av farger og kontrast
-
 -   Tilpasning av programvinduets utseende
-
 -   Forstørring
-
 -   Støtte for skjermlesere
-
 -   Mange hurtigtaster
-
 -   Veksling av Tab-funksjonalitet
 
 Til sammen kan dette gjøre at en del elever med moderat og alvorlig
