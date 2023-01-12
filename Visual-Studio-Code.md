@@ -86,11 +86,11 @@ For at Visual Studio Code skal fungerer best mulig for elever som bruker punktsk
 2.  Søk etter *recommended settings* fra søkefeltet øverst i Extensions-feltet. Installer
     utvidelsen **Recommended Settings** (utgiver Statped) ved å velge den blå Install-knappen.
 
-3.  Åpne Command Palette (**F1**) og søk etter recommended. Velg **Recommended User Settings (Screen Reader)** fra lista.
+3.  Åpne Command Palette (**F1**) og søk etter *recommended*. Velg **Recommended User Settings (Screen Reader)** fra lista for å aktivere de anbefalte innstillingene.
 
 4.  Start Visual Studio Code på nytt.
 
-5.  De anbefalte innstillingene er nå aktivert!
+5.  De anbefalte innstillingene er nå aktive!
 
 # Tilgjengelighet for synshemmede
 
