@@ -1,70 +1,94 @@
 ![Visual Studio Code med Python](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
 
-Visual Studio Code har de siste årene vært verdens mest populære
-kildekodeeditor. Programmet har mange muligheter og har mye funksjonalitet som
-elever med nedsatt syn kan dra nytte av. Noen fordeler med Visual Studio Code:
+Visual Studio Code har de siste årene vært verdens mest populære kildekodeeditor. Men i skolen er programmet relativt lite brukt. Programmet har mange muligheter og har mye funksjonalitet som synshemmede kan dra nytte av.
 
-- Verdens mest populære betyr at det er mange som lager tilpasninger (extensions) for utstyr som brukes i skolen (Arduino, micro:bit, Lego Mindstorms og flere).
-- Universelt utformet.
-- Kan brukes til å programmere nærmest alt. Mange andre løsninger er bare beregnet på bestemte språk (eks. Python) eller verktøy (eks. micro:bit).
+# Installasjon og klargjøring (Windows)
 
-Dette dokumentet:
+Denne beskrivelsen forklarer hvordan du installerer Visual Studio Code for
+programmering i Python. Husk at du må installere Python før du installerer Visual Studio Code.
 
--   forklarer hvordan Visual Studio Code installeres for programmering i Windows
--   beskriver mye av funksjonaliteten i programmet
--   forklarer hvordan programmet fungerer for synshemmede (med hovedvekt på skjermleserne NVDA og JAWS)
--   viser anbefalte innstillinger
+## Python
 
-# Installasjon (Windows)
+![Første dialogboks i installasjonsveiviseren for Python.](media/2c41dcda9cbd835792751b465e5401df.png)
 
-Dette er en generell forklaring av hvordan du kan installere Visual Studio Code.
+1.  Last ned nyeste versjon av Python fra
+    [python.org/downloads](https://www.python.org/downloads/).
+
+2.  Kjør installasjonen.
+
+3.  Kryss av for **Add python.exe to PATH**.
+
+4.  Velg **Install Now**.
+
+5.  Velg **Close** når installasjonen er ferdig.
 
 ## Visual Studio Code
 
-![Skjermbilde av Visual Studio Code med Welcome-dokumentet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/Visual%20Studio%20Code.png)
+![Skjermbilde av Visual Studio Code med Get started-dokumentet åpent.](media/bfb054ac9f92a16474203d4e5555527a.png)
 
 ### Installasjon
 
 1.  Last ned Visual Studio Code fra
     [code.visualstudio.com](https://code.visualstudio.com/).
+
 2.  Kjør installasjonen.
+
 3.  Velg **I accept the agreement** og behold standardvalgene gjennom hele
     veiviseren.
+
 4.  Åpne programmet.
 
-![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Open.png)
+![Åpne-dialogen som kommer fram når man oppretter en ny mappe i Visual Studio Code.](media/dad625dd86693631e4f1f9fa751f0119.png)
 
 ### Legg til mappe
 
-5.  Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt
+1.  Åpne Explorer (**Ctrl+Shift+E**) og legg merke til at du får fram et nytt
     felt til venstre i programvinduet.
-6.  I Explorer-feltet vil det stå: «You have not yet opened a folder».
-7.  Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
 
-![Dialogen Open folder.](https://github.com/oivron/coding-without-seeing/blob/master/img/Open%20dialog.png)
+2.  I Explorer-feltet vil det stå: «You have not yet opened a folder».
 
-8.  Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende
+3.  Velg knappen **Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
+
+4.  Du får fram en dialogboks. Opprett en ny mappe og gi den et beskrivende
     navn, for eksempel koding, programmering e.l. Gå inn i den nye mappen og
     velg deretter knappen **Velg mappe**.
 
-![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Explorer.png)
+![Do you trust the authors of the files in this folder?](media/6ef7e053f5d18c5c99a0bee4901c4a1f.png)
 
-9.  Mappen du valgte åpnes nå i Explorer-feltet i Visual Studio Code. Alle filer
-    du oppretter blir lagret i denne mappen.
+5.  Velg **Yes, I trust the authors** for å bekrefte at du stoler på alle filene som vil bli lagret i denne mappen.
 
-![Del av skjermbilde av Visual Studio Code med Extensions-feltet åpent.](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode%20Extension.png)
+![Del av skjermbilde av Visual Studio Code med Explorer-feltet åpent.](media/6ef7e053f5d18c5c99a0bee4901c4a1f.png)
+
+1.  Mappen du valgte vil nå bli brukt av Visual Studio Code. Alle filer
+    du oppretter blir lagret i denne mappen. Programmet vil bruke den samme mappen hver gang du åpner Visual Studio Code.
 
 ### Extensions
 
-Visual Studio Code har støtte for nesten alle de viktige
-    programmeringsspråkene og for mye av utstyret som brukes til programmering i skolen. Programmering av JavaScript,
-    TypeScript, HTML og CSS støttes uten videre, mens for eksempel Python og C/C++ krever en såkalt
-    extension.
+#### Python
 
-10.  Åpne Extensions (**Ctrl+Shift+X**). Dette gir deg et nytt felt til venstre i programvinduet.
-11.  Søk etter det du er på jakt etter, for eksempel python, Arduino eller micro:bit i søkefeltet øverst i dette feltet. Installer ønsket extension ved å velge den grønne Install-knappen.
-12.  Start Visual Studio Code på nytt.
+![Visual Studio Code med Extension-feltet åpent.](media/6ef7e053f5d18c5c99a0bee4901c4a1f.png)
 
+Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaScript,
+    TypeScript, HTML og CSS. Men programmet støtter likevel nesten alle de viktigste språkene, men det vil kreve såkalte **Extensions**. For å programmere i Python, må du derfor installere en Python-extension.
+
+1.  Åpne Extensions-feltet (**Ctrl+Shift+X**).
+
+2.  Søk etter **python** fra søkefeltet øverst i Extensions-feltet. Installer
+    utvidelsen **Python** fra Microsoft ved å velge den blå Install-knappen. Dette vil samtidig gi deg støtte for Jupyter Notebook.
+
+3.  Start Visual Studio Code på nytt.
+
+
+#### Anbefalte innstillinger for brukere av punktskrift
+
+For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Recommended Settings** fra Statped.
+
+1.  Åpne Extensions-feltet (**Ctrl+Shift+X**).
+
+2.  Søk etter **recommended settings** fra søkefeltet øverst i Extensions-feltet. Installer
+    utvidelsen **Recommended Settings** fra Statped ved å velge den blå Install-knappen.
+
+3.  Start Visual Studio Code på nytt.
 # Tilgjengelighet for synshemmede
 
 Microsoft har en ganske mye informasjon om tilgjengelighet til Visual Studio
