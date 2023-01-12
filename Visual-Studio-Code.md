@@ -38,7 +38,7 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 4.  Åpne programmet.
 
-![Åpne-dialogen som kommer fram når man oppretter en ny mappe i Visual Studio Code.](media/dad625dd86693631e4f1f9fa751f0119.png)
+![Åpne-dialogen som kommer fram når man oppretter en ny mappe i Visual Studio Code.](https://github.com/oivron/coding-without-seeing/blob/master/img/OpenFolder.png)
 
 ### Legg til mappe
 
