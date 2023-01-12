@@ -9,6 +9,8 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 ## Python
 
+### Installasjon
+
 ![Installasjonsveiviseren for Python](https://github.com/oivron/coding-without-seeing/blob/master/img/pythonInstall.png)
 
 1.  Last ned nyeste versjon av Python fra
