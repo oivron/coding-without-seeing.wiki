@@ -9,7 +9,7 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 ## Python
 
-![Første dialogboks i installasjonsveiviseren for Python.](media/2c41dcda9cbd835792751b465e5401df.png)
+![Installasjonsveiviseren for Python.](https://github.com/oivron/coding-without-seeing/blob/master/img/PythonInstall.png)
 
 1.  Last ned nyeste versjon av Python fra
     [python.org/downloads](https://www.python.org/downloads/).
