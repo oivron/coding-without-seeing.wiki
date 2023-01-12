@@ -66,9 +66,9 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 ### Extensions
 
-#### Python
+![Visual Studio Code: Søk etter Python-extensions](https://github.com/oivron/coding-without-seeing/blob/master/img/PythonExt.png)
 
-![Visual Studio Code: Søk etter Python-extensions](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodePythonExt.png)
+#### Extension: Python (fra Microsoft)
 
 Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaScript,
     TypeScript, HTML og CSS. Men programmet støtter likevel nesten alle de viktigste språkene, men det vil kreve såkalte **Extensions**. For å programmere i Python, må du derfor installere en Python-extension.
@@ -80,8 +80,9 @@ Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaSc
 
 3.  Start Visual Studio Code på nytt.
 
+![Visual Studio Code: Søk etter Recommended Settings-extensions](https://github.com/oivron/coding-without-seeing/blob/master/img/RecSettingsExt.png)
 
-#### Anbefalte innstillinger for brukere av punktskrift
+#### Extension: Recommended Settings
 
 For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Recommended Settings** fra Statped.
 
