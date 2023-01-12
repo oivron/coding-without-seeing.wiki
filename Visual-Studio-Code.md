@@ -24,7 +24,7 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 ## Visual Studio Code
 
-![Skjermbilde av Visual Studio Code med Get started-dokumentet åpent.](media/bfb054ac9f92a16474203d4e5555527a.png)
+![Skjermbilde av Visual Studio Code med Get started-dokumentet åpent](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode.png)
 
 ### Installasjon
 
