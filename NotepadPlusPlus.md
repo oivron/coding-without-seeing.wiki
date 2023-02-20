@@ -83,7 +83,7 @@ Resten av framgangsmåten er som beskrevet for python.exe over.
 
 - Det kan lønne seg å velge hvilket programmeringsspråk som skal være standard. Gjør dette under Standard programmeringsspråk (**Oppsett** > **Innstillinger** > **Nytt dokument**).
 - På samme måte vil det lønne seg å velge en fast mappe der programmene dine skal lagres. Velg under Standard filkatalog (**Oppsett** > **Innstillinger** > **Standardmappe**).
-- Det kan hende at Console med NppExec vil vise de norske tegnene æ, ø og å feil. Dette kan du løse ved å endre en innstilling: **Tillegg** > **NppExec** > **Console Output... {ANSI/OEM}**: **Velg ANSI (Windows)** under **Console Output is...**
+- Det kan hende at Console med NppExec vil vise de norske tegnene æ, ø og å feil. Dette kan du løse ved å endre en innstilling: **Tillegg** > **NppExec** > **Console Output... {ANSI/OEM}**: Velg **ANSI (Windows)** under **Console Output is...**
 
 </details>
 
