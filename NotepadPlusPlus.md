@@ -1,7 +1,6 @@
-![Skjermdump av Notepad++](https://github.com/oivron/coding-without-seeing/blob/master/img/notepad%2B%2B.png)
+![Skjermdump av Notepad++](https://github.com/oivron/coding-without-seeing/blob/master/img/Notepad%2B%2B.png)
 
 Notepad++ er en en kodeeditor med et tradisjonelt brukergrensesnitt som støtter en rekke programmeringsspråk. Programmet finnes i norsk versjon.
-
 
 Notepad++ har en del innstillingsmuligheter som elever som jobber visuelt kan dra nytte av (fargeoppsett, mørk modus, zoom). Det er dessuten mulig å gjøre mye for å tilpasse eller forenkle programvinduet.
 
@@ -21,7 +20,7 @@ Vær klar over at Notepad++ ikke har noen konsoll etter normal installasjon. Kon
 
 Denne beskrivelsen viser hvordan du kan bruke NppExec til å lage en makro som kjører et Python-program i et separat konsoll-vindu. Vi antar at Python og Notepad++ allerede er installert.
 
-1. Åpne et kommandovindu (Startmeny > Ledetekst og trykk Enter). Skriv følgende kommando for å finne ut hvor Python er installert på maskinen din:
+1. Åpne et kommandovindu (**Startmeny** > **Ledetekst** og trykk Enter). Skriv følgende kommando for å finne ut hvor Python er installert på maskinen din:
 
         where python
 
@@ -82,8 +81,9 @@ Resten av framgangsmåten er som beskrevet for python.exe over.
 
 #### Annet
 
-- Det kan lønne seg å velge hvilket programmeringsspråk som skal være standard. Gjør dette under Standard programmeringsspråk (Oppsett > Innstillinger > Nytt dokument).
-- På samme måte vil det lønne seg å velge en fast mappe der programmene dine skal lagres. Velg under Standard filkatalog (Oppsett > Innstillinger > Standardmappe).
+- Det kan lønne seg å velge hvilket programmeringsspråk som skal være standard. Gjør dette under Standard programmeringsspråk (**Oppsett** > **Innstillinger** > **Nytt dokument**).
+- På samme måte vil det lønne seg å velge en fast mappe der programmene dine skal lagres. Velg under Standard filkatalog (**Oppsett** > **Innstillinger** > **Standardmappe**).
+- Det kan hende at Console med NppExec vil vise de norske tegnene æ, ø og å feil. Dette kan du løse ved å endre en innstilling: **Tillegg** > **NppExec** > **Console Output... {ANSI/OEM}**: **Velg ANSI (Windows)** under **Console Output is...**
 
 </details>
 
@@ -100,28 +100,28 @@ Notepad++ har ingen direkte støtte for slike verktøy.
 <summary>Klikk for å utvide.</summary>
 
 ### Fargeoppsett
-- Du kan velge blant mer enn 20 ulike fargetema (Oppsett > Stiler). Fargetemaene vil ikke påvirke Console. Hvis du skal bruk Console, bør du heller invertere fargene i skjermforstørringsprogrammet ditt eller bruke Fargefiltre i Windows (Ctrl+U).
+- Du kan velge blant mer enn 20 ulike fargetema (**Oppsett** > **Stiler**). Fargetemaene vil ikke påvirke Console. Hvis du skal bruk Console, bør du heller invertere fargene i skjermforstørringsprogrammet ditt eller bruke Fargefiltre i Windows (**Ctrl+U**).
 
 ### Kontrast
-- Mørk modus (Oppsett > Innstillinger > Mørk modus). Mørk modus vil heller ikke påvirke Console. Hvis du skal bruk Console og ønsker mørk modus, vil du kunne oppnå det med skjermforstørringsprogrammet ditt eller bruke Fargefiltre i Windows (Ctrl+U).
+- Mørk modus (**Oppsett** > **Innstillinger** > **Mørk modus**). Mørk modus vil heller ikke påvirke Console. Hvis du skal bruk Console og ønsker mørk modus, vil du kunne oppnå det med skjermforstørringsprogrammet ditt eller bruke Fargefiltre i Windows (**Ctrl+U**).
 
 ### Skrifttype
 - Du kan velge skrifttype og skriftstørrelse etter ditt eget behov (Oppsett > Stiler). Husk å krysse av for Bruk global skrifttype og Bruk global skriftstørrelse.
 
 ### Zoom
 Du kan bruke zoom-funksjon i både dokumentvindu (editor) og Console. Vær oppmerksom på at Ctrl++/Ctrl+- kan kollidere med skjermforstørringsprogrammets hurtigtaster.
-- Forstørring av dokumentvindu/editor gjøres med Ctrl++/Ctrl+- eller Ctrl+Musehjul.
-- Forstørring av Console vil bare fungere med Ctrl+Musehjul.
+- Forstørring av dokumentvindu/editor gjøres med **Ctrl++/Ctrl+-** eller **Ctrl+Musehjul**.
+- Forstørring av Console vil bare fungere med **Ctrl+Musehjul**.
 
 ### Tips til innstillinger
-- Fullskjermvisning (F11)
-- Linjenummer på/av (Oppsett > Innstillinger > Marg/ramme/kant)
-- Sammenfolding (kan skjule sammenfolding som vises til venstre for programkoden) (Oppsett > Innstillinger > Marg/ramme/kant)
-- Vis bokmerker (kan skjule bokmerker som vises til venstre for programkoden) (Oppsett > Innstillinger > Marg/ramme/kant)
-- Display Change History (mulig å skjule vertikal strek til venstre for programkoden) (Oppsett > Innstillinger > Marg/ramme/kant)
-- Endre/skjule ulike elementer i programvinduet (meny, verktøylinje, arkfane, osv.) (Oppsett > Innstillinger > Generelt)
-- Current Line Indicator (mulig å skjule eller endre markering av aktiv kodelinje) (Oppsett > Innstillinger > Redigering)
-- Markørinnstillinger (Oppsett > Innstillinger > Redigering). Dette kan påvirke skjermforstørringsprogrammet du bruker . For Supernova bør du ikke vise markør som blokk.
+- Fullskjermvisning (**F11**)
+- Linjenummer på/av (**Oppsett** > **Innstillinger** > **Marg/ramme/kant**)
+- Sammenfolding (kan skjule sammenfolding som vises til venstre for programkoden) (**Oppsett** > **Innstillinger** > **Marg/ramme/kant**)
+- Vis bokmerker (kan skjule bokmerker som vises til venstre for programkoden) (**Oppsett** > **Innstillinger** > **Marg/ramme/kant**)
+- Display Change History (mulig å skjule vertikal strek til venstre for programkoden) (**Oppsett** > **Innstillinger** > **Marg/ramme/kant**)
+- Endre/skjule ulike elementer i programvinduet (meny, verktøylinje, arkfane, osv.) (**Oppsett** > **Innstillinger** > **Generelt**)
+- Current Line Indicator (mulig å skjule eller endre markering av aktiv kodelinje) (**Oppsett** > **Innstillinger** > **Redigering**)
+- Markørinnstillinger (**Oppsett** > **Innstillinger** > **Redigering**). Dette kan påvirke skjermforstørringsprogrammet du bruker . For Supernova bør du ikke vise markør som blokk.
 
 </details>
 
@@ -134,19 +134,19 @@ Du kan bruke zoom-funksjon i både dokumentvindu (editor) og Console. Vær oppme
 
 #### Generelle innstillinger
 
-- Slå av linjenummer for å slippe linjenummer på leselist (Oppsett > Innstillinger > Marg/ramme/kant). Bruk i stedet Ctrl+G for å gå til en bestemt linje.
-- Slå av code completion (Oppsett > Innstillinger > Autofullføring: Slå av Aktiver automatisk fullføring). Code completion fungerer dårlig med skjermlesere.
+- Slå av linjenummer for å slippe linjenummer på leselist (**Oppsett** > **Innstillinger** > **Marg/ramme/kant**). Bruk i stedet Ctrl+G for å gå til en bestemt linje.
+- Slå av code completion (**Oppsett** > **Innstillinger** > **Autofullføring**: Slå av **Aktiver automatisk fullføring**). Code completion fungerer dårlig med skjermlesere.
 
 #### Innstillinger med Supernova
 
-- Endre hurtigtast for Toggle Console (Ctrl+Ø). Denne hurtigtasten brukes til å veksle mellom dokumentvindu og console. Den kolliderer med Supernova og bør endres (Oppsett > Hurtigtaster >Programtillegg: søk etter Toggle NppExec Console, velg Endre og oppgi en ny hurtigtast. Velg OK og deretter Lukk).
-- Forhindre at Supernova deler opp linjer med programkode (Supernova kontrollpanel > Punkt > Layout > Innstillinger: Slå av Vis kun hele ord)
-- Sørg for at innrykk i koden vises på leselist (Supernova kontrollpanel > Punkt > Layout > Innstillinger: kryss av for Vis tomrom). Dette er viktig når du programmerer i Python.
-- Sørg for at 8-punkt er aktivert i skjerleseren (Supernova kontrollpanel > Punkt > Tegnpresentasjon: Deaktiver 6-punkt)
+- Endre hurtigtast for Toggle Console (**Ctrl+Ø**). Denne hurtigtasten brukes til å veksle mellom dokumentvindu og console. Den kolliderer med Supernova og bør endres (**Oppsett** > **Hurtigtaster** > **Programtillegg**: søk etter *Toggle NppExec Console*, velg **Endre** og oppgi en ny hurtigtast. Velg **OK** og deretter **Lukk**).
+- Forhindre at Supernova deler opp linjer med programkode (**Supernova kontrollpanel** > **Punkt** > **Layout** > **Innstillinger**: Slå av **Vis kun hele ord**)
+- Sørg for at innrykk i koden vises på leselist (**Supernova kontrollpanel** > **Punkt** > **Layout** > **Innstillinger**: kryss av for **Vis tomrom**). Dette er viktig når du programmerer i Python.
+- Sørg for at 8-punkt er aktivert i skjerleseren (**Supernova kontrollpanel** > **Punkt** > **Tegnpresentasjon**: Deaktiver **6-punkt**)
 
 #### Innstillinger med JAWS
 
-- Deaktiver avkryssingsboksen Slå på tekstomslutting. (JAWS programvindu > Verktøy > Settings Senter: Velg Punkt og deretter Generelt.)
+- Deaktiver avkryssingsboksen Slå på tekstomslutting. (**JAWS programvindu** > **Verktøy** > **Settings Senter**: Velg **Punkt** og deretter **Generelt**.)
 
 #### Editor
 Du vil få skriveekko i både punkt og med tale. Leselistfokus følger skrivermerket når du skriver, men også i menyer og dialoger. Når du bruker piltaster vil du også få ekko i punkt og med tale. Tastene på leselist fungerer.
@@ -159,7 +159,7 @@ Code completion fungerer ikke godt med skjermlesere. Supernova kan ikke lese lis
 Notepad++ har ingen innbygget funksjonalitet for å vise syntaksfeil og advarsler. Det er mulig å legge inn et tillegg (plugin) som bruker Pylint for å sjekke koden. Men det gir langt enklere funksjonalitet enn du for eksempel får i Visual Studio Code. Med et slikt tillegg kan du vise feil og advarsler i Console. Men dette blir nesten det samme som når du kjører et program som inneholder feil. Det vil gi deg feil i console på tilsvarende måte.
 
 #### Console
-I console vil du få skriveekko i punkt og med tale. Tilsvarende vil du få ekko i punkt og med tale når du bruker piltastene. Men husk at Pil opp kun vil bla i kommandohistorikken når du står nederst i vinduet (der du kan skrive). Pil opp vil ikke flytte til forrige linje, men altså bla i historikken. Bruk Ctrl+Pil opp for å bla deg til linja over i console. Deretter kan du bruke Pil opp eller Ctrl+Pil for å bla videre oppover.
+I console vil du få skriveekko i punkt og med tale. Tilsvarende vil du få ekko i punkt og med tale når du bruker piltastene. Men husk at Pil opp kun vil bla i kommandohistorikken når du står nederst i vinduet (der du kan skrive). Pil opp vil ikke flytte til forrige linje, men altså bla i historikken. Bruk **Ctrl+Pil** opp for å bla deg til linja over i console. Deretter kan du bruke **Pil opp** eller **Ctrl+Pil** for å bla videre oppover.
 
 Leselisttastene fungerer også, men husk at leselisttaster som flytter markøren bare vil bla i kommandohistorikken. Bruk leselisttaster som ikke flytter markøren for å lese Console med leselist.
 
