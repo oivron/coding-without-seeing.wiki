@@ -75,22 +75,26 @@ Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaSc
 
 4.  Du er nå klar til å programmere i Python!
 
-![Visual Studio Code: Søk etter Recommended Settings-extensions](https://github.com/oivron/coding-without-seeing/blob/master/img/RecSettingsExt.png)
+![Visual Studio Code: Søk etter Screen Reader Mode-extension](https://github.com/oivron/coding-without-seeing/blob/master/img/RecSettingsExt.png)
 
-#### Extension: Recommended Settings
+#### Extension: Screen Reader Mode
 
-For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Recommended Settings**. Den vil endre en del av innstillingene i Visual Studio Code.
+For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Screen Reader Mode**. Den vil endre en del av innstillingene i Visual Studio Code.
 
 1.  Åpne Extensions-feltet (**Ctrl+Shift+X**).
 
-2.  Søk etter *recommended settings* fra søkefeltet øverst i Extensions-feltet. Installer
-    utvidelsen **Recommended Settings** (utgiver Statped) ved å velge den blå Install-knappen.
+2.  Søk etter *screen reader mode* fra søkefeltet øverst i Extensions-feltet. Installer
+    utvidelsen **Screen Reader Mode** (utgiver Statped) ved å velge den blå Install-knappen.
 
 3.  Åpne Command Palette (**F1**) og søk etter *recommended*. Velg **Recommended User Settings (Screen Reader)** fra lista for å aktivere de anbefalte innstillingene.
 
-4.  Start Visual Studio Code på nytt.
+![Visual Studio Code: Søk etter Pylint-extension](https://github.com/oivron/coding-without-seeing/blob/master/img/pylint_install.png)
 
-5.  De anbefalte innstillingene er nå aktive!
+4. Hvis du får spørsmål om å installere Pylint, velg Install Pylint extension.
+
+5.  Start Visual Studio Code på nytt.
+
+6.  De anbefalte innstillingene er nå aktive!
 
 # Tilgjengelighet for synshemmede
 
