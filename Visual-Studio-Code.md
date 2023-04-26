@@ -75,7 +75,7 @@ Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaSc
 
 4.  Du er nå klar til å programmere i Python!
 
-![Visual Studio Code: Søk etter Screen Reader Mode-extension](https://github.com/oivron/coding-without-seeing/blob/master/img/RecSettingsExt.png)
+![Visual Studio Code: Søk etter Screen Reader Mode-extension](https://github.com/oivron/coding-without-seeing/blob/master/img/screen_reader_mode.png)
 
 #### Extension: Screen Reader Mode
 
