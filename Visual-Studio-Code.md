@@ -1,16 +1,32 @@
 ![Visual Studio Code med Python](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
 
-Visual Studio Code har de siste årene vært verdens mest populære kildekodeeditor. Men i skolen er programmet relativt lite brukt. Programmet har mange muligheter og har mye funksjonalitet som synshemmede kan dra nytte av.
+Visual Studio Code har de siste årene vært verdens mest populære kildekodeeditor. Men i skolen er programmet relativt lite brukt. Programmet har mange muligheter og mye funksjonalitet som synshemmede kan dra nytte av:
 
-# Installasjon og klargjøring (Windows)
+-   Tilpasning av farger og kontrast
+-   Tilpasning av programvinduets utseende
+-   Forstørring
+-   Støtte for skjermlesere
+-   Mange hurtigtaster
 
+Til sammen kan dette gjøre at en del elever med moderat og alvorlig
+synssvekkelse som leser visuelt kan klare seg uten ressurskrevende
+skjermforstørringsprogram. Det finnes imidlertid ikke tilpasningsmuligheter for
+pekere (mus, markør). Dette kan man i stedet oppnå direkte i Windows
+(Win+U).
+
+Programmet har god støtte for skjermleserne NVDA, JAWS og VoiceOver.
+
+[Microsofts egen informasjon om tilgjengelighet i Visual Studio Code](https://code.visualstudio.com/docs/editor/accessibility).
+
+## Installasjon og klargjøring (Windows)
 Denne beskrivelsen forklarer hvordan du installerer Visual Studio Code for
 programmering i Python. Husk at du må installere Python før du installerer Visual Studio Code.
+<details>
+<summary>Klikk for å utvide.</summary>
 
-## Python
+### Python
 
-### Installasjon
-
+#### Installasjon
 ![Installasjonsveiviseren for Python](https://github.com/oivron/coding-without-seeing/blob/master/img/pythonInstall.png)
 
 1.  Last ned nyeste versjon av Python fra
@@ -24,12 +40,10 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 5.  Velg **Close** når installasjonen er ferdig.
 
-## Visual Studio Code
-
+### Visual Studio Code
 ![Skjermbilde av Visual Studio Code med Get started-dokumentet åpent](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCode.png)
 
-### Installasjon
-
+#### Installasjon
 1.  Last ned Visual Studio Code fra
     [code.visualstudio.com](https://code.visualstudio.com/).
 
@@ -42,8 +56,7 @@ programmering i Python. Husk at du må installere Python før du installerer Vis
 
 ![Åpne-dialogen som kommer fram når man oppretter en ny mappe i Visual Studio Code.](https://github.com/oivron/coding-without-seeing/blob/master/img/OpenFolder.png)
 
-### Legg til mappe
-
+#### Legg til mappe
 Du må velge eller legge til en ny mappe før du kan gå i gang med å programmere. Mappen vil inneholde alle filene du bruker til programmeringen.
 
 1.  Velg Open Folder fra **File > Open Folder** eller bruk **Ctrl+K** etterfulgt av **Ctrl+O**.
@@ -57,12 +70,10 @@ Du må velge eller legge til en ny mappe før du kan gå i gang med å programme
 
 Mappen du valgte vil nå bli brukt av Visual Studio Code. Den samme mappen vil bli brukt hver gang du åpner Visual Studio Code, helt til du velger en annen.
 
-### Extensions
-
+#### Extensions
 ![Visual Studio Code: Søk etter Python-extensions](https://github.com/oivron/coding-without-seeing/blob/master/img/PythonExt.png)
 
-#### Extension: Python
-
+##### Extension: Python
 Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaScript,
     TypeScript, HTML og CSS. Men programmet støtter likevel nesten alle de viktigste språkene, men det vil kreve såkalte **Extensions**. For å programmere i Python, må du derfor installere en Python-extension.
 
@@ -77,8 +88,7 @@ Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaSc
 
 ![Visual Studio Code: Søk etter Screen Reader Mode-extension](https://github.com/oivron/coding-without-seeing/blob/master/img/screen_reader_mode.png)
 
-#### Extension: Screen Reader Mode
-
+##### Extension: Screen Reader Mode
 For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Screen Reader Mode**. [Den vil endre en del av innstillingene i Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=Statped.screen-reader-mode).
 
 1.  Åpne Extensions-feltet (**Ctrl+Shift+X**).
@@ -95,35 +105,114 @@ For at Visual Studio Code skal fungerer best mulig for elever som bruker punktsk
 5.  Start Visual Studio Code på nytt.
 
 6.  De anbefalte innstillingene er nå aktive!
+</details>
 
-# Tilgjengelighet for synshemmede
+## Bruk av programmet for elever som jobber visuelt
+Visual Studio Code har gode tilpasningsmuligheter. Det har en nyttig zoom-funksjon, ulike fargeoppsett, og mulighet til å forenkle programvinduet. Dessuten er det tilordnet hurtigtaster til de fleste funksjonene i programmet.
+<details>
+<summary>Klikk for å utvide.</summary>
 
-Du kan lese Microsofts egen informasjon om accessibility her: <https://code.visualstudio.com/docs/editor/accessibility>.
+### Zoom (Ctrl+Pluss/Ctrl+Minus)
+Du kan øke zoom-nivået med **Ctrl+Pluss**. Da vil alt forstørres, ikke bare teksten. Tilsvarende kan du zoome ut med **Ctrl+Minus**.
 
-Visual Studio Code har gode tilpasningsmuligheter, mange hurtigtaster og
-fungerer godt med hjelpemiddelteknologi:
+### Color Themes (Ctrl+K, Ctrl+T)
+Du kan velge blant mange fargetema, både lyse og mørke. Det finnes dessuten tema som gir deg høykontrastfarger. Bruk **Pil opp** eller **Pil ned** for å
+velge ønsket tema fra lista. Temaet endres automatisk når du piler, slik
+at du umiddelbart får et inntrykk av hvordan de fungerer for deg. Det er mulig å
+installere flere tema eller tilpasse oppsett etter dine egne behov.
 
--   Tilpasning av farger og kontrast
--   Tilpasning av programvinduets utseende
--   Forstørring
--   Støtte for skjermlesere
--   Mange hurtigtaster
--   Veksling av Tab-funksjonalitet
+### Zen Mode (Ctrl+K, Z)
+Zen Mode er en innstilling som i utgangspunktet bare viser selve editor-delen av programmet. Den vil med andre ord bare vise fila du redigerer. Terminal, Explorer-feltet og andre elementer vil ikke vises. Dette er en form for forenkling som kan egne seg godt for enkelte elever. Det går riktignok an å vise andre ting i tillegg, men da må du aktivere dette manuelt. Du kan for eksempel vise Terminal i Zen-mode hvis du aktiver den med **Ctrl+Ø**.
 
-Til sammen kan dette gjøre at en del elever med moderat og alvorlig
-synssvekkelse som leser visuelt kan klare seg uten ressurskrevende
-skjermforstørringsprogram. Det finnes imidlertid ikke tilpasningsmuligheter for
-pekere (mus, markør), men dette kan man i stedet oppnå direkte i Windows
-(Win+U).
+### File Icon Themes
+Det er mulig å velge hvordan ikoner i programvinduet skal vises (**Ctrl+Shift+P**,
+skriv *theme*, og velg **File Icon Theme**). Du kan velge mellom **Seti**
+(standard), **Minimal** og **None**. Det kan være hensiktsmessig å endre eller
+fjerne ikonene helt. Oppsettet Minimal viser et forenklet tema der alle filer
+vises med samme forenklede symbol med samme farge. Temaet None fjerner
+ikonene helt, noe som kan være en god forenkling for enkelte elever. Det er også mulig å installere flere tema.
+</details>
 
-Programmet har god støtte for skjermlesere, men ikke alle fungerer like godt.
-NVDA og JAWS fungerer bra, mens Supernova fungerer mindre
-godt.
+## Bruk av programmet for elever som bruker punktskrift
+Visual Studio Code har god støtte for skjermlesere som JAWS, NVDA og VoiceOver. Det store utvalget av hurtigtaster gjør det enkelt å navigere rundt i programmet. Den integrerte terminalen kan være utfordrende å bruke. Men programmet har støtte for ekstern terminal, som vil være et godt alternativ.
+<details>
+<summary>Klikk for å utvide.</summary>
 
-## Utvalgte hurtigtaster
+### Tips til innstillinger i skjermleser
 
-### Generelle
+#### JAWS
+- Deaktiver avkryssingsboksen *Slå på tekstomslutting*. (**JAWS programvindu** > **Verktøy** > **Settings Senter**: Velg **Punkt** og deretter **Generelt**.)
+- Aktiver avkryssingsboksen Les Innrykkede Tegn. (**Ins+6** > **Behandling av tekst** > **Generelt** > **Les Innrykkede Tegn**.)
 
+#### NVDA
+- Deaktiver avkryssingsboksen *Forhindre ordsplitting når mulig*.
+
+### Editor
+Du får skriveekko i både punkt og med tale. Leselistfokus følger skrivermerket når du skriver, men også i menyer og dialoger. Når du bruker piltaster vil du også få ekko i punkt og med tale. Tastene på leselist vil fungere når du leser. Bruk av markørhentere fungerer også riktig.
+
+Quick Suggestions fungerer fint. Quick Suggestions er en liste med forslag som dukker opp automatisk når du skriver kode. Når lista kommer fram, vil du ikke se koden i dokumentet ditt. Du vil i stedet se innholdet i lista helt til du velger noe fra lista eller trykker **Esc** for å avbryte Quick Suggestions.
+
+Det går an å deaktivere Quick Suggestions. Det kan gjøres ved å installere en extension som kalles [Screen Reader Mode](https://marketplace.visualstudio.com/items?itemName=Statped.screen-reader-mode). Se beskrivelse av denne for nærmere forklaring.
+
+### Feil og advarsler i programkoden
+
+#### Audio Cues
+Visual Studio Code bruker lydsignaler for å gi deg et hint i ulike situasjoner. Du vil for eksempel høre et signal når du kommer til en linje i programkoden som inneholder feil. Dette kan hjelpe deg å oppdage feil i programkoden raskt.
+
+Du kan få en oversikt over de ulike situasjonene som dekkes med tilhørende lydsignaler. Trykk **Ctrl+Shift+P** og søk etter kommandoen *Help: List Audio Cues*. Bruk piltastene for å bla i lista og høre de ulike lydsignalene.
+
+#### Problems (Ctrl+Shift+M)
+I panelet Problems vil du se en liste over feil og advarsler. Vær klar over at
+lista viser feil og advarsler for alle åpne filer, så det kan lønne seg å kun ha én fil åpen av gangen. Lista viser både linjenummer og posisjon på linja der en feil befinner seg. Trykker du Enter, vil
+du komme tilbake til fila på den linja der feilen befinner seg.
+
+#### Errors and Warnings F8
+Denne funksjonen brukes til å gå direkte gjennom en fil for å finne feil og
+advarsler. Feil og advarsler vises direkte under den
+aktuelle linja i fila. Hver gang du trykker **F8**, kommer du til neste feil.
+
+Talen i skjermleseren leser dette automatisk, men advarselen eller feilmeldingen vises bare delvis på leselist. Dette gjør det litt vanskelig å få med seg meldingen. Det er derfor bedre å finne feil og advarsler i programkoden ved hjelpe av panelet Problems (**Ctrl+Shift+M**) som ble beskrevet tidligere.
+
+### Terminal
+Terminalen er det stedet der du kjører eller utfører programmene dine. Den integrerte terminalen kan være utfordrende å bruke når du bruker skjermleser. Alternativt kan du bruke en ekstern terminal som allerede er installert på datamaskinen din.
+
+#### Integrert terminal (Ctrl+Ø)
+Skjermlesere vil i utgangspunktet ikke lese innholdet i det integrerte terminalvinduet. Men det går an å gå inn i noe som kalles Focus Accessible Buffer for å lese terminalinnholdet. Informasjon om Focus Accessible Buffer finner du ved å gå til Terminal (**Ctrl+Ø**) og så velge Show Accessibility Help (**Alt+F1**).
+
+Gå inn i Focus Accessible Buffer med **Shift+Tab** og gå ut med **Esc**. Du finner flere kommandoer i oversikten over hurtigtaster til slutt i dette dokumentet. I bufferet kan du lese innholdet med **Pil opp** og **Pil ned**. Men du kan ikke skrive i terminalen når du er i Focus Accessible Buffer.
+
+Når du skal kjøre et program som ber deg oppgi en verdi, kan du ikke være i Focus Accessible Buffer. Kjør programmet ute av Focus Accessible Buffer først og gå inn i Focus Accessible Buffer for å lese innholdet i terminalen etterpå. Selv om skjermlesere ikke leser innholdet i bufferet, vil talen likevel gi deg beskjed dersom programmet du kjører ber deg oppgi verdier eller svare på spørsmål. Dette fungerer bare delvis på leselist (med JAWS, ikke NVDA.)
+
+#### Ekstern terminal (Ctrl+Shift+C)
+Det vil nok være enklere på mange måter å bruke en alternativ terminal der du slipper å forholde deg til Focus Accessible Buffer. Du bruker da en ekstern terminal (det vil si utenfor Visual Studio Code)  for å kjøre programmene dine:
+- Åpne fila du ønsker å kjøre i Visual Studio Code.
+- Åpne ekstern terminal med **Ctrl+Shift+C**.
+- Du kommer da inn i ekstern terminal i riktig mappe.
+- Innholdet i vinduet leses enklest med leselist.
+- Gå tilbake til Visual Studio Code med Alt+Tab (du trenger ikke lukke den eksterne terminalen).
+
+### Explorer (Ctrl+Shift+E)
+Når du velger Explorer, kommer du inn i en liste med mapper og filer som
+tilhører valgt mappe eller workspace. Her brukes en vanlig trestruktur der du
+kan vise/skjule innholdet i mapper. Det enkleste er kanskje å bruke piltastene for å navigere. Leselist viser innholdet når du navigerer.
+
+Explorer har mange
+tastekommandoer som du kjenner fra andre sammenhenger: **Pil høyre** viser
+innholdet i en mappe, **Pil venstre** skjuler innholdet, **Enter** åpner en fil,
+**Delete** sletter en fil, mens **Shift+F10** åpner hurtigmenyen for en fil
+eller mappe.
+
+### Command Palette (Ctrl+Shift+P)
+Command Palette er en slags søkefunksjon som gir deg en liste over alle kommandoer i Visual Studio Code. Du kommer direkte inn i et søkefelt du kan bruke for å finne det du leter etter. Bruk **Pil opp** og **Pil ned** for å navigere i lista. Nylig brukte kommandoer vil alltid ligger øverst i lista. Command Palette kan også brukes til å finne en hurtigtast. Tale og leselist følger når du navigerer i lista.
+</details>
+
+## Hurtigtaster
+Her følger et utvalg av noen viktige hurtigtaster i Visual Studio Code. En fullstendig oversikt over alle hurtigtaster finner du på:
+<https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf>. Det er også mulig å legge til eller endre hurtigtaster.
+<details>
+<summary>Klikk for å utvide.</summary>
+
+### Utvalgte hurtigtaster
 | Kommando                     | Hurtigtast       |
 |------------------------------|------------------|
 | Ny fil                       | **Ctrl+N**       |
@@ -132,247 +221,16 @@ godt.
 | Problems (feil og advarsler) | **Ctrl+Shift+M** |
 | Gå til terminal              | **Ctrl+Ø**       |
 | Gå til editor (fil)          | **Ctrl+1**       |
+| Gå til fil                  | **Ctrl+P**       |
 | Explorer (filutforsker)      | **Ctrl+Shift+E** |
-
-### Tillegg for elever som leser visuelt
-
-| Kommando                            | Hurtigtast                                    |
-|-------------------------------------|-----------------------------------------------|
 | Color Theme (fargeoppsett)          | **Ctrl+K, Ctrl+T**                            |
 | File Icon Theme (visning av ikoner) | **Ctrl+Shift+P**, søk etter “file icon theme” |
 | Zoom                                | **Ctrl++/Ctrl+-**                             |
 | Zen mode (enkelt oppsett)           | **Ctrl+K, Z**                                 |
-| Sidebar vis/skjul                   | **Ctrl+B**                                    |
+| Side Bar vis/skjul                   | **Ctrl+B**                                    |
 | Panel vis/skjul                     | **Ctrl+J**                                    |
 
-Full oversikt over Visual Studio Codes hurtigtaster:
-<https://code.visualstudio.com/shortcuts/keyboard-shortcuts-windows.pdf>
-
-
-## Grensesnitt og funksjonalitet
-<details>
-<summary>Klikk for å utvide.</summary>
-
-Grensesnittet består grovt sett av tre hoveddeler: én del for selve editoren, én
-for Panel (med blant annet Terminal og Debug console), og én for Side bar (med
-blant annet filutforsker og extensions). Helt konkret hva som skal vises i de
-tre delene, bestemmes med hurtigtaster, men du kan også skjule både Panel og
-Side bar for å få et enklere oppsett.
-
-### Color Themes Ctrl+K, Ctrl+T
-
-Du kan velge blant mange fargeoppsett. Her finnes det både lyse oppsett, mørke
-oppsett og et som gir deg høykontrastfarger. Bruk Pil opp eller Pil ned for å
-velge ønsket oppsett fra lista. Oppsettet endres automatisk når du piler, slik
-at du umiddelbart får et inntrykk av hvordan de fungerer for deg. Det er mulig å
-installere flere oppsett eller tilpasse oppsett etter dine egne behov.
-
-### File Icon Themes
-
-Du kan også velge hvordan ikoner i grensesnittet skal vises (**Ctrl+Shift+P**,
-skriv "theme", og velg **File Icon Theme**). Du kan velge mellom **Seti**
-(standard), **Minimal** og **None**. Det kan være hensiktsmessig å endre eller
-fjerne ikonene helt. Oppsettet Minimal viser et forenklet oppsett der alle filer
-vises med samme forenklede symbol med samme farge. Oppsettet None fjerner
-ikonene helt. Det er også mulig å installere flere oppsett.
-
-### Explorer Ctrl+Shift+E
-
-Når du velger Explorer, kommer du inn i en liste med mapper og filer som
-tilhører valgt mappe eller workspace. Her brukes en vanlig trestruktur der du
-kan vise/skjule en mappe med Pil høyre og Pil venstre. Det beste er kanskje å
-bruke piltastene for å navigere. Leselist følger med både for JAWS og NVDA, men
-det er bare med JAWS du kan navigere med selve leselisten. Explorer har mange
-tastekommandoer som du kjenner fra andre sammenhenger: **Pil høyre** viser
-innholdet i en mappe, **Pil venstre** skjuler innholdet, **Enter** åpner en fil,
-**Delete** sletter en fil, mens **Shift+F10** åpner hurtigmenyen for en fil
-eller mappe.
-
-Ikonene som står øverst til høyre i Explorer, vises bare når muspeker befinner
-seg i dette området. Disse er **New File**, **New Folder**, **Refresh Explorer**
-og **Collapse Folders** in Explorer. Det er litt utfordrende å finne disse med
-skjermleseren, men det er uansett bedre å bruke hurtigtaster, Fil-menyen eller
-hurtigmenyen (Shift+F10) når du har behov for noen av disse funksjonene.
-
-### Search Ctrl+Shift+F
-
-Søkefunksjonen søker i valgt mappe eller workspace. Du kommer direkte inn i
-søkefeltet. Skriv inn et søkebegrep og trykk Enter. For å komme til lista over
-treff, må du trykke Tab til talen sier trevisning. Trykk så Pil ned for å komme
-til første treff. Her brukes den samme trestrukturen som i Explorer. Leselist
-følger, men det er bare med JAWS du kan bruke leselisttastene til å navigere i
-trefflista.
-
-### Extensions Ctrl+Shift+X
-
-Her vises alle extensions (utvidelser), både de du søker etter, de som er
-installert, anbefalt osv. Du kommer direkte inn i et søkefelt. Treffene du får
-viser både installerte og ikke installerte utvidelser. Det går an å filtrere
-søkebegrepet ved å skrive et søkebegrep etterfulgt av **mellomrom** og **\@**.
-Da får du fram en liste over filtre du kan velge fra. Eksempler på søk med
-filter kan være: "python \@installed" eller "python \@sort:rating". I lista over
-utvidelsene følger ikke leselist med, men du kan bruke den syntetiske talen.
-Bruk Pil opp og ned for å bla. JAWS har en lei tendens til plutselig å bytte til
-virtuell PC-markør. Dermed hopper fokus ut av lista. For å unngå dette kan du
-slå av den virtuelle PC-markøren midlertidig (**Ins+Z**).
-
-### Gå til fil Ctrl+P
-
-Dette er en måte å åpne en nylig brukt fil på uten å bruke Explorer. Den kan
-også brukes til å bytte mellom flere åpne filer. Velg fra lista med Pil opp og
-ned, og trykk deretter Enter. Du kommer da rett inn i fila du valgte. Hvis du
-bruker JAWS, kan du også bruke leselisttastene til å bla i denne lista, men
-dette fungerer ikke med NVDA.
-
-### Problems Ctrl+Shift+M
-
-I panelet Problems vil du se en liste over feil og advarsler. Vær klar over at
-lista viser feil og advarsler for alle åpne filer. Lista navigeres med Pil opp
-og ned, men for JAWS kan også leselisttastene brukes. Lista viser både
-linjenummer og posisjon på linja der en feil befinner seg. Trykker du Enter, vil
-du komme tilbake til fila nøyaktig på stedet der feilen befinner seg.
-
-Akkurat hvilke feil og advarsler som vil vises, avhenger av innstillingene du
-har gjort. Bruker du standardinnstillingene, kan du få advarsler om for eksempel
-«unused imports». Disse kan forekomme mange ganger og være forvirrende. Men det
-er mulig å justere innstillingene for hva som skal vises på detaljnivå. Se
-anbefalinger under avsnittet Relevante innstillinger.
-
-Dette er en enklere måte å vise feil og advarsler på enn å bruke F8/Shift+F8 (se
-Errors and Warnings nedenfor).
-
-### Debug Console Ctrl+Shift+Y og Terminal Ctrl+Ø
-
-Ved debugging vises resultatet av debuggingen seg i panelet Terminal
-(**Ctrl+Ø**). Vær klar over at Terminal kan inneholde flere terminaler eller
-konsoller. Du kan bytte terminal med kommandoen **Ctrl+Shift+P**, skrive «active
-terminal» og velg kommandoen **Switch Active Terminal** som kommer fram i lista.
-Du får da fram en ny liste over tilgjengelige konsoller/terminaler. Men Visual
-Studio Code vil vanligvis velge riktig terminal selv. Hvis du kjører et
-Python-program du har laget, velges Python Debug Console eller tilsvarende
-automatisk.
-
-Du kan lese innholdet i et terminalvindu med **Ctrl+Pil opp** og **Ctrl+Pil
-ned**. Både tale og leselist følger med, men det virker litt ustabilt med JAWS.
-Det kan være nødvendig å bruke **Ins+Z** for å slå virtuell PC-markør på eller
-av. Dessuten kan det være litt utfordrende å veksle mellom navigeringen i
-vinduet og muligheten til å skrive kommandoer i terminalvinduet (eventuelt bruke
-Pil opp og ned for å bla i kommandohistorikken). Det siste kan løses ved å bruke
-Ctrl+Ø for å gå til terminal. Da vil du komme tilbake til terminalvinduet og ha
-mulighet til å skrive kommandoer.
-
-
-Terminalvinduet fungerer bedre med NVDA. Men det er viktig å være klar over at du må forholde deg både til terminalen både i Focus mode og Browse mode. Hvis du skal skrive noe i terminalen (en kommando eller input til et program), må du bruke Forms mode. Forms mode blir valgt automatisk når du går til terminalen. Men hvis du skal lese det som står i terminalen, må du bruke Browse mode. Bruk terminalen slik:
-- Gå til terminal (**Ctrl+Ø**) (du er i Focus mode)
-- Du kan begynne å skrive umiddelbart (tale og leselist viser det du skriver, men er upålitelige og markørposisjon på leselist er feil)
-- Leselist viser ikke innholdet hvis du bruker autofullfør på kommandoer (**Tab**)
-- Når et program ber om input, vil talen lese dette. Vil du lese dette flere ganger, kan du bruke **Ctrl+Pil ned** eller **Ctrl+Pil opp** (du går da i Browse mode)
-- For å skrive mer, gå først tilbake til Focus mode med **Enter**
-
-#### Alternativ terminal med PowerShell
-Det er mulig å bruke en alternativ terminal der du slipper å forholde deg tilø både Froms mode og Browse mode. Du må da åpne PowerShell og kjøre programmene dine der:
-- Åpne PowerShell fra Visual Studio Code med **Ctrl+Shift+C**
-- Du kommer inn i PowerShell i samme mappe som du jobbet i Visual Studio Code
-- Du vil nå få bedre tale- og leseliststøtte
-- Innholdet i vinduet kan leses med Num 7 og Num 9
-- Gå tilbake til Visual Studio Code med Alt+Tab (du trenger ikke lukke PowerShell)
-- For å gå tilbake til PowerShell igjen, bruk Alt+Tab
-
-
-
-### Veksle Tab-funksjonalitet Ctrl+M
-
-Tabulator-tasten kan brukes på to måter. Standard er at Tab setter inn et
-tabulatortegn, mens alternativet er at Tab navigerer i grensesnittet.
-
-### Command Palette Ctrl+Shift+P
-
-Command Palette er en slags søkefunksjon som kan brukes nesten uansett hva du
-ønsker å gjøre. Command Palette gjør at du kan jobbe uten å være avhengig av
-mus. Eksempler på bruk: åpne en fil, endre brukerinnstillingene, endre størrelse
-på gruppen Panel, og velge interpreter. Den kan også brukes til å finne en
-hurtigtast. Bruk Pil opp og Pil ned for å navigere i lista som kommer fram når
-du søker. Tale og leselist følger for både JAWS og NVDA, men det er vanskelig å
-navigere med leselist.
-
-### Code completion (IntelliSense) Ctrl+Space
-
-IntelliSense er en funksjonalitet som blant annet gir deg code completion
-(forslag underveis i kodingen) og tilgang til dokumentasjon. En liste med
-forslag dukker opp automatisk når du skriver kode, men det går også an å vise
-lista manuelt med **Ctrl+Mellomrom**. Når lista over forslag er åpen, kan du
-trykke **Ctrl+Mellomrom** enda en gang for å vise/skjule dokumentasjon for det
-som er i fokus i lista. Bla i lista ved hjelp av **Ctrl+Pil opp** og **Ctrl+Pil
-ned**. JAWS og NVDA viser både forslagene og dokumentasjonen med tale og
-leselist, men her kan du ikke navigere med leselist. Du kan gå ut av lista med
-**Escape**.
-
-Når du blar i lista over forslagene, risikerer du at JAWS bytter til virtuell
-PC-markør. Men den kan slås midlertidig av med **Ins+Z**.
-
-Det går an å deaktivere code completion hvis ønskelig. Code completion er
-nyttig, men gjør det samtidig mer utfordrende å skrive kode. Se mer under
-Relevante innstillinger nedenfor. I innstillingene kalles dette for
-editor.quickSuggestions.
-
-### Line Actions
-
-Med Line Actions kan du kopiere, flytte og slette hele linjer med kode. Denne
-funksjonaliteten fungerer fint med både JAWS og NVDA.
-
-### Rename F2
-
-Dette kan brukes for å endre alle forekomster av et ord i en fil, for eksempel
-et variabelnavn. Dette fungerer verken med JAWS eller NVDA.
-
-### Formatting Shift+Alt+F
-
-Formaterer en fil slik at innrykkene blir i henhold til syntaksen. Dette
-fungerer med JAWS og NVDA.
-
-### Code Folding Ctrl+Shift+\\ og Ctrl+Shift+Å
-
-Denne funksjonaliteten viser eller skjuler blokker av programkoden etter behov.
-
--   JAWS: Selve funksjonen fungerer, men er likevel ubrukelig. Skal du vise en
-    skjult kodeblokk (**Ctrl+Shift+Å**), må du bruke JAWS-funksjonen Slipp tast
-    gjennom først. Men JAWS lar deg ikke få vite om koden er skjult eller ikke.
-    Bruker du leselist (tastene Ned eller Neste), vises all kode uansett, både
-    den som er skjult og den som er synlig.
-
--   NVDA: Fungerer, men kan være vanskelig å bruke. Tre prikker på slutten av en
-    kodelinje indikerer at denne kodeblokken er skjult. Men disse prikkene vises
-    ikke på leselist og leses heller ikke med talen.
-
-### Errors and Warnings F8
-
-Denne funksjonen brukes til å gå direkte gjennom en fil for å finne feil og
-advarsler. Feil og advarsler vises ved hjelp av en slags popup direkte under den
-aktuelle linja i fila. Hver gang du trykker **F8**, kommer du til neste feil.
-
--   NVDA og JAWS: F8 tar deg automatisk til neste feil eller advarsel i koden.
-    Talen leser dette automatisk, men feilmeldingen kommer ikke fram på
-    leselist.
-
--   I stedet for å bruke denne funksjonen, er det bedre å vise feil og advarsler
-    i panelet Problems (Ctrl+Shift+M) (beskrevet tidligere).
-
--   Verken JAWS eller NVDA viser som standard noen av tekstattributtene som
-    brukes i editoren (utheving og understrekning i ulike farger).
-
-### Definer hurtigtaster Ctrl+K Ctrl+S
-
-Dette tastetrykket åpner lista over alle funksjoner i programmet og de
-hurtigtastene som er tilordnet. Her kan du legge til dine egne. Vær klar over at
+### Definer hurtigtaster (Ctrl+K Ctrl+S)
+Tastetrykket **Ctrl+K Ctrl+S** åpner lista over alle funksjoner i Visual Studio Code med sine tilordnede hurtigtaster. Her kan du også legge til egne hurtigtaster eller endre hurtigtaster dersom det er konflikter med andre program. Vær klar over at
 ikke alle funksjoner i programmet har tilordnet hurtigtaster som standard.
-
-### Navigering i selve editoren
-
--   JAWS og NVDA: Man kan navigere i koden både med piltastene og leselista.
-    Innrykk i koden vises. Men navigering med leselist kan være upålitelig.
-
--   Når du bruker markørhenterne med JAWS, må du ofte trykke to ganger før
-    markøren kommer til riktig celle. Det vil si, markøren kommer alltid til
-    riktig sted, men oppdateres ikke alltid på leselista. Med NVDA ser ikke
-    dette ut til å være noe problem.
 </details>
