@@ -188,7 +188,7 @@ Gå inn i Focus Accessible Buffer med **Shift+Tab** og gå ut med **Esc**. Du fi
 Når du skal kjøre et program som ber deg oppgi en verdi, kan du ikke være i Focus Accessible Buffer. Kjør programmet ute av Focus Accessible Buffer først og gå inn i Focus Accessible Buffer for å lese innholdet i terminalen etterpå. Selv om skjermlesere ikke leser innholdet i bufferet, vil talen likevel gi deg beskjed dersom programmet du kjører ber deg oppgi verdier eller svare på spørsmål. Dette fungerer bare delvis på leselist (med JAWS, ikke NVDA.)
 
 #### Ekstern terminal (Ctrl+Shift+C)
-![Visual Studio Code External Terminal](https://github.com/oivron/coding-without-seeing/blob/master/img/externalTerminal.png)
+![Visual Studio Code External Terminal](https://github.com/oivron/coding-without-seeing/blob/master/img/extTerminal.png)
 Det vil nok være enklere på mange måter å bruke en alternativ terminal der du slipper å forholde deg til Focus Accessible Buffer. Du bruker da en ekstern terminal (det vil si utenfor Visual Studio Code)  for å kjøre programmene dine:
 - Åpne fila du ønsker å kjøre i Visual Studio Code.
 - Åpne ekstern terminal med **Ctrl+Shift+C**.
