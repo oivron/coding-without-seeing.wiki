@@ -116,12 +116,14 @@ Visual Studio Code har gode tilpasningsmuligheter. Det har en nyttig zoom-funksj
 Du kan øke zoom-nivået med **Ctrl+Pluss**. Da vil alt forstørres, ikke bare teksten. Tilsvarende kan du zoome ut med **Ctrl+Minus**.
 
 ### Color Themes (Ctrl+K, Ctrl+T)
+![Visual Studio Code Color Theme](https://github.com/oivron/coding-without-seeing/blob/master/img/ColorTheme.png)
 Du kan velge blant mange fargetema, både lyse og mørke. Det finnes dessuten tema som gir deg høykontrastfarger. Bruk **Pil opp** eller **Pil ned** for å
 velge ønsket tema fra lista. Temaet endres automatisk når du piler, slik
 at du umiddelbart får et inntrykk av hvordan de fungerer for deg. Det er mulig å
 installere flere tema eller tilpasse oppsett etter dine egne behov.
 
 ### Zen Mode (Ctrl+K, Z)
+![Visual Studio Code Zen Mode](https://github.com/oivron/coding-without-seeing/blob/master/img/zenMode.png)
 Zen Mode er en innstilling som i utgangspunktet bare viser selve editor-delen av programmet. Den vil med andre ord bare vise fila du redigerer. Terminal, Explorer-feltet og andre elementer vil ikke vises. Dette er en form for forenkling som kan egne seg godt for enkelte elever. Det går riktignok an å vise andre ting i tillegg, men da må du aktivere dette manuelt. Du kan for eksempel vise Terminal i Zen-mode hvis du aktiver den med **Ctrl+Ø**.
 
 ### File Icon Themes
@@ -167,6 +169,7 @@ lista viser feil og advarsler for alle åpne filer, så det kan lønne seg å ku
 du komme tilbake til fila på den linja der feilen befinner seg.
 
 #### Errors and Warnings F8
+![Visual Studio Code Next Problem](https://github.com/oivron/coding-without-seeing/blob/master/img/F8.png)
 Denne funksjonen brukes til å gå direkte gjennom en fil for å finne feil og
 advarsler. Feil og advarsler vises direkte under den
 aktuelle linja i fila. Hver gang du trykker **F8**, kommer du til neste feil.
@@ -177,6 +180,7 @@ Talen i skjermleseren leser dette automatisk, men advarselen eller feilmeldingen
 Terminalen er det stedet der du kjører eller utfører programmene dine. Den integrerte terminalen kan være utfordrende å bruke når du bruker skjermleser. Alternativt kan du bruke en ekstern terminal som allerede er installert på datamaskinen din.
 
 #### Integrert terminal (Ctrl+Ø)
+![Visual Studio Code Focus Accessible Buffer](https://github.com/oivron/coding-without-seeing/blob/master/img/AccessibleBufferTerminal.png)
 Skjermlesere vil i utgangspunktet ikke lese innholdet i det integrerte terminalvinduet. Men det går an å gå inn i noe som kalles Focus Accessible Buffer for å lese terminalinnholdet. Informasjon om Focus Accessible Buffer finner du ved å gå til Terminal (**Ctrl+Ø**) og så velge Show Accessibility Help (**Alt+F1**).
 
 Gå inn i Focus Accessible Buffer med **Shift+Tab** og gå ut med **Esc**. Du finner flere kommandoer i oversikten over hurtigtaster til slutt i dette dokumentet. I bufferet kan du lese innholdet med **Pil opp** og **Pil ned**. Men du kan ikke skrive i terminalen når du er i Focus Accessible Buffer.
@@ -184,6 +188,7 @@ Gå inn i Focus Accessible Buffer med **Shift+Tab** og gå ut med **Esc**. Du fi
 Når du skal kjøre et program som ber deg oppgi en verdi, kan du ikke være i Focus Accessible Buffer. Kjør programmet ute av Focus Accessible Buffer først og gå inn i Focus Accessible Buffer for å lese innholdet i terminalen etterpå. Selv om skjermlesere ikke leser innholdet i bufferet, vil talen likevel gi deg beskjed dersom programmet du kjører ber deg oppgi verdier eller svare på spørsmål. Dette fungerer bare delvis på leselist (med JAWS, ikke NVDA.)
 
 #### Ekstern terminal (Ctrl+Shift+C)
+![Visual Studio Code External Terminal](https://github.com/oivron/coding-without-seeing/blob/master/img/externalTerminal.png)
 Det vil nok være enklere på mange måter å bruke en alternativ terminal der du slipper å forholde deg til Focus Accessible Buffer. Du bruker da en ekstern terminal (det vil si utenfor Visual Studio Code)  for å kjøre programmene dine:
 - Åpne fila du ønsker å kjøre i Visual Studio Code.
 - Åpne ekstern terminal med **Ctrl+Shift+C**.
@@ -203,6 +208,7 @@ innholdet i en mappe, **Pil venstre** skjuler innholdet, **Enter** åpner en fil
 eller mappe.
 
 ### Command Palette (Ctrl+Shift+P)
+![Visual Studio Code Command Palette](https://github.com/oivron/coding-without-seeing/blob/master/img/commandPalette.png)
 Command Palette er en slags søkefunksjon som gir deg en liste over alle kommandoer i Visual Studio Code. Du kommer direkte inn i et søkefelt du kan bruke for å finne det du leter etter. Bruk **Pil opp** og **Pil ned** for å navigere i lista. Nylig brukte kommandoer vil alltid ligger øverst i lista. Command Palette kan også brukes til å finne en hurtigtast. Tale og leselist følger når du navigerer i lista.
 </details>
 
