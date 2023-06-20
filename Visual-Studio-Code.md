@@ -87,7 +87,7 @@ Visual Studio Code støtter i utgangspunktet bare programmeringsspråkene JavaSc
 
 ![Visual Studio Code: Søk etter Screen Reader Mode-extension](https://github.com/oivron/coding-without-seeing/blob/master/img/screenReaderMode.png)
 
-##### Extension: Screen Reader Mode
+##### Extension: Screen Reader Mode (**valgfri**)
 For at Visual Studio Code skal fungerer best mulig for elever som bruker punktskrift, anbefaler vi en extension som kalles **Screen Reader Mode**. [Den vil endre en del av innstillingene i Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=Statped.screen-reader-mode).
 
 1.  Åpne Extensions-feltet (**Ctrl+Shift+X**).
