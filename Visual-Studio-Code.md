@@ -1,6 +1,6 @@
 ![Visual Studio Code med Python](https://github.com/oivron/coding-without-seeing/blob/master/img/VSCodeWithPython.png)
 
-Visual Studio Code har de siste årene vært verdens mest populære kildekodeeditor. Men i skolen er programmet relativt lite brukt. Programmet har mange muligheter og mye funksjonalitet som synshemmede kan dra nytte av:
+Visual Studio Code har de siste årene vært verdens mest populære kildekodeeditor. Men i skolen er programmet relativt lite brukt. Programmet har mange muligheter og mye funksjonalitet som elever med blindhet, svaksynthet og hjernerelaterte synsvansker kan dra nytte av:
 
 -   Tilpasning av farger og kontrast
 -   Tilpasning av programvinduets utseende
@@ -8,8 +8,7 @@ Visual Studio Code har de siste årene vært verdens mest populære kildekodeedi
 -   Støtte for skjermlesere
 -   Mange hurtigtaster
 
-Til sammen kan dette gjøre at en del elever med moderat og alvorlig
-synssvekkelse som leser visuelt kan klare seg uten ressurskrevende
+Til sammen kan dette gjøre at enkelte elever med nedsatt syn kan klare seg uten ressurskrevende
 skjermforstørringsprogram. Det finnes imidlertid ikke tilpasningsmuligheter for
 pekere (mus, markør). Dette kan man i stedet oppnå direkte i Windows
 (Win+U).
@@ -107,7 +106,7 @@ For at Visual Studio Code skal fungerer best mulig for elever som bruker punktsk
 6.  De anbefalte innstillingene er nå aktive!
 </details>
 
-## Bruk av programmet for elever som jobber visuelt
+## Bruk av programmet for elever med nedsatt syn
 Visual Studio Code har gode tilpasningsmuligheter. Det har en nyttig zoom-funksjon, ulike fargeoppsett, og mulighet til å forenkle programvinduet. Dessuten er det tilordnet hurtigtaster til de fleste funksjonene i programmet.
 <details>
 <summary>Klikk for å utvide.</summary>
@@ -135,7 +134,7 @@ vises med samme forenklede symbol med samme farge. Temaet None fjerner
 ikonene helt, noe som kan være en god forenkling for enkelte elever. Det er også mulig å installere flere tema.
 </details>
 
-## Bruk av programmet for elever som bruker punktskrift
+## Bruk av programmet for elever som er blinde
 Visual Studio Code har god støtte for skjermlesere som JAWS, NVDA og VoiceOver. Det store utvalget av hurtigtaster gjør det enkelt å navigere rundt i programmet. Den integrerte terminalen kan være utfordrende å bruke. Men programmet har støtte for ekstern terminal, som vil være et godt alternativ.
 <details>
 <summary>Klikk for å utvide.</summary>
