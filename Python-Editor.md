@@ -9,6 +9,7 @@ Elever som bruker skjermleser vil oppleve at mye fungerer, men at noe funksjonal
 
 ### Aktuelle innstillinger
 ![Python Editor Reference hide](https://github.com/oivron/coding-without-seeing/blob/master/img/reference-hide.png)
+*Skjul Reference ved å velge knappen Collapse sidebar.*
 
 - Skjul *Reference*. Elever som er blinde vil ikke ha nytte av Reference-området (til venstre i programgrensesnittet). Det samme gjelder for enkelte elever med nedsatt syn. Reference er en slags dokumentasjon med eksempler. Det kan skjules med knappen *Collapse sidebar*. Legg merke til at Reference-området kan zoomes. Men da kan det være nødvendig å øke størrelsen på Reference-området. Hvis ikke forsvinner det når du zoomer.
 - Skjul *Simulator*. Blinde elever og enkelte elever med nedsatt syn vil ha tilsvarende utfordringer med Simulatoren i programmet. Simulatoren ligger til høyre i programvinduet. Vurder om det er behov for å skjule dette området. Det skjules på tilsvarende måte som Reference-området, med knappen *Collapse simulator*.
