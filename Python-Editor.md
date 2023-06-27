@@ -1,4 +1,4 @@
-![Python Editor skjermbilde](https://github.com/oivron/coding-without-seeing/blob/master/img/Python%20Editor.png)
+![Python Editor skjermbilde](https://github.com/oivron/coding-without-seeing/blob/master/img/python-editor.png)
 
 Python Editor er en tekstbasert kodeeditor som kjøres i nettleseren. Det finnes ingen skrivebordsapp. Python Editor brukes til å programmere micro:bit med Python.
 
