@@ -2,7 +2,7 @@
 
 Python Editor er en tekstbasert kodeeditor som kjøres i nettleseren. Det finnes ingen skrivebordsapp. Python Editor brukes til å programmere micro:bit med Python.
 
-Python Editor har dårlige tilpasningsmuligheter for elever med nedsatt syn. Det har kun en begrenset zoom-funksjon. Kontrasttemaer og Forstørrelsesprogram i Windows (Win+U) kan være nyttig for mange for å forbedre kontrast eller forstørre. Du kan også prøve å forstørre nettleservinduet (**Ctrl++/Ctrl+-**).
+Python Editor har dårlige tilpasningsmuligheter for elever med nedsatt syn. Det har kun en begrenset zoom-funksjon. Men *Kontrasttemaer* og *Forstørrelsesprogram* i Windows (**Win+U**) kan være nyttig for mange for å forbedre kontrast eller forstørre. Du kan også prøve å forstørre nettleservinduet (**Ctrl++/Ctrl+-**).
 Elever som bruker skjermleser vil oppleve at mye fungerer, men at noe funksjonalitet vil være utfordrende å bruke.
 
 ## Tilrettelegging for elever med blindhet, svaksynthet og hjernerelaterte synsvansker
@@ -11,21 +11,27 @@ Elever som bruker skjermleser vil oppleve at mye fungerer, men at noe funksjonal
 ![Python Editor Reference hide](https://github.com/oivron/coding-without-seeing/blob/master/img/reference-hide.png)  
 *Skjul Reference ved å velge knappen Collapse sidebar.*
 
-- Skjul *Reference*. Elever som er blinde vil ikke ha nytte av Reference-området (til venstre i programgrensesnittet). Det samme gjelder for enkelte elever med nedsatt syn. Reference er en slags dokumentasjon med eksempler. Det kan skjules med knappen *Collapse sidebar*. Legg merke til at Reference-området kan zoomes. Men da kan det være nødvendig å øke størrelsen på Reference-området. Hvis ikke forsvinner det når du zoomer.
+- Skjul *Reference*. Elever som er blinde vil ikke ha nytte av Reference-området (til venstre i programgrensesnittet). Det samme gjelder for enkelte elever med nedsatt syn. Reference er for komplisert å navgere i. Reference er en slags dokumentasjon med eksempler. Det kan skjules med knappen *Collapse sidebar*. Legg merke til at Reference-området kan zoomes. Men da kan det være nødvendig å øke størrelsen på Reference-området. Hvis ikke forsvinner det når du zoomer.
 - Skjul *Simulator*. Blinde elever og enkelte elever med nedsatt syn vil ha tilsvarende utfordringer med Simulatoren i programmet. Simulatoren ligger til høyre i programvinduet. Vurder om det er behov for å skjule dette området. Det skjules på tilsvarende måte som Reference-området, med knappen *Collapse simulator*.
 
 ### Bruk av programmet for elever med nedsatt syn
-Python Editor har ingen tilpasningsmuligheter for farger. Det er ikke mulig å velge andre fargetema enn standard. Det finnes heller ingen kontrastjustering. Vurdere heller å bruke Windows Kontrasttemaer (**Win+U**).
+Python Editor har ingen tilpasningsmuligheter for farger. Det er ikke mulig å velge andre fargetema enn standard. Det finnes heller ingen kontrastjustering. Vurdere heller å bruke *Windows Kontrasttemaer* (**Win+U**).
 
-Det er heller ikke mulig å edre skrifttype. Men skriftstørrelsen kan endres, enten ved hjelp av pluss- og minussymbolene eller fra innstillingene (tannhjulsymbolet) (**Settings** > **Font size**). Denne funksjonen påvirker ikke de andre delene i programvinduet.
+Det er heller ikke mulig å edre skrifttype. Men skriftstørrelsen kan endres, enten ved hjelp av pluss- og minussymbolene eller i innstillingene (tannhjulsymbolet) (**Settings** > **Font size**). Denne funksjonen påvirker derimot ikke de andre delene i programvinduet.
 
 ### Bruk av programmet for elever som er blinde
-Du kommer til selve kodeområdet ved å navigere på region/hovedregion: **D** (NVDA) eller **Q** (JAWS).
+
+#### Innstillinger
+
+- Deaktiver avkryssingsboksen Slå på tekstomslutting. (JAWS programvindu > Verktøy > Settings Senter: Velg Punkt og deretter Generelt.)
+- Aktiver avkryssingsboksen Les Innrykkede Tegn. (Ins+6 > Behandling av tekst > Generelt > Les Innrykkede Tegn.)
 
 #### Editor
-Navigering i programkoden fungerer med piltaster og leselist. Både leselist og tale viser/leser det du skriver.
+Du kommer til selve kodeområdet med skjermleseren ved å navigere på region/hovedregion: **D** (NVDA) eller **Q** (JAWS).
 
-Men markørhenterne er upålitelige. Med JAWS fungerer det hvis du flytter markøren innenfor samme linje, men ikke til en annen linje. Det fungerer bedre med NVDA, men her må du trykke to ganger for å få flyttet markøren.
+Navigering i programkoden fungerer med piltaster og leselist. Både leselist og tale viser/leser i hovedsak det du skriver. Men dette fungerer ikke alltid. Det kan være linjer som ikke vises eller som vises feil på leselist.
+
+Markørhenterne er upålitelige. Med JAWS fungerer det hvis du flytter markøren innenfor samme linje, men ikke til en annen linje. Det fungerer bedre med NVDA, men her må du trykke to ganger for å få flyttet markøren.
 
 Code completion fungerer, men er dessverre ikke mulig å slå av. Denne funksjonen kan være irriterende, spesielt når du skal gjøre endringer manuelt i koden. Da vil Code completion dukke opp hele tiden.
 
