@@ -1,55 +1,56 @@
 ![Python Editor skjermbilde](https://github.com/oivron/coding-without-seeing/blob/master/img/Python%20Editor.png)
 
-Python Editor er en tekstbasert kodeeditor som kjøres i nettleseren. Det finnes ingen skrivebordsapp. Python Editor brukes til å programmere micro:bit med Python
+Python Editor er en tekstbasert kodeeditor som kjøres i nettleseren. Det finnes ingen skrivebordsapp. Python Editor brukes til å programmere micro:bit med Python.
 
-Python Editor bruker «standard» Python-moduler for micro:bit. Dette er altså ikke de samme som MakeCode bruker.
+Python Editor har dårlige tilpasningsmuligheter for elever med nedsatt syn. Det har kun en begrenset zoom-funksjon. Kontrasttemaer og Forstørrelsesprogram i Windows (Win+U) kan være nyttig for mange for å forbedre kontrast eller forstørre. Du kan også prøve å forstørre nettleservinduet (**Ctrl++/Ctrl+-**).
+Elever som bruker skjermleser vil oppleve at mye fungerer, men at noe funksjonalitet vil være utfordrende å bruke.
 
-Pr. november 2020 har Python Editor ennå ikke code completion, men denne funksjonaliteten kommer.
+## Tilrettelegging for elever med blindhet, svaksynthet og hjernerelaterte synsvansker
 
-## Tilrettelegging for elever med synsnedsettelse
+### Aktuelle innstillinger
+![Python Editor Reference hide](https://github.com/oivron/coding-without-seeing/blob/master/img/reference-hide.png)
 
-Det viktigste argumentet mot denne editoren er at det ikke er mulig å navigere i koden ved hjelp av leselist. JAWS og NVDA er dessuten litt ustabile i editorvinduet ved at de lett hopper ut av redigeringsmodus.
+- Skjul *Reference*. Elever som er blinde vil ikke ha nytte av Reference-området (til venstre i programgrensesnittet). Det samme gjelder for enkelte elever med nedsatt syn. Reference er en slags dokumentasjon med eksempler. Det kan skjules med knappen *Collapse sidebar*. Legg merke til at Reference-området kan zoomes. Men da kan det være nødvendig å øke størrelsen på Reference-området. Hvis ikke forsvinner det når du zoomer.
+- Skjul *Simulator*. Blinde elever og enkelte elever med nedsatt syn vil ha tilsvarende utfordringer med Simulatoren i programmet. Simulatoren ligger til høyre i programvinduet. Vurder om det er behov for å skjule dette området. Det skjules på tilsvarende måte som Reference-området, med knappen *Collapse simulator*.
 
--   Trykk Tab for å navigere i meny-knappene og deretter Enter for å aktivere dem.
--   Trykk Esc i kodeområdet for å flytte fokus tilbake på knappene.
+### Bruk av programmet for elever med nedsatt syn
+Python Editor har ingen tilpasningsmuligheter for farger. Det er ikke mulig å velge andre fargetema enn standard. Det finnes heller ingen kontrastjustering. Vurdere heller å bruke Windows Kontrasttemaer (**Win+U**).
 
-### Forstørring og kontrast
+Det er heller ikke mulig å edre skrifttype. Men skriftstørrelsen kan endres, enten ved hjelp av pluss- og minussymbolene eller fra innstillingene (tannhjulsymbolet) (**Settings** > **Font size**). Denne funksjonen påvirker ikke de andre delene i programvinduet.
 
--   Zoom-funksjon for å forstørre (gjelder kun kodeområdet).
--   Grensesnittet har knapper med noe rotete bakgrunn som kan virke forstyrrende.
--   Selve editoren har sort bakgrunn, mens resten av grensesnittet er i hvitt, grått og blått, det vil si relativt lyse farger. Ønsker man høykontrastfarger, blir ikke resultatet helt bra. Windows Høykontrast gir ulike farger avhengig av valgt nettleser.
+### Bruk av programmet for elever som er blinde
+Du kommer til selve kodeområdet ved å navigere på region/hovedregion: **D** (NVDA) eller **Q** (JAWS).
 
-### JAWS
+#### Editor
+Navigering i programkoden fungerer med piltaster og leselist. Både leselist og tale viser/leser det du skriver.
 
--   For å komme inn i editorvinduet i redigeringsmodus, kan du bruke E to ganger etterfulgt av Enter. En annen mulighet er å velge feltet ved hjelp av Ins+F5.
--   Det hender av og til at du plutselig bli kastet ut av selve editorvinduet. Det ser ut til å skje når du bruker Pil opp eller Pil ned for å navigere i koden.
--   Du får skriveekko i editoren både i form av tale og på leselist.
--   Når du navigerer rundt i koden med piltastene får du ekko i tale og på leselist.
--   Det er ikke mulig å navigere i koden med leselist.
--   Markørhenterne fungerer bare delvis. Hvis du flytter markøren med en markørhentetast, vil markøren flytte seg på leselist, men ikke på skjermen. Det du deretter skriver, vil komme ved markøren på leselist. Altså på riktig sted. Men hvis du sletter (med tastene Slett bakover eller Del), så vil du slette ved markøren på skjermen. Altså ikke på riktig sted.
+Men markørhenterne er upålitelige. Med JAWS fungerer det hvis du flytter markøren innenfor samme linje, men ikke til en annen linje. Det fungerer bedre med NVDA, men her må du trykke to ganger for å få flyttet markøren.
 
-### NVDA
+Code completion fungerer, men er dessverre ikke mulig å slå av. Denne funksjonen kan være irriterende, spesielt når du skal gjøre endringer manuelt i koden. Da vil Code completion dukke opp hele tiden.
 
--   For å komme inn i editorvinduet i redigeringsmodus, kan du bruke E to ganger etterfulgt av Enter. En annen mulighet er å velge feltet ved hjelp av Ins+F7.
--   Det er mulig å navigere i koden med piltastene i alle retninger. Både tale og leselist følger. 
--   Navigering med leselist i koden fungerer ikke.
--   Markørhenterne fungerer bare delvis. Hvis du flytter markøren med en markørhentetast, vil markøren flytte seg på leselist, men ikke på skjermen. Det du deretter skriver, vil komme ved markøren på leselist. Altså på riktig sted. Men hvis du sletter (med tastene Slett bakover eller Del), så vil du slette ved markøren på skjermen. Altså ikke på riktig sted.
+#### Errors (Ctrl+Shift+M)
+Feil kan vises i en liste med **Ctrl+Shift+M**. Det er viktig å være klar over hvordan du skal bruke denne lista. Når du kommer inn i den, må du bruke piltastene for å gå opp eller ned i lista. I det du piler til en feil i lista, hopper du automatisk ut av lista og tilbake til koden din på det stedet feilen befinner seg. Men når du kommer tilbake til koden, er det ikke sikkert linja vises på leselist. Ellers fungerer funksjonen med JAWS, men NVDA har en tendens til å vise linja som kommer umiddelbart etter der feilen befinner seg.
+
+#### Tilkobling av micro:bit
+Tilkobling av selve micro:bit-enheten er nok for komplisert for mange blinde elever og elever med nedsatt syn. De vil trenge hjelp.
+
+Når micro:bit er tilkoblet, kan du overføre koden din til enheten. Knappen *Send to micro:bit* kan være litt utfordrende å finne med skjermleseren, men du kan bruke **B** for å navigere på knappene i programvinduet. Du må da trykke B flere ganger. Alternativt kan du bruke lista over skjemafelt/knapper **Ins+F5** (JAWS) eller **Ins+F7** (NVDA).
+
+#### Lagre og åpne hex-filer
+Koden du skriver for micro:bit kan overføres direkte til enheten. Men du kan også lagre den på datamaskinen din. Knappene *Save* og *Open* er også litt utfordrende å finne. Men du kan bruke **B** (JAWS og NVDA) for å navigere til dem eller bruke lista over skjemafelt/knapper **Ins+F5** (JAWS) eller **Ins+F7** (NVDA). Det går også an bruke **Ctrl+O** for å åpne.
+
+### Hurtigtaster
+[Oversikt over hurtigtaster for Python Editor](https://support.microbit.org/support/solutions/articles/19000139603-python-editor-shortcuts).
 
 ## Detaljer
 <details>
 <summary>Klikk for å utvide.</summary>
 
-### Python Editor
-
--   [python.microbit.org](https://python.microbit.org)
-
 ### Versjonsinfo
 
--   python.microbit.org Editor Version 2.0.1
--   JAWS 2021.2009
--   NVDA 2020.2
--   Firefox 81
--   Chrome 85
--   Edge 85
--   Windows 10 Enterprise 2004
+-   python.microbit.org Editor Version 3
+-   JAWS 2023
+-   NVDA 2023
+-   Microsoft Edge 114
+-   Windows 10 Enterprise 22H2
 </details>
