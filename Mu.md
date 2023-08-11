@@ -62,6 +62,7 @@ Mu har en god del hurtigtaster som du finner på [codewith.mu/en/tutorials/1.1/s
 ## Testet med
 <details>
 <summary>Klikk for å utvide.</summary>
+
 - NVDA 2023
 - JAWS 2023
 - Windows 10
