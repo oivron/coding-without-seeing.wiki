@@ -57,7 +57,7 @@ Console eller konsollen kommer fram når du kjører programmet ditt (F5). I kono
 Du kan ikke bruke piltaster til å navigerer rundt i konsollen. Bruk av piltaster i konsollen vil i stedet bla i kommandohistorikken. Bruk leselisttastene for å lese innholdet i konsollen.
 
 ### Hurtigtaster
-Mu har en god del hurtigtaster som du finner på [codewith.mu/en/tutorials/1.1/shortcuts](https://codewith.mu/en/tutorials/1.2/shortcuts).
+Mu har en god del hurtigtaster som du finner på [codewith.mu/en/tutorials/1.2/shortcuts](https://codewith.mu/en/tutorials/1.2/shortcuts).
 
 ## Testet med
 <details>
