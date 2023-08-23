@@ -1,6 +1,6 @@
 ![Skjermdump av Spyder IDE](https://github.com/oivron/coding-without-seeing/blob/master/img/spyderUI.png)
 
-Spyder er en kildekodeeditor som brukes til å skrive Python-programmer. Den er tilgjengelig som en frittstående app eller som del av [Python-distribusjonen Anaconda](https://www.anaconda.com/). Før du installerer Spyder må du installere Python. Vi anbefaler Python fra [python.org](https://www.python.org/).
+Spyder er en kildekodeeditor som brukes til å skrive Python-programmer. Den er tilgjengelig som en frittstående app eller som del av [Python-distribusjonen Anaconda](https://www.anaconda.com/). Før du installerer Spyder må du installere Python.
 
 Nettsted: [www.spyder-ide.org](https://www.spyder-ide.org/).
 
@@ -9,24 +9,41 @@ Spyder har enkelte muligheter for tilpasning. Du kan endre skriftstørrelse, skr
 
 Vi anbefaler deg å prøve deg fram blant fargetemaene og velge ett som passer. Zoom-funksjonen vil gi deg den forstørrelsen som passer best i øyeblikket. Det kan samtidig være lurt å makimere vinduet du jobber i (for eksempel Editor) og bruke fullskjermmodus. Men for enkelte elever vil ikke tilpasningsmulighetene i Spyder være tilstrekkelige. Da kan det være behov for å bruke skjermforstørring eller noen av de andre tilgjengelighetsfunksjonene i Windows. Du finner mer informasjon om det i ressursen [Tilpasningsmuligheter i Windows for personer med nedsatt syn](https://www.statped.no/laringsressurser/syn/tilpasninger-i-windows-for-personer-med-nedsatt-syn/tilpasningsmuligheter-i-windows-for-personer-med-nedsatt-syn/).
 
-For skjermleser fungerer Spyder ok. Du har tilgang til Editor der du skriver programkoden og til Console hvor programmene dine blir kjørt. Det er enkelt å bytte mellom disse vinduene med hurtigtaster. Men Code completion fungerer ikke med skjermleser og bør slås av.
+For skjermleser fungerer Spyder ok, men det har noen utfordringer. Du har tilgang til Editor der du skriver programkoden og til Console hvor programmene dine blir kjørt. Det er enkelt å bytte mellom disse vinduene med hurtigtaster.
+
+For blanke linjer i programkoden, vil JAWS og NVDA konsekvent vise linja over. Dette er problematisk. Med NVDA fungerer heller ikke markørhenterne.
+
+Code completion fungerer med skjermleser, men kan være utfordrende å bruke. Men denne funksjonaliteten er enkel å deaktivere.
 
 Spyder har mange hurtigtaster som vil være til stor nytte for alle elever. Du finner en komplett og søkbar oversikt under **Tools** > **Preferences**. Velg deretter **Keyboard shortcuts**.
 
 ### Elever som leser visuelt
 
+Spyder har mulighet for zoom og valg av fargetema.
+
+<details>
+<summary>Klikk for å utvide.</summary>
+
 - **Tools** > **Preferences**:
     - **Appearance**: Fargeoppsett/fargetema. Endre farge på programgrensesnittet (**Main interface**) og på de ulike vinduene (**Syntax highlighting theme**) uanhengig av hverandre.
     - Endre skrifttype og -størrelse (**Fonts**).
 - Zoom: **Ctrl+Plus** / **Ctrl+Minus**
+</details>
 
 ### Elever som bruker skjermleser
 
+Det meste fungerer med skjermleser, men det er noen utfordringer du bør være klar over.
+
+<details>
+<summary>Klikk for å utvide.</summary>
+
 #### Editor
 
-Markørhentere ser ut til å fungere ok. Navigering i koden med piltaster er ok.
+Navigering i koden med piltaster fungerer i hovedsak ok. Men for blanke linjer vil JAWS og NVDA konsekvent vise innholdet i linja over.
 
-NVDA: leselisttaster fungerer ok (i hvert fall når markør er koblet til leselist). Men NVDA kan noen ganger hoppe over blanke linjer og når heller ikke alle linjer i koden. JAWS ser ut til å fungere bedre med leselist enn NVDA.
+Markørhentere ser ut til å fungere ok med JAWS, men ikke med NVDA. 
+
+Leselisttaster fungerer i utgangspunktet ok. Men både JAWS og NVDA kan noen ganger hoppe over blanke linjer i programkoden.
 
 For JAWS bør du gjøre følgende endring i innstillingene:
 - **Verktøy** > **Settings Senter**: Velg **Punkt** og deretter **Generelt**. Deaktiver avkryssingsboksen **Slå på tekstomslutting**.
@@ -45,7 +62,7 @@ En kanskje bedre, men litt mer tungvint metode, er å bruke lista over feil og a
 
 Det er viktig å være klar over at du ikke kan bruke piltastene opp og ned til å navigere i Console-vinduet. Det som skjer da, er at du blar i kommandohistorikken. Men elever som bruker skjermleser trenger en metode for å lese informasjon som dukker opp i Console. Her vil jo output fra programmet vises og her vil også feil vises.
 
-Navigering med tastaturet kan gjøres med **Ctrl+Pil opp** og **Ctrl+Pil ned**. Leselisttaster kan også brukes så lenge de ikke flytter markør. Bruker du leselisttaster som flytter markør, vil du bare bla i kommandohistorikken.
+Navigering med tastaturet gjøres med **Ctrl+Pil opp** og **Ctrl+Pil ned**, men dette vil ikke fungere. Leselisttaster er et bedre alternativ så lenge de ikke flytter markør. Bruker du leselisttaster som flytter markør, vil du bare bla i kommandohistorikken.
 
 #### Ekstern terminal
 
@@ -58,13 +75,13 @@ Dette vil åpne en ny ekstern terminal for hver kjøring.
 
 #### Slå av Code completion for elever som bruker skjermleser
 
-Code completion er en tjeneste som gir deg forslag underveis i programmeringen. Forslagene vises i en liste som dukker opp i koden. Forslagene vil ikke bli lest av skjermleseren. Det vil si, skjermleseren leser mye når lista kommer fram, men bare irrelevant informasjon. For å unngå dette, bør Code completion slås av.
+Code completion er en tjeneste som gir deg forslag underveis i programmeringen. Forslagene vises i en liste som dukker opp i koden. Dette fungerer med JAWS og NVDA, men kan være utfordrende å bruke. Et alternativ er å deaktivere Code completion.
 
-Slå av Code completion:
+Deaktiver Code completion:
 
 1. Velg **Tools** > **Preferences**.
 2. Velg så **Completion and linting** på venstre side i dialogboksen.
-3. I fanen **General**: fjern avkryssing i de fire avkryssingsboksene under **Completions**.
+3. I fanen **General**: fjern avkryssing i de tre avkryssingsboksene under **Completions**.
 4. I fanen **Introspection**: fjern avkryssing i de fire avkryssingsboksene under **Basic features**.
 
 Husk at selv om du slår av Code completion, vil den likevel være tilgjenglig manuelt. Du kan åpne lista over forslag ved å trykke **Ctrl+mellomrom**.
@@ -73,6 +90,7 @@ Husk at selv om du slår av Code completion, vil den likevel være tilgjenglig m
 
 Hvis du skal bruke [SymPy-biblioteket](https://www.sympy.org/en/index.html) bør du være klar over at det finnes en egen konsoll for det. Du finner den under
 **Consoles** > **New special console** > **New Sympy console (symbolic math)**. Det vil gi deg en ny konsoll som blir liggende ved siden av den originale konsollen. Når du står i Console, kan du bytte mellom konsoller med **Ctrl+Tab**, og lukke en konsoll med **Ctrl+W**.
+</details>
 
 ## Hurtigtaster
 
@@ -97,8 +115,8 @@ Hvis du skal bruke [SymPy-biblioteket](https://www.sympy.org/en/index.html) bør
 <summary>Klikk for å utvide.</summary>
 
 ### Testmiljø
-- Spyder IDE 4.1.4 / 5.1.5
-- NVDA 2020.3
-- JAWS 2021.2009
-- Windows 10 2004
+- Spyder IDE 5.4.4
+- NVDA 2023
+- JAWS 2023
+- Windows 10
 </details>
