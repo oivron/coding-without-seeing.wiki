@@ -179,13 +179,12 @@ Talen i skjermleseren leser dette automatisk, men advarselen eller feilmeldingen
 Terminalen er det stedet der du kjører eller utfører programmene dine. Den integrerte terminalen kan være utfordrende å bruke når du bruker skjermleser. Alternativt kan du bruke en ekstern terminal som allerede er installert på datamaskinen din.
 
 #### Integrert terminal (Ctrl+Ø)
-![Visual Studio Code Focus Accessible Buffer](https://github.com/oivron/coding-without-seeing/blob/master/img/AccessibleBufferTerminal.png)
-Skjermlesere vil i utgangspunktet ikke lese innholdet i det integrerte terminalvinduet. Men det går an å gå inn i noe som kalles Focus Accessible Buffer for å lese terminalinnholdet. Informasjon om Focus Accessible Buffer finner du ved å gå til Terminal (**Ctrl+Ø**) og så velge Show Accessibility Help (**Alt+F1**).
+![Visual Studio Code Focus Accessible View](https://github.com/oivron/coding-without-seeing/blob/master/img/AccessibleBufferTerminal.png)
+Skjermlesere vil i utgangspunktet ikke lese innholdet i det integrerte terminalvinduet. Men det går an å gå inn i noe som kalles Focus Accessible Terminal View for å lese terminalinnholdet. Informasjon om dette finner du ved å gå til Terminal (**Ctrl+Ø**) og så velge Show Accessibility Help (**Alt+F1**).
 
-Gå inn i Focus Accessible Buffer med **Shift+Tab** og gå ut med **Esc**. Du finner flere kommandoer i oversikten over hurtigtaster til slutt i dette dokumentet. I bufferet kan du lese innholdet med **Pil opp** og **Pil ned**. Men du kan ikke skrive i terminalen når du er i Focus Accessible Buffer.
+Gå inn i Focus Accessible View med **Alt+F2** og gå ut med **Esc**. I bufferet kan du lese innholdet med **Pil opp** og **Pil ned**. Men du kan ikke skrive i terminalen når du er i Focus Accessible View.
 
-Når du skal kjøre et program som ber deg oppgi en verdi, kan du ikke være i Focus Accessible Buffer. Kjør programmet ute av Focus Accessible Buffer først og gå inn i Focus Accessible Buffer for å lese innholdet i terminalen etterpå. Selv om skjermlesere ikke leser innholdet i bufferet, vil talen likevel gi deg beskjed dersom programmet du kjører ber deg oppgi verdier eller svare på spørsmål. Dette fungerer bare delvis på leselist (med JAWS, ikke NVDA.)
-
+Når du skal kjøre et program som ber deg oppgi en verdi, kan du ikke være i Focus Accessible View. Kjør programmet uten Focus Accessible View og gå deretter inn i Focus Accessible View for å lese innholdet i terminalen etterpå. Selv om skjermlesere ikke leser innholdet i bufferet, vil talen likevel gi deg beskjed dersom programmet du kjører ber deg oppgi verdier eller svare på spørsmål. Dette fungerer bare delvis på leselist (med JAWS, ikke NVDA.)
 #### Ekstern terminal (Ctrl+Shift+C)
 ![Visual Studio Code External Terminal](https://github.com/oivron/coding-without-seeing/blob/master/img/extTerminal.png)
 Det vil nok være enklere på mange måter å bruke en alternativ terminal der du slipper å forholde deg til Focus Accessible Buffer. Du bruker da en ekstern terminal (det vil si utenfor Visual Studio Code)  for å kjøre programmene dine:
